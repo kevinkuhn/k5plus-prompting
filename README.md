@@ -5,10 +5,12 @@ Unterlagen zu den Prompt-Schulungen für LuzernPlus / K5Plus (November und Dezem
 ## Bauen
 
 ```bash
-python3 src/build.py          # schreibt index.html, assets/ und pro Stufe einen Ordner
+python3 src/build.py          # schreibt index.html, assets/ und pro Stufe einen Ordner (inkl. Folieninhalt als Markdown)
 python3 src/build.py --pdf    # zusätzlich ein Handout-PDF pro Stufe (braucht Google Chrome)
 python3 -m http.server 8765   # Vorschau: http://localhost:8765/
 ```
+
+Der Build löscht den Ordner jeder Stufe und schreibt ihn neu. Vor einem Commit darum immer mit `--pdf` bauen, sonst fehlen die PDFs.
 
 Python 3.8 oder neuer, keine weiteren Abhängigkeiten. Die erzeugten Seiten liegen im Repository-Root und werden von GitHub Pages ausgeliefert (Branch `main`, Ordner `/`).
 

@@ -5,12 +5,14 @@ Ausgaben (ins Repository-Root, bereit für GitHub Pages)
   index.html                       Startseite mit den drei Stufen
   <deck>/index.html, <slug>.html   Ein Deck pro Stufe; gemeinsame Dateien in assets/
   <deck>/print.html                Alle Seiten untereinander (Vorlage für das PDF)
+  <deck>/ki-prompting-<deck>.md    Folieninhalt als Markdown (für das eigene KI-Tool)
   <deck>/<deck>.pdf                Handout (nur mit --pdf, braucht Chrome)
 
 Aufruf: python3 src/build.py [--pdf]
 """
 import html
 import os
+from html.parser import HTMLParser
 import re
 import shutil
 import subprocess
@@ -64,7 +66,7 @@ def normalize_de(fragment):
 # deck sequence
 # ---------------------------------------------------------------------------
 def sequence(deck):
-    """Alle Seiten eines Decks in Reihenfolge: Titel, je Teil eine Trennseite plus Kapitel, Quellen, Dank."""
+    """Alle Seiten eines Decks in Reihenfolge: Titel, je Teil eine Trennseite plus Kapitel, Quellen, Glossar, Dank."""
     seq = [{"slug": "index", "title": plain(deck["title"]), "short": "Start", "kind": "cover", "part": None}]
     num = 0
     for pi, part in enumerate(deck["parts"]):
@@ -82,6 +84,7 @@ def sequence(deck):
                 c["num"] = num
             seq.append(c)
     seq.append({"slug": "quellen", "title": "Quellen", "short": "Quellen", "kind": "sources", "part": None})
+    seq.append(dict(CHAPTERS["glossar"], slug="glossar", short="Glossar", part=None))
     seq.append({"slug": "danke", "title": "Vielen Dank", "short": "Danke", "kind": "closing", "part": None})
     return seq
 
@@ -91,8 +94,9 @@ def href_for(slug):
 
 
 def resolve(fragment, deck_slugs, cited, where=""):
-    """[[ref:a,b]] -> Fussnoten-Links; href="@slug" -> Link im Deck (fehlt die Seite im Deck, bleibt nur der Text)."""
-    known = {s["id"] for s in SOURCES}
+    """[[ref:a,b]] -> Fussnoten-Links (öffnen die Quelle in neuem Tab); href="@slug" -> Link im Deck (fehlt die Seite im Deck, bleibt nur der Text)."""
+    urls = {s["id"]: s.get("url") for s in SOURCES}
+    known = set(urls)
     missing = []
 
     def ref_sub(m):
@@ -104,7 +108,12 @@ def resolve(fragment, deck_slugs, cited, where=""):
             if rid not in cited:
                 cited.append(rid)
             n = cited.index(rid) + 1
-            parts.append(f'<a href="quellen.html#src-{rid}" title="Quelle {n}">{n}</a>')
+            # Direkt zur Quelle in einem neuen Tab: so bleibt die Folie stehen. Ohne URL zur Quellenseite.
+            if urls[rid]:
+                parts.append(f'<a href="{html.escape(urls[rid], quote=True)}" target="_blank" rel="noopener" '
+                             f'title="Quelle {n} in neuem Tab öffnen">{n}</a>')
+            else:
+                parts.append(f'<a href="quellen.html#src-{rid}" title="Quelle {n}">{n}</a>')
         return '<sup class="ref">' + ", ".join(parts) + "</sup>"
 
     fragment = re.sub(r"\[\[ref:([^\]]+)\]\]", ref_sub, fragment)
@@ -123,7 +132,16 @@ def resolve(fragment, deck_slugs, cited, where=""):
 
 def fragment_for(slug, deck_slugs, cited, deck_id):
     path = os.path.join(HERE, "content", CHAPTERS[slug].get("file", slug) + ".html")
-    return normalize_de(resolve(read(path).replace("{{deck}}", deck_id), deck_slugs, cited, slug))
+    text = read(path).replace("{{deck}}", deck_id)
+    if slug == "glossar":  # ein Begriff pro Zeile; data-decks nennt die Stufen, in denen er vorkommt
+        keep = []
+        for line in text.split("\n"):
+            m = re.search(r' data-decks="([^"]*)"', line)
+            if m and deck_id not in m.group(1).split():
+                continue
+            keep.append(re.sub(r' data-decks="[^"]*"', "", line))
+        text = "\n".join(keep)
+    return normalize_de(resolve(text, deck_slugs, cited, slug))
 
 
 # ---------------------------------------------------------------------------
@@ -142,7 +160,7 @@ def toc_html(deck, seq, current_slug=None):
             out.append(f'<li><a href="{href_for(item["slug"])}"{cur}><span class="n">{n}</span><span>{item["short"]}</span></a></li>')
         out.append("</ol></div>")
     out.append('<div class="toc-part"><h3>Mehr</h3><ol>')
-    for slug, label in (("index", "Titelseite"), ("quellen", "Quellen"), ("danke", "Kontakt")):
+    for slug, label in (("index", "Titelseite"), ("quellen", "Quellen"), ("glossar", "Glossar"), ("danke", "Kontakt")):
         out.append(f'<li><a href="{href_for(slug)}"><span class="n">·</span><span>{label}</span></a></li>')
     out.append('<li><a href="../index.html"><span class="n">·</span><span>Alle drei Stufen</span></a></li>')
     out.append("</ol></div></div></dialog>")
@@ -243,7 +261,8 @@ def article_html(deck, item, i, seq, cited, bodies):
         return f'<article class="page" {attr_s}><h1>Quellen</h1>{sources_body(cited)}</article>'
     frag = bodies[slug]
     if kind == "page":
-        return f'<article class="page" {attr_s}>{eyebrow(deck, item)}<h1>{item["title"]}</h1>{frag}</article>'
+        head = eyebrow(deck, item) if item.get("part") is not None else ""
+        return f'<article class="page" {attr_s}>{head}<h1>{item["title"]}</h1>{frag}</article>'
     if "<!-- /slide -->" not in frag:
         raise SystemExit(f"{slug}: Fragment braucht <!-- /slide --> nach dem Lead")
     lead, rest = frag.split("<!-- /slide -->", 1)
@@ -258,6 +277,139 @@ def article_html(deck, item, i, seq, cited, bodies):
     cls = "chapter wide" if item.get("wide") else "chapter"
     return (f'<article class="{cls}" {attr_s}><div class="col-text">{head}{notes}</div>'
             f'<div class="col-fig">{figure}</div>{more}</article>')
+
+
+# ---------------------------------------------------------------------------
+# Markdown-Export: der Text aller Folien in einer Datei
+# ---------------------------------------------------------------------------
+class _ToMarkdown(HTMLParser):
+    """Wandelt ein Folien-Fragment in Markdown um. Interaktive Figuren haben keinen Text und fallen weg."""
+    SKIP = {"script", "style", "svg", "button", "input", "select", "textarea", "img"}
+    BLOCK = {"p", "div", "section", "figure", "figcaption", "dl", "dd", "blockquote", "summary", "details", "header"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.skip, self.pre, self.lists, self.href = [], 0, False, [], []
+
+    def _nl(self, n=2):
+        text = "".join(self.out).rstrip(" ")
+        have = len(text) - len(text.rstrip("\n"))
+        self.out = [text + "\n" * max(0, n - have)] if text else []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in self.SKIP or "hidden" in a:
+            self.skip += 1
+            return
+        if self.skip:
+            if tag not in ("br", "hr", "input", "img"):
+                self.skip += 1
+            return
+        if tag == "pre":
+            self._nl(); self.out.append("```\n"); self.pre = True
+        elif tag in ("h2", "h3", "h4"):
+            self._nl(); self.out.append("#### ")
+        elif tag == "dt":
+            self._nl(); self.out.append("**")
+        elif tag in ("ul", "ol"):
+            self._nl(1 if self.lists else 2); self.lists.append([tag, 0])
+        elif tag == "li":
+            self._nl(1)
+            kind = self.lists[-1] if self.lists else ["ul", 0]
+            kind[1] += 1
+            self.out.append("  " * (len(self.lists) - 1) + (f"{kind[1]}. " if kind[0] == "ol" else "- "))
+        elif tag in ("b", "strong"):
+            self.out.append("**")
+        elif tag in ("em", "i"):
+            self.out.append("*")
+        elif tag == "kbd":
+            self.out.append("`")
+        elif tag == "br":
+            self.out.append("\n" if self.pre else " ")
+        elif tag == "a":
+            self.href.append(a.get("href", "")); self.out.append("[")
+        elif tag == "sup":
+            self.out.append(" (Quelle ")
+        elif tag in self.BLOCK:
+            self._nl()
+
+    def handle_endtag(self, tag):
+        if self.skip:
+            self.skip -= 1
+            return
+        if tag == "pre":
+            self._nl(1); self.out.append("```\n\n"); self.pre = False
+        elif tag in ("h2", "h3", "h4"):
+            self._nl()
+        elif tag == "dt":
+            self.out.append("**"); self._nl(1)
+        elif tag in ("ul", "ol"):
+            if self.lists:
+                self.lists.pop()
+            self._nl(2 if not self.lists else 1)
+        elif tag in ("b", "strong"):
+            self.out.append("**")
+        elif tag in ("em", "i"):
+            self.out.append("*")
+        elif tag == "kbd":
+            self.out.append("`")
+        elif tag == "a":
+            href = self.href.pop() if self.href else ""
+            self.out.append(f"]({href})" if href.startswith("http") else "]")
+        elif tag == "sup":
+            self.out.append(")")
+        elif tag in self.BLOCK:
+            self._nl()
+
+    def handle_data(self, data):
+        if self.skip:
+            return
+        if self.pre:
+            self.out.append(data)
+        else:
+            text = re.sub(r"\s+", " ", data)
+            if text.strip() or (self.out and not self.out[-1].endswith(("\n", " "))):
+                self.out.append(text)
+
+    def result(self):
+        text = "".join(self.out)
+        text = re.sub(r"\[([^\]\[]*)\](?!\()", r"\1", text)      # Links ohne Ziel: nur der Text
+        text = re.sub(r"\*\*\s*\*\*", "", text)
+        text = re.sub(r"[ \t]+\n", "\n", text)
+        return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def to_markdown(fragment):
+    parser = _ToMarkdown()
+    parser.feed(fragment.replace("<!-- /slide -->", ""))
+    return parser.result()
+
+
+def build_markdown(deck, seq, cited, bodies):
+    """Schreibt <deck>/ki-prompting-<deck>.md: Titel, Teile, Folientext, Quellen."""
+    by_id = {s["id"]: s for s in SOURCES}
+    site = f'{SITE["title"]} · {deck["level"]}'
+    out = [f'# {plain(deck["title"])}', f'{SITE["kicker"]} · {deck["kicker"]}. {deck["date"]}.',
+           "Der Text aller Folien dieser Schulung. Interaktive Figuren sind nur online sichtbar."]
+    for item in seq:
+        kind = item["kind"]
+        if kind == "divider":
+            out.append(f'## {plain(item["title"])}')
+            if item.get("sub"):
+                out.append(item["sub"])
+        elif kind in ("chapter", "page"):
+            body = to_markdown(bodies[item["slug"]])
+            num = f'{item["num"]:02d} · ' if item.get("num") else ""
+            out.append(f'### {num}{plain(item["title"])}')
+            if body:
+                out.append(body)
+        elif kind == "sources" and cited:
+            out.append("## Quellen")
+            out.append("\n".join(f'{n}. {by_id[rid]["text"]} {by_id[rid].get("url", "")}'.rstrip()
+                                 for n, rid in enumerate(cited, 1)))
+    name = f'ki-prompting-{deck["id"]}.md'
+    write(os.path.join(ROOT, deck["id"], name), normalize_de("\n\n".join(out)) + "\n")
+    return name
 
 
 # ---------------------------------------------------------------------------
@@ -340,6 +492,7 @@ def build_deck(deck):
           head_html(site) + f'<body data-mode="print" data-deck="{deck["id"]}" data-site="{html.escape(site)}"><div class="app-root">'
           f'<main id="main">{printed}</main></div>'
           '<script src="../assets/app.js"></script><script src="../assets/widgets.js"></script></body></html>')
+    build_markdown(deck, seq, cited, bodies)
     n_ch = sum(1 for it in seq if it["kind"] == "chapter")
     print(f'{deck["id"]}: {len(seq)} Seiten, davon {n_ch} Kapitel, {len(cited)} Quellen')
 
