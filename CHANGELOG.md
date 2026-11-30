@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.7.0] - 2026-11-30
+Umsetzung der Rückmeldungen aus den ersten vier Durchführungen (80 Feedbacks).
+### Added
+- Seite «Fragen bis hierhin?» in der Mitte des Inputs, in allen drei Decks
+- Seite «Jetzt bist du dran» vor den Übungen: 5 Minuten Pause, 15 Minuten Übung, 5 Minuten Formular
+- Glossar nach den Quellen, pro Stufe nur die dort verwendeten Begriffe
+- Folieninhalt als Markdown-Datei, zum Herunterladen neben den PDFs
+- Übungen mit Spracheingabe: Ausweg über Teams, wenn der Browser das Mikrofon sperrt
+### Changed
+- Ablauf-Seiten nennen die Teile des Decks und den roten Faden
+- Fussnoten öffnen die Quelle direkt in einem neuen Tab statt auf der Quellenseite
+- «Derselbe Prompt in drei KIs» und Übung 2 (Intermediate): Ladenöffnungszeiten 2027 von Ebikon statt der kurzen Baustellenmeldung von Horw
+- «Gemeindealltag»: Horw mit dem neuen Fussweg Grüneggstrasse
+- Übung 2 in Beginner und Intermediate ist als Zusatz für Schnelle markiert, die Übung im Advanced auf 15 Minuten ausgelegt
+
 ## [0.6.0] - 2026-11-25
 ### Added
 - Kapitel «Drei Regeln, wenn ein Agent getäuscht wird» (Intermediate nach «Was ist ein Agent», Advanced nach «Risiken»): Entwurf statt Versand, minimale Rechte, Rückfrage nur bei unumkehrbaren Schritten, dazu die drei Kreise nach Simon Willison und die Regel «höchstens zwei» von Meta. Quellen am Original geprüft
