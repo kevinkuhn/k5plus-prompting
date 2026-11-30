@@ -460,9 +460,9 @@ Horw · Text vereinfachen
 
 #### Baustelle in zwei Sätzen erklären
 
-Auftrag: Kurzinfo für den Aushang. Kontext: die Mitteilung zur Hergiswilerstrasse. Form: einfache Sprache, zwei Sätze, Datum zuerst.
+Auftrag: Kurzinfo für den Aushang. Kontext: die Mitteilung zum neuen Fussweg zwischen Grüneggstrasse und Roseneggweg. Form: einfache Sprache, zwei Sätze, Datum zuerst.
 
-9. November bis 4. Dezember 2026, Verkehr einspurig. (Quelle [17](https://www.horw.ch/aktuellesinformationen/3043273))
+Baubeginn 16. November 2026, Bauende voraussichtlich Ende Februar 2027. (Quelle [17](https://www.horw.ch/aktuellesinformationen/3040246))
 
 Luzern · Fragen vorbereiten
 
@@ -855,7 +855,7 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 14. Stadt Kriens. Wohnbaureglement der Stadt Kriens vom 28. Mai 2026 (Erlass Nr. 7906, gültig ab 1. November 2026). https://www.stadt-kriens.ch/stadtbuero/dienstleistungen/rechtssammlung.page/508
 15. Gemeinde Ebikon (18. November 2026). Einwohnerrat genehmigt Budget 2027 und Kredit für Gebiet Bahnhof Ost. https://www.ebikon.ch/news/einwohnerrat-genehmigt-budget-2027-und-kredit-fuer-gebiet-bahnhof-ost
 16. Wei, J. et al. (2022). Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. NeurIPS 2022, arXiv:2201.11903. https://arxiv.org/abs/2201.11903
-17. Gemeinde Horw (6. November 2026). Bauarbeiten auf der Hergiswilerstrasse. https://www.horw.ch/aktuellesinformationen/3043273
+17. Gemeinde Horw (11. November 2026). Neuer Fussweg zwischen Grüneggstrasse und Roseneggweg. https://www.horw.ch/aktuellesinformationen/3040246
 18. Stadt Luzern (29. Oktober 2026). Stadtluzerner Mindestlohn 2027 beträgt 23 Franken – Kontrollstrukturen sind im Aufbau. https://www.stadtluzern.ch/aktuelles/newslist/3034615
 19. Gemeinde Emmen (10. November 2026). Parkgebühren: Einwohnerrat stellt sich hinter die Erhöhung. https://www.emmen.ch/aktuellesinformationen/3045409
 20. Anthropic. Reduce hallucinations (Entwicklerdokumentation; «Ich weiss es nicht» erlauben, direkte Zitate verlangen, Aussagen mit Belegen prüfen lassen). https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations

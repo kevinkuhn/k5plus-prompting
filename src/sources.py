@@ -24,9 +24,12 @@ OWN = [
     {"id": "emmen-parkgebuehren", "group": "k5",
      "text": "Gemeinde Emmen (10. November 2026). Parkgebühren: Einwohnerrat stellt sich hinter die Erhöhung.",
      "url": "https://www.emmen.ch/aktuellesinformationen/3045409"},
-    {"id": "horw-hergiswilerstrasse", "group": "k5",
-     "text": "Gemeinde Horw (6. November 2026). Bauarbeiten auf der Hergiswilerstrasse.",
-     "url": "https://www.horw.ch/aktuellesinformationen/3043273"},
+    {"id": "horw-fussweg-gruenegg", "group": "k5",
+     "text": "Gemeinde Horw (11. November 2026). Neuer Fussweg zwischen Grüneggstrasse und Roseneggweg.",
+     "url": "https://www.horw.ch/aktuellesinformationen/3040246"},
+    {"id": "ebikon-ladenoeffnung-2027", "group": "k5",
+     "text": "Gemeinde Ebikon (4. November 2026). Ladenöffnungszeiten 2027 in Ebikon publiziert.",
+     "url": "https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert"},
 ]
 
 SOURCES, _seen = [], set()

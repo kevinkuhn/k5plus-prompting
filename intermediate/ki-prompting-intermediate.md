@@ -524,19 +524,22 @@ Wir schicken **denselben Prompt an drei KIs** und vergleichen. Die Unterschiede 
 Der Prompt
 
 ```
-Schreibe aus der folgenden Mitteilung eine Kurzinformation für die Website der Gemeinde.
-Zielgruppe: Anwohnerinnen und Anwohner. Form: höchstens 60 Wörter, Sie-Form, das Datum im ersten Satz, Schweizer Rechtschreibung.
-Regeln: Ändere keine Daten. Füge nichts hinzu, was nicht in der Mitteilung steht.
+Schreibe aus der folgenden Mitteilung eine Kurzinformation für den Newsletter der Gemeinde.
+Zielgruppe: Einwohnerinnen und Einwohner. Form: höchstens 80 Wörter, Sie-Form, Schweizer Rechtschreibung.
+Regeln: Ändere keine Daten und Zeiten. Füge nichts hinzu, was nicht in der Mitteilung steht.
 
-Mitteilung der Gemeinde Horw vom 6. November 2026:
-«Von Montag, 9. November, bis Freitag, 4. Dezember 2026, werden auf der Hergiswilerstrasse im Bereich der Zentrale Spier Kabelschutzrohre verlegt. Während der Bauarbeiten wird der Verkehr im Baustellenbereich einspurig geführt und durch einen Verkehrsdienst geregelt. Ausserhalb der Arbeitszeiten wird der Graben mit befahrbaren Stahlplatten abgedeckt, sodass der Verkehr wieder zweispurig verkehren kann. Es ist mit Verkehrsbehinderungen zu rechnen.»
+Mitteilung der Gemeinde Ebikon vom 4. November 2026
+(Quelle: https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert):
+«Verkaufsgeschäfte in Ebikon dürfen von Montag bis Donnerstag bis 19 Uhr geöffnet haben. Am Freitag ist Abendverkauf bis 21 Uhr, am Samstag schliessen die Geschäfte um 17 Uhr. Ebenfalls um 17 Uhr ist am Vorabend eines öffentlichen Ruhetags Ladenschluss.»
+«An allen Sonntagen und an den Feiertagen bleiben die Geschäfte geschlossen. Fällt ein Freitag auf einen Feiertag oder auf Heiligabend und Silvester, wird der Abendverkauf auf den Mittwoch davor vorverschoben. 2027 betrifft dies den 24. März sowie den 22. und 29. Dezember. Berchtoldstag, Ostermontag und Pfingstmontag gelten als Werktage. Die Geschäfte entscheiden selbst, ob sie an diesen Tagen öffnen.»
+«Im Dezember gibt es zwei Sonntagsverkäufe: am 12. und am 19. Dezember, jeweils von 10 bis 17 Uhr. An Mariä Empfängnis, dem 8. Dezember, dürfen die Geschäfte von 8 bis 18.30 Uhr öffnen, empfohlen sind 10 bis 17 Uhr. Für diese Verkaufstage braucht es keine Bewilligung der Gemeinde.»
 ```
 
 Worauf wir achten
 
-Tool 1Tool 2Tool 3 Hält es die 60 Wörter ein? Stimmen beide Daten? Steht etwas drin, das nicht in der Mitteilung steht? Ton: Würde ich das so veröffentlichen?
+Tool 1Tool 2Tool 3 Hält es die 80 Wörter ein? Stimmen die drei vorverschobenen Abendverkäufe (24. März, 22. und 29. Dezember)? 8. Dezember: «erlaubt» und «empfohlen» auseinandergehalten? Steht etwas drin, das nicht in der Mitteilung steht? Ton: Würde ich das so veröffentlichen?
 
-Live in der Schulung. Die Mitteilung stammt von der Gemeinde Horw und ist öffentlich. (Quelle [19](https://www.horw.ch/aktuellesinformationen/3043273))
+Live in der Schulung. Die Mitteilung stammt von der Gemeinde Ebikon und ist öffentlich. (Quelle [19](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert).
 
 Wichtiger als das Tool ist der Prompt. Ein guter Prompt liefert in allen drei Tools ein brauchbares Ergebnis, ein vager in keinem.
 
@@ -893,22 +896,25 @@ Ergebnis einfügen
 Derselbe Prompt in **zwei Tools**. Danach gibst du deinen Stil vor und vergleichst noch einmal.
 
 1. **Zweimal senden.** Kopiere Prompt 1 in zwei verschiedene Tools.
-2. **Vergleichen.** Länge eingehalten? Beide Daten richtig? Steht etwas drin, das in der Mitteilung fehlt?
-3. **Stil vorgeben.** Schicke im besseren der beiden Tools Prompt 2 hinterher.
-4. **Urteilen.** Würdest du den Text so veröffentlichen? Was änderst du von Hand?
+2. **Vergleichen.** Länge eingehalten? Stimmen die drei vorverschobenen Abendverkäufe? Steht etwas drin, das in der Mitteilung fehlt?
+3. **Genau hinschauen.** Am 8. Dezember sind 8 bis 18.30 Uhr erlaubt, empfohlen sind 10 bis 17 Uhr. Welche Zeit nennt das Tool, und sagt es, welche es ist?
+4. **Stil vorgeben.** Schicke im besseren der beiden Tools Prompt 2 hinterher.
+5. **Urteilen.** Würdest du den Text so veröffentlichen? Was änderst du von Hand?
 
 **Fertig?** Ersetze den Mustertext in Prompt 2 durch zwei Absätze aus einem eigenen, nicht vertraulichen Text.
 
 Prompt 1
 
 ```
-Schreibe aus der folgenden Mitteilung eine Kurzinformation für die Website der Gemeinde.
-Zielgruppe: Anwohnerinnen und Anwohner. Form: höchstens 60 Wörter, Sie-Form, das Datum im ersten Satz, Schweizer Rechtschreibung.
-Regeln: Ändere keine Daten. Füge nichts hinzu, was nicht in der Mitteilung steht.
+Schreibe aus der folgenden Mitteilung eine Kurzinformation für den Newsletter der Gemeinde.
+Zielgruppe: Einwohnerinnen und Einwohner. Form: höchstens 80 Wörter, Sie-Form, Schweizer Rechtschreibung.
+Regeln: Ändere keine Daten und Zeiten. Füge nichts hinzu, was nicht in der Mitteilung steht.
 
-Mitteilung der Gemeinde Horw vom 6. November 2026
-(Quelle: https://www.horw.ch/aktuellesinformationen/3043273):
-«Von Montag, 9. November, bis Freitag, 4. Dezember 2026, werden auf der Hergiswilerstrasse im Bereich der Zentrale Spier Kabelschutzrohre verlegt. Während der Bauarbeiten wird der Verkehr im Baustellenbereich einspurig geführt und durch einen Verkehrsdienst geregelt. Ausserhalb der Arbeitszeiten wird der Graben mit befahrbaren Stahlplatten abgedeckt, sodass der Verkehr wieder zweispurig verkehren kann. Es ist mit Verkehrsbehinderungen zu rechnen.»
+Mitteilung der Gemeinde Ebikon vom 4. November 2026
+(Quelle: https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert):
+«Verkaufsgeschäfte in Ebikon dürfen von Montag bis Donnerstag bis 19 Uhr geöffnet haben. Am Freitag ist Abendverkauf bis 21 Uhr, am Samstag schliessen die Geschäfte um 17 Uhr. Ebenfalls um 17 Uhr ist am Vorabend eines öffentlichen Ruhetags Ladenschluss.»
+«An allen Sonntagen und an den Feiertagen bleiben die Geschäfte geschlossen. Fällt ein Freitag auf einen Feiertag oder auf Heiligabend und Silvester, wird der Abendverkauf auf den Mittwoch davor vorverschoben. 2027 betrifft dies den 24. März sowie den 22. und 29. Dezember. Berchtoldstag, Ostermontag und Pfingstmontag gelten als Werktage. Die Geschäfte entscheiden selbst, ob sie an diesen Tagen öffnen.»
+«Im Dezember gibt es zwei Sonntagsverkäufe: am 12. und am 19. Dezember, jeweils von 10 bis 17 Uhr. An Mariä Empfängnis, dem 8. Dezember, dürfen die Geschäfte von 8 bis 18.30 Uhr öffnen, empfohlen sind 10 bis 17 Uhr. Für diese Verkaufstage braucht es keine Bewilligung der Gemeinde.»
 ```
 
 Prompt 2 · im selben Gespräch
@@ -918,10 +924,10 @@ Schreibe den Text neu im Stil des folgenden Musters: gleiche Satzlänge, gleiche
 Regeln: Fliesstext ohne Aufzählungspunkte und ohne Fettdruck. Keine Einleitungs- und Schlussfloskeln. Keine Gedankenstriche.
 
 Muster:
-«Ab Montag wird an der Dorfstrasse gebaut. Die Arbeiten dauern drei Wochen. Bitte rechnen Sie in dieser Zeit mit Wartezeiten und weichen Sie wenn möglich aus.»
+«Ab Januar gelten am Schalter neue Öffnungszeiten. Wir sind von Montag bis Freitag für Sie da. Am Samstag bleibt der Schalter geschlossen.»
 ```
 
-Zitat aus der Mitteilung der Gemeinde Horw. (Quelle [19](https://www.horw.ch/aktuellesinformationen/3043273)) [Zur Mitteilung](https://www.horw.ch/aktuellesinformationen/3043273). Der Text ist öffentlich und darf in jedes Tool. Das Muster in Prompt 2 ist erfunden.
+Auszüge aus der Mitteilung der Gemeinde Ebikon vom 4. November 2026. (Quelle [19](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert). Der Text ist öffentlich und darf in jedes Tool. Das Muster in Prompt 2 ist erfunden.
 
 ### Ein Experiment
 
@@ -1103,7 +1109,7 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 16. Anthropic. Prompting best practices, Abschnitt «Use examples effectively» (Entwicklerdokumentation, 2026; ersetzt die frühere Seite zu Multishot-Prompting). https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively
 17. Anthropic. System prompts – Release Notes (veröffentlichte Systemprompts von claude.ai und der Claude-Apps, pro Modell datiert und laufend aktualisiert). https://platform.claude.com/docs/en/release-notes/system-prompts/overview
 18. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020, arXiv:2005.11401. https://arxiv.org/abs/2005.11401
-19. Gemeinde Horw (6. November 2026). Bauarbeiten auf der Hergiswilerstrasse. https://www.horw.ch/aktuellesinformationen/3043273
+19. Gemeinde Ebikon (4. November 2026). Ladenöffnungszeiten 2027 in Ebikon publiziert. https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert
 20. OpenAI (Februar 2024). Memory and new controls for ChatGPT (Blog; ChatGPT merkt sich Informationen über Chats hinweg und personalisiert Antworten). https://openai.com/index/memory-and-new-controls-for-chatgpt/
 21. OpenAI Help Center. How your data is used to improve model performance (Einstellung «Improve the model for everyone»; Business, Enterprise, Edu und API standardmässig nicht fürs Training). https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
 22. Anthropic. Models overview (Entwicklerdokumentation; Tabelle mit «Reliable knowledge cutoff» und «Training data cutoff» pro Modell, z. B. Claude Haiku 4.5: Feb. 2025). https://platform.claude.com/docs/en/models/overview
