@@ -9,3 +9,5 @@ service_account.json
 *_service_account.json
 # Arbeitskopien der Quellkapitel aus «Prompting verstehen» (Sie-Form), nur zum Nachschlagen
 src/ref-content/
+# Auswertung des Teilnehmer-Feedbacks: bleibt lokal, gehört nicht ins öffentliche Repo
+feedback/
