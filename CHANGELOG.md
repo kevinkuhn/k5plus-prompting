@@ -10,6 +10,7 @@ Umsetzung der Rückmeldungen aus den ersten vier Durchführungen (80 Feedbacks).
 - Übungen mit Spracheingabe: Ausweg über Teams, wenn der Browser das Mikrofon sperrt
 ### Changed
 - Ablauf-Seiten nennen die Teile des Decks und den roten Faden
+- Advanced beginnt mit «Kontext schlägt Rolle» als Rückblick auf den guten Prompt; der erste Teil heisst neu «Prompts» statt «Formate»
 - Fussnoten öffnen die Quelle direkt in einem neuen Tab statt auf der Quellenseite
 - «Derselbe Prompt in drei KIs» und Übung 2 (Intermediate): Ladenöffnungszeiten 2027 von Ebikon statt der kurzen Baustellenmeldung von Horw
 - «Gemeindealltag»: Horw mit dem neuen Fussweg Grüneggstrasse

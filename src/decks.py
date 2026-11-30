@@ -162,9 +162,9 @@ DECKS = [
         "take": "Arbeiten mit Markdown und HTML, Agenten konfigurieren und ihre Resultate überprüfen.",
         "parts": [
             {"title": "Start", "divider": False, "chapters": ["a-ablauf"]},
-            {"title": "Formate", "sub": "Markdown hinein, HTML heraus.",
-             "chapters": ["markdown", "html-ergebnis", "prompt-stufen"]},
-            {"title": "Agenten", "sub": "Aufsetzen: Bausteine, Schleife, Auslöser.",
+            {"title": "Prompts", "sub": "Was einen guten Prompt ausmacht. Dann: Struktur mit Markdown, Ergebnis als HTML.",
+             "chapters": ["kontext-statt-rolle", "markdown", "html-ergebnis", "prompt-stufen"]},
+            {"title": "Agenten", "sub": "Aus dem Prompt wird eine Instruktion: Bausteine, Schleife, Auslöser.",
              "chapters": ["schritte", "spektrum", "bausteine", "schleife", "ausloeser", "agent-builder", "gleiche-bausteine", "zwischenfragen"]},
             {"title": "Anbindung", "sub": "Wie der Agent an Dokumente und Systeme kommt.",
              "chapters": ["rag", "anbindung", "it-freigabe"]},
