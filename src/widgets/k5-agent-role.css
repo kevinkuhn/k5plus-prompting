@@ -1,0 +1,20 @@
+.ar .ctl { margin-bottom: 0.7rem; }
+.ar-code { min-height: 6rem; margin: 0; font-size: 0.78rem; }
+.ar-facts { list-style: none; margin: 0; padding: 0; font-size: 0.9rem; line-height: 1.4; }
+.ar-facts li { position: relative; padding-left: 1.4rem; margin-bottom: 0.3rem; }
+.ar-facts li::before { position: absolute; left: 0; font-weight: 700; }
+.ar-facts li.yes { color: var(--ink); }
+.ar-facts li.yes::before { content: "✓"; color: var(--ok); }
+.ar-facts li.no { color: var(--ink-3); text-decoration: line-through; }
+.ar-facts li.no::before { content: "✕"; color: var(--warm); }
+.ar-cases { display: grid; grid-template-columns: 1fr; gap: 0.6rem; margin-top: 0.9rem; }
+.ar-case { border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 0.8rem; font-size: 0.85rem; line-height: 1.4; }
+.ar-case .k { display: block; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 0.2rem; }
+.ar-case q { display: block; font-style: italic; color: var(--ink-2); }
+.ar-case q::before, .ar-case q::after { content: ""; }
+.ar-case p { margin: 0.4rem 0 0; padding-left: 1.2rem; position: relative; color: var(--ink); }
+.ar-case p::before { position: absolute; left: 0; font-weight: 700; }
+.ar-case.bad { border-style: dashed; }
+.ar-case.bad p::before { content: "✕"; color: var(--warm); }
+.ar-case.good p::before { content: "✓"; color: var(--ok); }
+@container (min-width: 560px) { .ar-cases { grid-template-columns: repeat(3, 1fr); } }

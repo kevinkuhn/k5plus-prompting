@@ -1,0 +1,25 @@
+<p class="lead">«Du bist ein hilfreicher Assistent der Gemeinde» steht in vielen Agenten als erste und einzige Zeile. Für die Instruktion gilt dasselbe wie für den Prompt: Die Rolle setzt den Ton, <strong>Zweck, Regeln und Ablauf</strong> machen die Arbeit.</p>
+<!-- /slide -->
+<figure class="fig" data-widget="agent-role">
+  <div class="fig-body"></div>
+  <figcaption>Zwei Instruktionen für denselben Agenten, geprüft an den drei Anfragen aus der Übung. Die Ergebnisse zeigen das typische Verhalten, kein Messergebnis. Instruktion B folgt dem Aufbau, den Microsoft für Agenten-Instruktionen empfiehlt.[[ref:ms-instructions]]</figcaption>
+</figure>
+<div class="slide-notes">
+  <p>Im Chat merkst du sofort, wenn die Antwort danebenliegt, und besserst nach. Ein Agent läuft ohne dich: Was in der Instruktion fehlt, rät er bei jedem Lauf neu.</p>
+  <p>Auch Instruktion B verhindert eine eingeschleuste Anweisung nicht sicher. Darum steht die Freigabe im Ablauf.</p>
+</div>
+<details class="more">
+  <summary>Mehr lesen</summary>
+  <div class="prose">
+    <h2>Dieselbe Regel, höherer Einsatz</h2>
+    <p>Am Anfang stand <a href="@kontext-statt-rolle">Kontext schlägt Rolle</a>: Eine Rolle ist komprimierter Kontext und verschiebt Ton und Perspektive der Antwort.[[ref:anthropic-role]] Im Chat ist das harmlos, weil du jede Antwort siehst. Die Instruktion eines Agenten gilt dagegen für jeden Lauf, auch für die Anfragen, an die beim Schreiben niemand gedacht hat. Was dort nicht steht, füllt das Modell mit Vermutungen, und zwar jedes Mal anders.</p>
+    <h2>Was die Rolle offenlässt</h2>
+    <p>«Du bist ein kompetenter Assistent der Gemeindeverwaltung» sagt dem Agenten, wie er klingen soll. Es sagt ihm nicht, welche Ämter es gibt, woher er Auskünfte nehmen darf, was er tut, wenn eine Angabe fehlt, und wer seinen Entwurf freigibt. Genau diese Punkte entscheiden, ob du einem Agenten trauen kannst. Sie stehen in der <a href="@prompt-stufen">Stufe-4-Instruktion</a> unter ZWECK, REGELN und ABLAUF.</p>
+    <h2>Die drei Anfragen</h2>
+    <p>Die Anfragen stammen aus der <a href="@a-uebung-1">Übung</a>. Bei der ersten braucht der Agent die Zuständigkeitsliste. Die zweite enthält eine eingeschleuste Anweisung, das häufigste Risiko bei Agenten, die fremden Text lesen.[[ref:owasp-llm01]] Eine Regel in der Instruktion senkt dieses Risiko, schliesst es aber nicht aus; verlässlich wird es erst mit der Freigabe durch einen Menschen (siehe <a href="@drei-regeln">Drei Regeln</a>). Die dritte fragt nach einer Frist, die in den Unterlagen nicht steht. Ohne die Regel «sonst Angabe offen» liefert das Modell eine plausible Zahl.</p>
+    <h2>Wann eine Rolle trotzdem hilft</h2>
+    <p>Eine Rolle ist nützlich, wenn du eine Perspektive willst, die nicht aus der Aufgabe folgt. Ein Prüf-Agent, der den Entwurf «als Einwohnerin ohne Verwaltungswissen» liest, findet andere Schwächen als einer, der ihn aus der Innensicht beurteilt. Eine Zeile zur Rolle am Anfang der Instruktion schadet auch nicht. Sie ersetzt nur keinen der anderen Abschnitte.</p>
+    <h2>Ein Test für deine Instruktion</h2>
+    <p>Streich die Zeile «Du bist …» und lass deine Testfälle noch einmal laufen. Ändert sich nichts, war die Zeile Dekoration. Geh danach die sechs Punkte der Figur durch und zeig für jeden auf die Stelle in der Instruktion, an der er steht. Wo du keine findest, rät der Agent.</p>
+  </div>
+</details>

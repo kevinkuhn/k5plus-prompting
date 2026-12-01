@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.8.0] - 2026-12-01
+### Added
+- Advanced-Deck: Kapitel «Auch die Instruktion braucht Kontext, keine Rolle» nach «Vier Stufen». Eine Instruktion nur mit Rolle steht neben einer mit Zweck, Regeln und Ablauf, geprüft an den drei Anfragen aus der Übung
+
 ## [0.7.0] - 2026-11-30
 Umsetzung der Rückmeldungen aus den ersten vier Durchführungen (80 Feedbacks).
 ### Added

@@ -61,6 +61,7 @@ CHAPTERS = {
     "markdown": {"title": "<em>Markdown</em>: Struktur, die das Modell versteht", "short": "Markdown"},
     "html-ergebnis": {"title": "<em>HTML</em> als Ergebnis: ein Bericht in einer Datei", "short": "HTML als Ergebnis"},
     "prompt-stufen": {"title": "Vom einfachen Satz zur <em>Agenten-Instruktion</em>", "short": "Vier Stufen"},
+    "agent-rolle": {"title": "Auch die Instruktion braucht <em>Kontext</em>, keine Rolle", "short": "Instruktion ohne Rolle", "wide": True},
     "spektrum": {"title": "Vom Chat zum Agenten: <em>ein Spektrum</em>", "short": "Vom Chat zum Agenten"},
     "bausteine": {"title": "<em>Sechs Bausteine</em> eines Agenten", "short": "Sechs Bausteine"},
     "schleife": {"title": "So arbeitet ein Agent: <em>die Schleife</em>", "short": "Die Schleife"},
@@ -163,7 +164,7 @@ DECKS = [
         "parts": [
             {"title": "Start", "divider": False, "chapters": ["a-ablauf"]},
             {"title": "Prompts", "sub": "Was einen guten Prompt ausmacht. Dann: Struktur mit Markdown, Ergebnis als HTML.",
-             "chapters": ["kontext-statt-rolle", "markdown", "html-ergebnis", "prompt-stufen"]},
+             "chapters": ["kontext-statt-rolle", "markdown", "html-ergebnis", "prompt-stufen", "agent-rolle"]},
             {"title": "Agenten", "sub": "Aus dem Prompt wird eine Instruktion: Bausteine, Schleife, Auslöser.",
              "chapters": ["schritte", "spektrum", "bausteine", "schleife", "ausloeser", "agent-builder", "gleiche-bausteine", "zwischenfragen"]},
             {"title": "Anbindung", "sub": "Wie der Agent an Dokumente und Systeme kommt.",
