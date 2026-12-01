@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.9.0] - 2026-12-01
+### Removed
+- Beginner-Deck: Kapitel «In Runden arbeiten» und «Ein Prompt, der fast immer passt». Der Teil «Was tippe ich ein?» geht von «Kleine Schritte» direkt zu «Rückfragen»; die Ablauf-Seite nennt die beiden Kapitel nicht mehr. Die Vorlage «Standard-Prompt» bleibt auf dem Spickzettel
+
 ## [0.8.0] - 2026-12-01
 ### Added
 - Advanced-Deck: Kapitel «Auch die Instruktion braucht Kontext, keine Rolle» nach «Vier Stufen». Eine Instruktion nur mit Rolle steht neben einer mit Zweck, Regeln und Ablauf, geprüft an den drei Anfragen aus der Übung

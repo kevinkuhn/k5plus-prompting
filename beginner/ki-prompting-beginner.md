@@ -10,7 +10,7 @@ Der rote Faden: zuerst verstehen, **was das Modell tut**, dann gut fragen, dann 
 
 1. **60’ Input**
   - **Was KI kann und was nicht** – drei Begriffe, warum ein Sprachmodell rät, und warum es manchmal erfindet.
-  - **Was tippe ich ein?** – Anweisung, Kontext, Form. In Runden arbeiten. Ein Prompt, der fast immer passt.
+  - **Was tippe ich ein?** – Anweisung, Kontext, Form. Grosse Aufgaben in kleine Schritte teilen. Rückfragen verlangen.
   - **Gemeindealltag** – drei Aufgaben aus den K5-Gemeinden, alle nach demselben Muster.
   - **Vertrauen und Sicherheit** – du unterschreibst, nicht das Modell. Und die Ampel: was in welches Tool darf.
   - Dazwischen ein kurzer Halt für eure Fragen.
@@ -322,35 +322,7 @@ Du könntest ihn auch einer neuen Kollegin nicht in einem Satz übergeben. «Fü
 
 Frag dich: Was wäre das erste Zwischenergebnis, das ich jemandem zeigen könnte? Das ist dein erster Prompt. Du kannst auch das Modell fragen: «Ich möchte grosse Aufgabe. Schlage mir vor, in welche Schritte ich das teilen soll. Schreib noch nichts aus.»
 
-### 09 · In Runden arbeiten
-
-Die gute Antwort kommt selten auf die erste Nachricht. Mit jeder Runde liest das Modell **das ganze Gespräch von vorn**: deinen Auftrag, seine Antworten und deine Korrekturen.
-
-Links, was du in dieser Runde tippst. Rechts, was das Modell tatsächlich liest. Klick auf «Nächste Runde».
-
-Darum genügt in Runde 2 ein kurzer Satz wie «kürzer, förmlicher». Der Auftrag und der Entwurf sind schon im Gespräch.
-
-Und darum gilt: ein Thema pro Gespräch. Was nicht mehr dazugehört, liest das Modell trotzdem mit.
-
-Mehr lesen
-
-#### Das Modell erinnert sich nicht
-
-Es wirkt, als würde sich die KI an das Gespräch erinnern. Tatsächlich schickt das Programm bei jeder neuen Nachricht den ganzen bisherigen Verlauf mit. Das Modell liest alles neu und schreibt dann weiter.
-
-#### Gute Rückmeldungen
-
-Behandle den ersten Entwurf wie den Entwurf einer neuen Kollegin: Du schickst ihn nicht zurück mit «nochmal», du sagst, was fehlt. Nenne die Stelle und die gewünschte Änderung: «Im ersten Absatz fehlt das Datum», «Die Aufzählung als Fliesstext», «Die Anrede stimmt nicht, wir siezen».
-
-#### Neu generieren ist nicht dasselbe
-
-Der Knopf «Neu generieren» zieht nur eine neue Antwort auf denselben Verlauf. Eine Korrektur gibt dem Modell eine neue Information.
-
-#### Wann du besser neu beginnst
-
-Wird das Gespräch lang, vergisst das Modell frühere Vorgaben. Lass dir zusammenfassen, was ihr entschieden habt, beginne ein neues Gespräch und füge die Zusammenfassung als ersten Prompt ein.
-
-### 10 · Lass dir Fragen stellen
+### 09 · Lass dir Fragen stellen
 
 Du musst nicht alles vorausdenken. Bitte das Modell, **zuerst Fragen zu stellen** – es weiss besser als du, was ihm für eine gute Antwort fehlt.
 
@@ -384,44 +356,6 @@ Für eine kurze E-Mail ist der Umweg zu gross. Für alles, was grösser ist – 
 
 Antworte knapp und auf alle Fragen auf einmal; das Modell braucht keine ganzen Sätze. Und lies die Fragen als Spiegel: Wenn du eine nicht beantworten kannst, ist das nicht das Problem des Modells, sondern eine Lücke in deinem Auftrag – die du so vor dem Schreiben entdeckst und nicht danach. Wie du noch mehr Kontext mit wenig Aufwand lieferst, zeigt das Kapitel Briefing per Sprache.
 
-### 11 · Ein Prompt, der fast immer passt
-
-Wenn du nicht weisst, wie anfangen: Fülle diese **sieben Zeilen** aus. Für grosse Aufgaben gibt es einen besseren Weg: **sprich** deinen Auftrag ein.
-
-```
-Situation: Ich arbeite bei Amt/Abteilung und wir Aufgabe des Teams.
-Zielgruppe: Wer liest das Ergebnis?
-Kontext: Text, Anfrage, Protokoll, Stichworte einfügen
-Aufgabe: Was genau soll entstehen?
-Form: Länge, Ton, Sprache, Aufbau, Anrede
-Regeln: Was darf nicht vorkommen? Was ist zwingend?
-Wenn dir etwas fehlt, um das gut zu machen, frag zuerst.
-```
-
-**Tipp für grosse Aufgaben: sprechen statt tippen.** Nimm deinen Auftrag als Sprachnachricht auf, in deinen eigenen Worten, so als würdest du ein Team oder eine externe Beraterin briefen. Je genauer du beschreibst, was du willst, desto besser der Prompt und damit das Ergebnis.
-
-Die Vorlage steht auch auf dem Spickzettel. Mit «Kopieren» landet sie in der Zwischenablage.
-
-Du musst nicht jede Zeile füllen. Eine Zeile, die du weglässt, ersetzt das Modell durch eine Annahme. Bei «Form» ist das meist harmlos, bei «Kontext» nie.
-
-Mehr lesen
-
-#### Sprechen statt tippen
-
-Beim Tippen kürzen wir ab. Beim Sprechen erzählen wir: wer beteiligt ist, was schon versucht wurde, worauf es ankommt. Genau diese Angaben braucht das Modell. Die meisten KI-Tools haben ein Mikrofon im Eingabefeld; auf dem Handy geht es am einfachsten.
-
-Stell dir vor, vor dir sitzt ein Team, das die Aufgabe für dich erledigen soll: Fachleute, Kolleginnen, ein externes Büro. Erkläre ihnen zwei, drei Minuten lang, was du brauchst. Lass das Gesprochene danach von der KI ordnen: «Mach daraus ein Briefing mit Ziel, Zielgruppe, Anforderungen und offenen Fragen. Erfinde nichts.»
-
-Merksatz für jede Vorlage und jedes Briefing: Wer sind wir, was haben wir, was brauchen wir, wie soll es aussehen, was darf nicht passieren.
-
-#### Keine Zauberformel
-
-«Du bist der beste Experte der Welt» bringt nichts. «Für den Gemeinderat, 1 Seite, drei Optionen mit Kosten» bringt alles. Die Vorlage ist nur eine Erinnerung daran, was eine neue Mitarbeiterin von dir wissen müsste.
-
-#### Speichern statt neu tippen
-
-Lege dir die Vorlage in einem Dokument oder in den Notizen ab. Die Zeile «Situation» bleibt meistens gleich; du passt nur Kontext, Aufgabe und Form an.
-
 ### Fragen bis hierhin?
 
 Kurzer Halt, bevor es weitergeht. **Zwei, drei Minuten** für das, was gerade unklar ist.
@@ -444,7 +378,7 @@ Mikrofon einschalten und fragen, oder die Frage in den Chat schreiben.
 
 Einfache Beispiele, die du morgen brauchen kannst.
 
-### 12 · Drei Beispiele aus dem Gemeindealltag
+### 10 · Drei Beispiele aus dem Gemeindealltag
 
 Drei Aufgaben, wie sie diesen Monat in den K5-Gemeinden anfallen könnten. Das Muster ist immer gleich: **Auftrag, Originaltext, gewünschte Form**.
 
@@ -499,7 +433,7 @@ Emmen berät eine Erhöhung der Parkgebühren: Die Jahresgebühr für Parkkarten
 
 Welches Tool passt, und welche Daten darf ich teilen?
 
-### 13 · Das Modell schreibt, du unterschreibst
+### 11 · Das Modell schreibt, du unterschreibst
 
 Gutes Prompten ist keine Geheimwissenschaft, sondern eine Handvoll Gewohnheiten. Die wichtigste: **Prüfen bleibt deine Aufgabe** – das Modell schreibt, du unterschreibst.
 
@@ -531,7 +465,7 @@ Exakte Fakten ohne mitgelieferte Quelle; Rechnen mit langen Zahlen; die aktuelle
 
 Prompts auf Deutsch funktionieren gut. Schweizerdeutsch verstehen die Modelle einigermassen, schreiben es aber schlecht – verlang Hochdeutsch mit Schweizer Rechtschreibung («ss» statt Eszett, Guillemets) und leg das einmal pro Gespräch fest. Weil Deutsch in den Trainingsdaten seltener ist als Englisch, braucht derselbe Text mehr Tokens (Quelle [21](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)) – für deine Arbeit spielt das kaum eine Rolle.
 
-### 14 · Wohin geht dein Prompt?
+### 12 · Wohin geht dein Prompt?
 
 Was du in ein öffentliches Chat-Tool tippst, verlässt deinen Computer und landet bei einer fremden Firma. Stell dir vor, du erzählst es **einer unbekannten Person** – die es weitererzählen darf.
 
@@ -563,7 +497,7 @@ Dein Prompt landet nicht im Internet. Aber er landet bei einem Unternehmen, das 
 
 Eine einzige Frage reicht als Filter: «Würde ich das einer fremden Person erzählen?» Wenn ja, sende. Wenn nein, brauchst du ein Tool, das deine Organisation freigegeben hat (siehe Tools in der Organisation) – oder du lässt die heiklen Teile weg.
 
-### 15 · Die Ampel: was in welches Tool darf
+### 13 · Die Ampel: was in welches Tool darf
 
 Organisationen wirken langsam, wenn sie KI-Tools einführen. Der Grund ist nicht Zögern, sondern Sorgfalt: Ein Tool für die Verwaltung muss **vertraglich abgesichert** sein, bevor Personendaten und Amtsgeheimnisse hineindürfen.
 

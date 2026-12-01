@@ -116,7 +116,7 @@ DECKS = [
             {"title": "Was KI kann und was nicht", "sub": "Was passiert eigentlich, wenn ich etwas eintippe?",
              "chapters": ["begriffe", "raten", "erfinden", "lernt-nicht", "gut-schlecht"]},
             {"title": "Was tippe ich ein?", "sub": "Die ersten eigenen Prompts.",
-             "chapters": ["prompt", "kontext-statt-rolle", "schritte", "runden", "rueckfragen", "standard-prompt", "zwischenfragen"]},
+             "chapters": ["prompt", "kontext-statt-rolle", "schritte", "rueckfragen", "zwischenfragen"]},
             {"title": "Gemeindealltag", "sub": "Einfache Beispiele, die du morgen brauchen kannst.",
              "chapters": ["alltag"]},
             {"title": "Vertrauen und Sicherheit", "sub": "Welches Tool passt, und welche Daten darf ich teilen?",
