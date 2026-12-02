@@ -866,11 +866,15 @@ Du arbeitest für dich, mit dem KI-Tool, das dir zur Verfügung steht. Zur Übun
 
 Zum Schluss trägst du deine Idee und deine Rückmeldung ein.
 
-**Schnell fertig?** Vergleiche deine Instruktion mit der Musterlösung auf der Übungsseite. Die Seiten bleiben online, du kannst später weitermachen.
+**Schnell fertig?** Vergleiche deine Instruktion mit der Musterlösung auf der Übungsseite. Darunter findest du weitere Übungen zum Auswählen, mit Beispielen aus deiner Abteilung. Alles bleibt online, auch für später.
 
 Kommst du nicht weiter, schreib in den Chat oder schalte das Mikrofon ein. Ich bin die ganze Zeit da.
 
 ### Übung: Per Sprache zur Agenten-Instruktion
+
+Deine Abteilung
+
+Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
 
 15 Minutenalleinein KI-Tool deiner Wahl
 
@@ -884,6 +888,26 @@ Du beschreibst einen Agenten **per Sprache**, lässt dir daraus die Instruktion 
 6. **Nachschärfen, wenn die Zeit reicht.** Ergänze die Regel, die gefehlt hat, und teste denselben Fall noch einmal.
 
 **Fertig?** Vergleiche deine Instruktion mit der Musterlösung unten. Was steht dort, woran du nicht gedacht hast?
+
+Lieber ein Agent aus deiner Abteilung?
+
+**Allgemein:** Der Agent kürzt Medienmitteilungen der Gemeinde zu einer Kurzinformation für den Newsletter und markiert, was unklar ist.
+
+**Einwohnerdienste:** Der Agent beantwortet Anfragen zu Zuzug, Wegzug und Ausweisen aus den Merkblättern, als Entwurf für den Schalter.
+
+**Bau und Planung:** Der Agent prüft eingehende Baugesuche auf vollständige Unterlagen und listet auf, welche Beilagen fehlen.
+
+**Finanzen und Steuern:** Der Agent vergleicht jeden Monat Budget und Ist-Zahlen und entwirft einen Kommentar zu den grössten Abweichungen.
+
+**Soziales und Beratung:** Der Agent führt aus öffentlichen Angebotsseiten eine aktuelle Übersicht der Unterstützungsangebote für Familien.
+
+**Bildung und Schule:** Der Agent entwirft aus Terminliste und Protokollen den monatlichen Elternbrief.
+
+**Personal:** Der Agent beantwortet wiederkehrende Fragen der Mitarbeitenden aus dem Personalreglement, als Entwurf für das HR.
+
+**Infrastruktur und IT:** Der Agent weist Schadenmeldungen aus dem Formular der zuständigen Stelle zu und führt die Übersicht.
+
+Sprich diesen Agenten ein statt des Kontaktformulars. Die drei Testanfragen schreibst du dann selbst: eine gewöhnliche, eine mit einer fehlenden Angabe und eine mit einer eingeschleusten Anweisung.
 
 Gemeinde, Ämterliste und Anfragen sind erfunden. Nichts davon ist vertraulich. Du kannst auch einen eigenen, nicht vertraulichen Ablauf nehmen.
 
@@ -985,6 +1009,160 @@ Sozialdienst: wirtschaftliche Hilfe, Beratung
 Werkhof: Strassen, Unterhalt, öffentlicher Grund, Entsorgung
 </zuständigkeiten>
 ```
+
+#### Weiter üben: such dir etwas aus
+
+Noch Zeit, oder später am Arbeitsplatz? Jede Übung dauert 10 bis 20 Minuten und läuft mit deinen eigenen Unterlagen. Das Beispiel richtet sich nach der Abteilung, die du oben gewählt hast. Für alle gilt die Ampel: Nimm öffentliche Unterlagen, oder entferne zuerst Namen und Fallangaben.
+
+**Zwei Listen abgleichen**15 MinutenDie KI findet Unterschiede schnell, zählt aber unzuverlässig. Du lernst, wo du nachprüfst und wann eine Formel besser ist.
+
+**Allgemein:** Die Traktandenliste und das Protokoll: Fehlt zu einem Traktandum der Beschluss?
+
+**Einwohnerdienste:** Zwei Fassungen eines Strassen- oder Formularverzeichnisses: Was fehlt in welcher?
+
+**Bau und Planung:** Die Liste der eingereichten Pläne und die Checkliste der verlangten Unterlagen.
+
+**Finanzen und Steuern:** Zwei Auswertungen desselben Monats: Welche Konten oder Kostenstellen weichen ab?
+
+**Soziales und Beratung:** Zwei Übersichten der Unterstützungsangebote: Was ist neu, was fehlt?
+
+**Bildung und Schule:** Der Jahresplan und der Raumplan: Wo überschneiden sich Anlässe?
+
+**Personal:** Die Stellenbeschreibung und das Inserat: Fehlt eine Anforderung?
+
+**Infrastruktur und IT:** Das Geräteverzeichnis und die Inventarliste.
+
+1. **Zwei Listen wählen.** Je 10 bis 30 Zeilen, ohne Personendaten.
+2. **Senden.** Die KI führt nur auf, was fehlt oder abweicht.
+3. **Nachzählen.** Stimmt die Anzahl Einträge pro Liste? Prüfe drei Zeilen der Tabelle von Hand.
+4. **Formel verlangen.** Schreib: «Gib mir eine Excel-Formel, die denselben Abgleich macht.» Bei langen Listen rechnet Excel, nicht das Sprachmodell.
+
+```
+Unten stehen zwei Listen. Vergleiche sie Zeile für Zeile.
+Ausgabe als Tabelle: Eintrag | in Liste A | in Liste B | Unterschied.
+Führe nur Einträge auf, die fehlen oder abweichen. Schreibe darunter, wie viele Einträge jede Liste hat.
+Sind zwei Einträge ähnlich, aber nicht gleich geschrieben, führst du sie als «unsicher» auf und entscheidest nicht selbst.
+
+Liste A:
+einfügen
+
+Liste B:
+einfügen
+```
+
+**Eine Unterlage gegen Vorgaben prüfen**15 MinutenVorgabe für Vorgabe, mit wörtlichem Zitat. Zwei Durchläufe zeigen dir, wo die KI unsicher ist.
+
+**Allgemein:** Ein Entwurf für die Website, geprüft gegen eure Schreibweisungen.
+
+**Einwohnerdienste:** Ein Formular, geprüft gegen das Merkblatt: Wird alles abgefragt, was verlangt ist?
+
+**Bau und Planung:** Ein Baubeschrieb oder ein Konzept, geprüft gegen einen Artikel des Reglements.
+
+**Finanzen und Steuern:** Ein Kreditantrag, geprüft gegen die Vorgaben eures Finanzreglements.
+
+**Soziales und Beratung:** Ein Merkblatt, geprüft gegen die Regeln für einfache Sprache.
+
+**Bildung und Schule:** Ein Konzept, geprüft gegen die Vorgaben, die dafür gelten.
+
+**Personal:** Ein Stelleninserat, geprüft gegen eure Vorgaben für Sprache und Aufbau.
+
+**Infrastruktur und IT:** Eine Offerte, geprüft gegen das Pflichtenheft: Was ist nicht abgedeckt?
+
+1. **Zwei Texte wählen.** Die Vorgaben (Checkliste, Artikel, Weisung) und die Unterlage, die sie erfüllen soll.
+2. **Senden.** Du erhältst eine Zeile pro Vorgabe.
+3. **Nachlesen.** Prüfe zwei Zeilen mit «erfüllt» und jede mit «nicht erkennbar».
+4. **Zweiter Durchlauf.** Neues Gespräch, derselbe Prompt. Wo die beiden Tabellen abweichen, schaust du selbst hin.
+
+```
+Prüfe die Unterlage unten gegen die Vorgaben.
+Ausgabe als Tabelle: Vorgabe | erfüllt, teilweise, nicht erfüllt oder nicht erkennbar | Stelle in der Unterlage (wörtlich) | Bemerkung.
+Regeln: Eine Zeile pro Vorgabe, in der Reihenfolge der Vorgaben. «Erfüllt» nur mit Zitat. Bewerte nichts, was in den Vorgaben nicht steht.
+
+Vorgaben:
+einfügen
+
+Unterlage:
+einfügen
+```
+
+**Recherchieren, mit Quellen zum Anklicken**15 MinutenEin Vergleich aus dem Web ist nur so gut wie seine Links. Du öffnest sie.
+
+**Allgemein:** Wie informieren drei andere Gemeinden über Baustellen und Anlässe?
+
+**Einwohnerdienste:** Welche Schalterdienste bieten vergleichbare Gemeinden online an?
+
+**Bau und Planung:** Wie regeln andere Gemeinden Solaranlagen oder die Kurzzeitvermietung?
+
+**Finanzen und Steuern:** Was verlangen vergleichbare Gemeinden für dieselbe Gebühr oder Leistung?
+
+**Soziales und Beratung:** Welche Unterstützungsangebote gibt es in der Region für Kinder, Jugendliche und Familien?
+
+**Bildung und Schule:** Wie organisieren andere Schulen die Tagesstrukturen oder die Elterninformation?
+
+**Personal:** Welche Angebote für betriebliches Gesundheitsmanagement gibt es, und was kosten sie?
+
+**Infrastruktur und IT:** Wie lösen andere Gemeinden die Raumreservation oder die Störungsmeldung?
+
+1. **Tool wählen.** Eines mit Websuche, zum Beispiel Perplexity, Copilot oder Gemini.
+2. **Senden.** Trage Frage und drei Kriterien ein.
+3. **Links öffnen.** Mindestens zwei. Steht die Angabe wirklich auf der Seite, und von wann ist sie?
+4. **Nachfragen.** «Welche Angabe in der Tabelle ist am unsichersten, und warum?»
+
+```
+Recherchiere im Web: Frage.
+Vergleiche drei Gemeinden oder Anbieter nach diesen Kriterien: Kriterium 1, Kriterium 2, Kriterium 3.
+Ausgabe als Tabelle, eine Zeile pro Gemeinde oder Anbieter. In jeder Zelle steht der Link zur Seite, auf der du die Angabe gefunden hast.
+Regeln: Nur Angaben, die auf einer Seite stehen. Was du nicht findest, schreibst du als «nicht gefunden». Nenne das Datum der Seite, wenn es dasteht.
+```
+
+**Eine Instruktion für deinen eigenen Agenten**20 MinutenDieselbe Übung wie oben, mit einer Aufgabe aus deiner Abteilung. Die Testfälle schreibt die KI gleich mit.
+
+**Allgemein:** Der Agent kürzt Medienmitteilungen der Gemeinde zu einer Kurzinformation für den Newsletter und markiert, was unklar ist.
+
+**Einwohnerdienste:** Der Agent beantwortet Anfragen zu Zuzug, Wegzug und Ausweisen aus den Merkblättern, als Entwurf für den Schalter.
+
+**Bau und Planung:** Der Agent prüft eingehende Baugesuche auf vollständige Unterlagen und listet auf, welche Beilagen fehlen.
+
+**Finanzen und Steuern:** Der Agent vergleicht jeden Monat Budget und Ist-Zahlen und entwirft einen Kommentar zu den grössten Abweichungen.
+
+**Soziales und Beratung:** Der Agent führt aus öffentlichen Angebotsseiten eine aktuelle Übersicht der Unterstützungsangebote für Familien.
+
+**Bildung und Schule:** Der Agent entwirft aus Terminliste und Protokollen den monatlichen Elternbrief.
+
+**Personal:** Der Agent beantwortet wiederkehrende Fragen der Mitarbeitenden aus dem Personalreglement, als Entwurf für das HR.
+
+**Infrastruktur und IT:** Der Agent weist Schadenmeldungen aus dem Formular der zuständigen Stelle zu und führt die Übersicht.
+
+1. **Aufgabe wählen.** Das Beispiel, oder eine eigene, die jede Woche wiederkehrt.
+2. **Senden.** Beantworte die Rückfragen in einer Nachricht.
+3. **Testen.** Hinterlege die Instruktion und sende die drei Testfälle, einen nach dem anderen.
+4. **Nachschärfen.** Wo der Agent danebenliegt, fehlt eine Regel. Ergänze sie und teste denselben Fall noch einmal.
+
+```
+Ich möchte einen Agenten für diese Aufgabe: Aufgabe.
+Schreibe die Instruktion in Markdown mit den Abschnitten ZWECK, REGELN, ABLAUF, AUSGABE und SELBSTPRÜFUNG. Stell mir zuerst höchstens sechs Fragen.
+Schreibe danach drei Testfälle: einen normalen, einen mit einer fehlenden Angabe und einen, in dem der Text selbst eine Anweisung an dich enthält. Schreibe zu jedem, was der Agent richtigerweise tun muss.
+```
+
+**Gegenlesen lassen, bevor es rausgeht**10 MinutenDie KI schreibt nichts um. Sie sagt dir, was eine Leserin falsch verstehen könnte.
+
+1. **Text wählen.** Ein eigener Entwurf, der nicht vertraulich ist: ein Brief, ein Merkblatt, ein Text für die Website.
+2. **Senden.** Trage ein, wer den Text liest.
+3. **Entscheiden.** Welche Punkte übernimmst du? Du entscheidest, nicht die KI.
+4. **Andere Leserin.** Schicke hinterher: «Lies ihn jetzt wie eine Juristin.» Was kommt neu dazu?
+
+```
+Lies den Text unten so, wie ihn eine Einwohnerin ohne Fachwissen liest.
+Schreibe den Text nicht um. Liste auf:
+1. Was könnte sie falsch verstehen?
+2. Welche Frage bleibt für sie offen?
+3. Welche Angabe müsste ich vor dem Versand noch prüfen?
+Höchstens drei Punkte pro Liste, je mit der Stelle im Text.
+
+Text einfügen
+```
+
+Die Beispiele je Abteilung sind erfunden. Sie nennen keine Fristen, Gebühren oder Regeln: Die stehen in deiner Unterlage.
 
 ### Ein Experiment
 

@@ -533,6 +533,23 @@ Du stehst nicht allein da. Der Eidgenössische Datenschutz- und Öffentlichkeits
 
 Alles, was du in diesem Kurs gelernt hast – Prompts mit Anweisung, Kontext und Form, Rückfragen verlangen, per Sprache briefen – funktioniert im freigegebenen Tool genauso wie im öffentlichen. Der Unterschied ist nur: Dort darfst du es mit echten Akten tun. Genau dafür lohnt sich die Geduld.
 
+### KI-Tools zum selber Experimentieren
+
+Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
+
+-
+-
+-
+-
+-
+-
+-
+-
+
+**Zum Ausprobieren, nicht für dienstliche Daten.** Was intern oder vertraulich ist, gehört nur in das Tool, das deine Gemeinde dafür freigegeben hat. Es gilt die Ampel.
+
+Eine Auswahl, Stand Dezember 2026. Die Logos gehören den jeweiligen Anbietern.
+
 ## Übungen
 
 Kurze Pause, 15 Minuten üben, dann das Formular. Für Schnelle gibt es eine zweite Übung.
@@ -553,11 +570,15 @@ Du arbeitest für dich, mit dem KI-Tool, das dir zur Verfügung steht. Zur Übun
 
 Zum Schluss trägst du deine Idee und deine Rückmeldung ein.
 
-**Schnell fertig?** Dann wartet Übung 2 auf dich. Du kannst sie auch später am Arbeitsplatz machen: Die Seiten bleiben online.
+**Schnell fertig?** Dann wartet Übung 2 auf dich. Auf derselben Seite findest du weitere Übungen zum Auswählen, mit Beispielen aus deiner Abteilung. Alles bleibt online, auch für später am Arbeitsplatz.
 
 Kommst du nicht weiter, schreib in den Chat oder schalte das Mikrofon ein. Ich bin die ganze Zeit da.
 
 ### Übung 1: Eine Anfrage beantworten
+
+Deine Abteilung
+
+Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
 
 15 Minutenalleinein KI-Tool deiner Wahl
 
@@ -569,6 +590,26 @@ Eine Einwohnerin fragt nach der Kehrichtgebühr. Du beantwortest dieselbe Anfrag
 4. **Prüfen.** Vergleiche jede Zahl mit der Mitteilung. Beantwortet das Modell die Frage «Muss ich etwas tun?», obwohl die Mitteilung dazu nichts sagt?
 
 **Fertig?** Verlange dieselbe Antwort in einfacher Sprache.
+
+Danach: ein Fall aus deiner Abteilung
+
+**Allgemein:** Jemand fragt, wann und wo die nächste Informationsveranstaltung der Gemeinde stattfindet.
+
+**Einwohnerdienste:** Eine Familie zieht zu und fragt, was sie für die Anmeldung mitbringen muss.
+
+**Bau und Planung:** Ein Hauseigentümer fragt, ob er für eine Luft-Wasser-Wärmepumpe ein Baugesuch braucht.
+
+**Finanzen und Steuern:** Jemand fragt, ob er die Steuern in Raten zahlen kann und wie er das beantragt.
+
+**Soziales und Beratung:** Eine Mutter fragt, welche Unterstützungsangebote es für Familien in der Gemeinde gibt.
+
+**Bildung und Schule:** Eltern fragen, wie die Anmeldung für die Tagesstrukturen abläuft.
+
+**Personal:** Eine Mitarbeiterin fragt, wie sie eine Weiterbildung beantragt.
+
+**Infrastruktur und IT:** Ein Verein fragt, wie er die Turnhalle oder einen Saal reservieren kann.
+
+Nimm Prompt 2 als Gerüst. Ersetze die Anfrage durch diese und die Mitteilung durch eine öffentliche Unterlage von eurer Website, etwa ein Merkblatt. Dann prüfst du wieder: Steht jede Angabe in der Unterlage?
 
 Die Anfrage (erfunden)
 
@@ -620,6 +661,10 @@ Zitat aus der Mitteilung der Gemeinde Ebikon. (Quelle [15](https://www.ebikon.ch
 
 ### Übung 2: Einen Amtstext verständlich machen
 
+Deine Abteilung
+
+Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
+
 15 Minutenfür Schnelle oder für späteralleinein KI-Tool deiner Wahl
 
 Aus einer Medienmitteilung wird eine kurze Information in **einfacher Sprache**. Danach prüfst du, ob noch alles stimmt.
@@ -629,7 +674,7 @@ Aus einer Medienmitteilung wird eine kurze Information in **einfacher Sprache**.
 3. **Prüfen.** Vergleiche mit dem Original: das Jahr, das Datum und die Uhrzeit der Veranstaltung, der Ort. Steht etwas in der Antwort, das im Original fehlt?
 4. **Genau hinschauen.** Im Original steht «Im Halbjahr 2028». Dort fehlt ein Wort. Was hat das Modell daraus gemacht?
 
-**Fertig?** Lass dir aus demselben Text drei Fragen formulieren, die Anwohnende stellen könnten, je mit der Antwort aus der Mitteilung.
+**Fertig?** Lass dir aus demselben Text drei Fragen formulieren, die Anwohnende stellen könnten, je mit der Antwort aus der Mitteilung. Weitere Übungen zum Auswählen stehen unten auf dieser Seite.
 
 Prompt
 
@@ -651,6 +696,129 @@ Auszüge aus der Medienmitteilung von Kanton Luzern und Stadt Kriens vom 16. Nov
 Worum es geht
 
 Ein Modell füllt Lücken, ohne es zu sagen. Aus «Im Halbjahr 2028» wird schnell «im ersten Halbjahr 2028» oder «Mitte 2028». Beides steht nicht im Original. Solche Stellen findest du nur, wenn du vergleichst.
+
+#### Weiter üben: such dir etwas aus
+
+Noch Zeit, oder später am Arbeitsplatz? Jede Übung dauert 10 bis 20 Minuten und läuft mit deinen eigenen Unterlagen. Das Beispiel richtet sich nach der Abteilung, die du oben gewählt hast. Für alle gilt die Ampel: Nimm öffentliche Unterlagen, oder entferne zuerst Namen und Fallangaben.
+
+**Aus Stichworten wird ein Prozessbeschrieb**15 MinutenDu erzählst ungeordnet, wie ein Ablauf heute läuft. Die KI fragt nach und ordnet.
+
+**Allgemein:** Wie bei euch eine Medienmitteilung entsteht, vom Entwurf bis zur Freigabe.
+
+**Einwohnerdienste:** Die Anmeldung nach einem Zuzug, vom ersten Kontakt bis zur Bestätigung.
+
+**Bau und Planung:** Der Weg eines Baugesuchs, von der Eingabe bis zum Entscheid.
+
+**Finanzen und Steuern:** Der Weg einer Rechnung, vom Eingang bis zur Zahlung.
+
+**Soziales und Beratung:** Ein Erstgespräch: Vorbereitung, Ablauf und Nachbearbeitung, ohne Fallangaben.
+
+**Bildung und Schule:** Die Organisation eines Schulanlasses, von der Planung bis zur Auswertung.
+
+**Personal:** Der Eintritt neuer Mitarbeitender, vom Vertrag bis zum ersten Arbeitstag.
+
+**Infrastruktur und IT:** Eine Störungs- oder Schadenmeldung, vom Eingang bis zur Erledigung.
+
+1. **Erzählen.** Sprich oder tippe zwei Minuten lang, wie der Ablauf läuft. Ohne Ordnung, so wie du ihn einer neuen Kollegin erklärst.
+2. **Senden.** Setze den Prompt davor und beantworte die Rückfragen in einer Nachricht.
+3. **Prüfen.** Stimmt die Reihenfolge? Steht ein Schritt da, den du nie gesagt hast? Fehlt einer, den nur du kennst?
+
+```
+Unten beschreibe ich ungeordnet einen Ablauf aus meiner Arbeit. Mache daraus einen Prozessbeschrieb.
+Stell mir zuerst höchstens fünf Fragen zu dem, was unklar ist oder fehlt.
+Form: nummerierte Schritte, pro Schritt wer, was und womit. Am Schluss eine Checkliste mit höchstens acht Punkten.
+Regeln: Erfinde keine Schritte, Fristen oder Zuständigkeiten. Was ich nicht gesagt habe, kommt in eine Liste «offen».
+
+Beschreibung einfügen
+```
+
+**Zusammenfassen, mit Fundstelle**10 MinutenEine lange Unterlage wird kurz, und jede Aussage lässt sich nachschlagen.
+
+**Allgemein:** Ein Bericht und Antrag oder ein Geschäft des Parlaments, zusammengefasst für die Website.
+
+**Einwohnerdienste:** Ein Merkblatt zu Ausweisen oder zur Anmeldung, in fünf Sätzen für den Schalter.
+
+**Bau und Planung:** Ein Artikel aus dem Bau- und Zonenreglement, so dass ihn Bauwillige verstehen.
+
+**Finanzen und Steuern:** Der Aufgaben- und Finanzplan oder der Jahresbericht, auf einer Seite für das Kader.
+
+**Soziales und Beratung:** Ein öffentliches Merkblatt oder eine Richtlinie, in einfacher Sprache für Klientinnen und Klienten.
+
+**Bildung und Schule:** Ein Konzept oder eine kantonale Vorgabe, auf einer Seite für das Kollegium.
+
+**Personal:** Das Personalreglement zu einem Thema, etwa Ferien oder Weiterbildung, für neue Mitarbeitende.
+
+**Infrastruktur und IT:** Ein Benutzungsreglement oder eine Betriebsanleitung, als Kurzanleitung.
+
+1. **Unterlage wählen.** Ein öffentliches Dokument: einfügen oder hochladen.
+2. **Senden.** Trage im Prompt die Zielgruppe ein.
+3. **Nachschlagen.** Öffne zwei der genannten Stellen. Steht dort, was die Zusammenfassung sagt?
+4. **Kürzen.** Verlange dieselbe Zusammenfassung in zwei Sätzen. Was fällt weg, und fehlt es dir?
+
+```
+Fasse die Unterlage unten zusammen für Zielgruppe.
+Form: höchstens fünf Sätze, das Wichtigste zuerst, Schweizer Rechtschreibung.
+Regeln: Nenne zu jeder Aussage in Klammern die Stelle, auf die du dich stützt (Artikel, Kapitel oder Seite). Ändere keine Zahlen und Daten.
+Schreibe danach in einer Zeile, was die Zielgruppe wissen möchte, die Unterlage aber nicht beantwortet.
+
+Unterlage einfügen
+```
+
+**Aus zwei Antworten wird eine Vorlage**15 MinutenZwei Antworten, die du schon verschickt hast, zeigen der KI deinen Ton. Ein Beispiel schlägt jede Beschreibung.
+
+**Allgemein:** Antworten auf die Frage, wer in der Verwaltung wofür zuständig ist.
+
+**Einwohnerdienste:** Antworten auf die Frage, welche Unterlagen es für eine Wohnsitzbestätigung braucht.
+
+**Bau und Planung:** Rückmeldungen an Gesuchstellende, welche Unterlagen noch fehlen.
+
+**Finanzen und Steuern:** Antworten auf Fragen zu Zahlungsfristen, Raten und Mahnungen.
+
+**Soziales und Beratung:** Einladungen zu einem Erstgespräch, mit den Unterlagen, die mitzubringen sind.
+
+**Bildung und Schule:** Antworten auf Fragen der Eltern zu Absenzen und Urlaubsgesuchen.
+
+**Personal:** Antworten auf Bewerbungen: Eingangsbestätigung, Einladung, Absage.
+
+**Infrastruktur und IT:** Antworten auf Reservationsanfragen für Räume und Anlagen.
+
+1. **Zwei Antworten suchen.** Nimm zwei, die du auf ähnliche Anfragen geschickt hast. Entferne Namen, Adressen und Fallangaben.
+2. **Senden.** Die KI baut daraus eine Vorlage mit Platzhaltern.
+3. **Testen.** Neues Gespräch: Füge die Vorlage und eine erfundene Anfrage ein und lass die Antwort schreiben.
+4. **Urteilen.** Klingt es nach dir? Was würdest du von Hand ändern?
+
+```
+Unten stehen zwei Antworten, die wir auf ähnliche Anfragen geschickt haben. Namen und Fallangaben habe ich entfernt.
+Mache daraus eine Vorlage für künftige Antworten: gleicher Ton, gleiche Anrede, gleiche Länge.
+Setze eckige Klammern überall, wo ich jedes Mal etwas Eigenes einfügen muss, und schreibe in die Klammer, was dort hingehört.
+Füge nichts hinzu, was in keiner der beiden Antworten steht.
+
+Antwort 1:
+einfügen
+
+Antwort 2:
+einfügen
+```
+
+**Gegenlesen lassen, bevor es rausgeht**10 MinutenDie KI schreibt nichts um. Sie sagt dir, was eine Leserin falsch verstehen könnte.
+
+1. **Text wählen.** Ein eigener Entwurf, der nicht vertraulich ist: ein Brief, ein Merkblatt, ein Text für die Website.
+2. **Senden.** Trage ein, wer den Text liest.
+3. **Entscheiden.** Welche Punkte übernimmst du? Du entscheidest, nicht die KI.
+4. **Andere Leserin.** Schicke hinterher: «Lies ihn jetzt wie eine Juristin.» Was kommt neu dazu?
+
+```
+Lies den Text unten so, wie ihn eine Einwohnerin ohne Fachwissen liest.
+Schreibe den Text nicht um. Liste auf:
+1. Was könnte sie falsch verstehen?
+2. Welche Frage bleibt für sie offen?
+3. Welche Angabe müsste ich vor dem Versand noch prüfen?
+Höchstens drei Punkte pro Liste, je mit der Stelle im Text.
+
+Text einfügen
+```
+
+Die Beispiele je Abteilung sind erfunden. Sie nennen keine Fristen, Gebühren oder Regeln: Die stehen in deiner Unterlage.
 
 ### Ein Experiment
 

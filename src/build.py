@@ -24,6 +24,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from decks import SITE, DECKS, CHAPTERS  # noqa: E402
 from sources import SOURCES  # noqa: E402
+from abteilungen import ABTEILUNGEN, BEISPIELE  # noqa: E402
 
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"]
 
@@ -133,9 +134,40 @@ def resolve(fragment, deck_slugs, cited, where=""):
     return fragment.replace('src="img/', 'src="../assets/img/')
 
 
+def expand(text, deck_id, where=""):
+    """Bausteine in einem Kapitel: <!-- include:name --> (content/_name.html, Blöcke mit data-decks nur in den
+    genannten Stufen), {{abt:picker}} (Auswahl der Abteilung) und {{abt:feld}} (Beispiele je Abteilung)."""
+    def include(m):
+        inc = read(os.path.join(HERE, "content", f"_{m.group(1)}.html"))
+
+        def keep(b):
+            return re.sub(r' data-decks="[^"]*"', "", b.group(0), count=1) if deck_id in b.group(1).split() else ""
+        return re.sub(r'<details class="wx" data-decks="([^"]*)">[\s\S]*?\n</details>\n', keep, inc)
+
+    text = re.sub(r"<!-- include:([a-z0-9-]+) -->", include, text)
+
+    def abt(m):
+        key = m.group(1)
+        if key == "picker":
+            btns = "".join(f'<button type="button" data-value="{i}" aria-pressed="{"true" if n == 0 else "false"}">{label}</button>'
+                           for n, (i, label) in enumerate(ABTEILUNGEN))
+            return ('<div class="abt" data-widget="dept"><p class="k">Deine Abteilung</p>'
+                    f'<div class="abt-opts" role="group" aria-label="Abteilung wählen">{btns}</div>'
+                    '<p class="abt-hint">Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.</p></div>')
+        if key not in BEISPIELE:
+            raise SystemExit(f"{where}: unbekanntes Feld {{{{abt:{key}}}}}")
+        missing = [i for i, _ in ABTEILUNGEN if i not in BEISPIELE[key]]
+        if missing:
+            raise SystemExit(f"abteilungen.py: Feld «{key}» fehlt für {missing}")
+        return '<div class="abt-var">' + "".join(
+            f'<p data-dept="{i}"><b class="abt-l">{label}:</b> {BEISPIELE[key][i]}</p>' for i, label in ABTEILUNGEN) + "</div>"
+
+    return re.sub(r"\{\{abt:([a-z-]+)\}\}", abt, text)
+
+
 def fragment_for(slug, deck_slugs, cited, deck_id):
     path = os.path.join(HERE, "content", CHAPTERS[slug].get("file", slug) + ".html")
-    text = read(path).replace("{{deck}}", deck_id)
+    text = expand(read(path).replace("{{deck}}", deck_id), deck_id, slug)
     return normalize_de(resolve(text, deck_slugs, cited, slug))
 
 
@@ -508,7 +540,7 @@ def build_deck(deck):
           f'<body><p><a href="../{GLOSSARY}.html">Zum Glossar</a></p></body></html>')
     # Druckversion: alle Seiten untereinander, «Mehr lesen» aufgeklappt, das Glossar vor dem Dank
     arts.insert(-1, f'<article class="page" id="{GLOSSARY}" data-title="Glossar"><h1>Glossar</h1>{glossary_fragment()}</article>')
-    printed = "".join(arts).replace('<details class="more">', '<details class="more" open>')
+    printed = "".join(arts).replace('<details class="more">', '<details class="more" open>').replace('<details class="wx">', '<details class="wx" open>')
     write(os.path.join(out_dir, "print.html"),
           head_html(site) + f'<body data-mode="print" data-deck="{deck["id"]}" data-site="{html.escape(site)}"><div class="app-root">'
           f'<main id="main">{printed}</main></div>'

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0] - 2026-12-02
+Rückmeldung «mehr konkrete Beispiele, am liebsten je Abteilung» (acht Nennungen in 175 Feedbacks).
+### Added
+- Übungsseiten aller Stufen: Auswahl «Deine Abteilung» (acht Bereiche). Die Beispielaufgabe, eine typische Anfrage oder der Agent richten sich danach; die Wahl bleibt im Browser gespeichert. Die Beispiele stehen in `src/abteilungen.py`
+- «Weiter üben» unten auf der Seite von Übung 2 (Beginner, Intermediate) und der Übung (Advanced): aufklappbare, geführte Übungen mit Prompt zum Kopieren und einem Beispiel je Abteilung, für eigene Unterlagen
+- Seite «KI-Tools zum selber Experimentieren» in Beginner und Intermediate: acht Tools mit Logo, Sitz des Anbieters und Link
+
 ## [0.10.0] - 2026-12-02
 Umsetzung der Rückmeldungen aus den Durchführungen bis 2.12. (175 Feedbacks): weniger Stoff und weniger Bewegung im Intermediate.
 ### Changed

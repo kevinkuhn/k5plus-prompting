@@ -31,6 +31,7 @@ CHAPTERS = {
     "zwischenfragen": {"title": "Fragen <em>bis hierhin</em>?", "short": "Fragen bis hierhin", "kind": "page"},
     "glossar": {"title": "Glossar", "kind": "page"},  # eine Seite für alle Stufen (../glossar.html), dazu im PDF jeder Stufe
 
+    "tools": {"title": "<em>KI-Tools</em> zum selber Experimentieren", "short": "KI-Tools im Überblick", "kind": "page"},
     "i-ablauf": {"title": "Ablauf", "kind": "page"},
     "i-uebung-1": {"title": "Übung 1: Die KI <em>baut den Prompt</em>", "short": "Übung 1: Sprach-Briefing", "kind": "page"},
     "i-uebung-2": {"title": "Übung 2: Erst <em>belegen</em>, dann schreiben", "short": "Übung 2: Belegen, dann schreiben", "kind": "page"},
@@ -120,7 +121,7 @@ DECKS = [
             {"title": "Gemeindealltag", "sub": "Einfache Beispiele, die du morgen brauchen kannst.",
              "chapters": ["alltag"]},
             {"title": "Vertrauen und Sicherheit", "sub": "Welches Tool passt, und welche Daten darf ich teilen?",
-             "chapters": ["best-practices", "fremde-person", "organisation"]},
+             "chapters": ["best-practices", "fremde-person", "organisation", "tools"]},
             {"title": "Übungen", "sub": "Kurze Pause, 15 Minuten üben, dann das Formular. Für Schnelle gibt es eine zweite Übung.",
              "chapters": ["b-uebung-start", "b-uebung-1", "b-uebung-2", "experiment", "ideen"]},
             {"title": "Fragen", "chapters": ["b-spickzettel"]},
@@ -144,7 +145,7 @@ DECKS = [
             {"title": "Qualität", "sub": "Weniger Erfundenes, weniger KI-Ton.",
              "chapters": ["rag", "kontext-mitgeben", "ki-ton"]},
             {"title": "Tool und Datenschutz", "sub": "Welches Tool wann, und was ist heikel?",
-             "chapters": ["tool-wahl", "lernt-nicht", "organisation"]},
+             "chapters": ["tool-wahl", "tools", "lernt-nicht", "organisation"]},
             {"title": "Mehr als Frage und Antwort", "sub": "Tabellen, Protokolle, Bilder, und was ein Agent ist.",
              "chapters": ["formate", "agenten", "drei-regeln"]},
             {"title": "Übungen", "sub": "Kurze Pause, 15 Minuten üben, dann das Formular. Für Schnelle gibt es eine zweite Übung.",

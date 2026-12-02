@@ -1497,3 +1497,46 @@ kbd { font-family: var(--mono); font-size: 0.85em; border: 1px solid var(--line)
 .gl-lv span { font-family: var(--body); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.5rem 0.05rem; }
 .home-more { margin: 2rem 0 0; font-weight: 600; }
 @media (max-width: 640px) { .gl-decks { display: none; } }
+/* Übungen: Auswahl der Abteilung, Beispiele je Abteilung */
+.abt { border: 1px solid var(--line); border-radius: 4px; padding: 0.9rem 1.1rem; margin: 0 0 1.75rem; }
+.abt > .k { margin: 0 0 0.5rem; }
+.abt-opts { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.abt-opts button { font: inherit; font-size: 0.9rem; font-weight: 600; border: 1px solid var(--line); background: var(--bg); color: var(--ink-2); border-radius: 999px; padding: 0.4rem 0.9rem 0.25rem; cursor: pointer; }
+.abt-opts button:hover { border-color: var(--ink-3); color: var(--ink); }
+.abt-opts button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.abt-hint { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--ink-3); }
+.abt-var p { margin: 0; }
+.abt-var p[hidden] { display: none; }
+.abt-l { color: var(--accent); }
+[data-mode="print"] .abt { display: none; }
+/* Weiter üben: aufklappbare Übungen */
+.wx-list { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+.wx-list h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 0 0 0.5rem; }
+.wx-list > .intro { max-width: 46rem; color: var(--ink-2); margin: 0 0 1.5rem; }
+.wx { border: 1px solid var(--line); border-radius: 4px; margin: 0 0 0.6rem; }
+.wx > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1rem; padding: 0.9rem 1.1rem 0.75rem; }
+.wx > summary::-webkit-details-marker { display: none; }
+.wx > summary b { font-size: 1.1rem; }
+.wx > summary .t { font-size: 0.85rem; color: var(--ink-3); white-space: nowrap; }
+.wx > summary .d { flex-basis: 100%; color: var(--ink-2); font-size: 0.95rem; }
+.wx > summary::after { content: "+"; margin-left: auto; order: 2; font-weight: 700; color: var(--accent); }
+.wx > summary .d { order: 3; }
+.wx[open] > summary::after { content: "–"; }
+.wx-body { display: grid; grid-template-columns: 1fr; gap: 1rem 2.5rem; padding: 0.25rem 1.1rem 1.1rem; }
+.wx-body .ex-box { margin: 0; }
+.wx-body .abt-var { margin: 0 0 1rem; border-left: 3px solid var(--accent); padding-left: 0.85rem; color: var(--ink-2); }
+@media (min-width: 900px) { .wx-body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+[data-mode="print"] .wx > summary::after { content: none; }
+/* KI-Tools im Überblick */
+.tools { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: 1fr; gap: 0.9rem 0.75rem; max-width: 64rem; }
+@media (min-width: 760px) { .tools { grid-template-columns: 1fr 1fr; } }
+.tools li { position: relative; display: grid; grid-template-columns: 10rem 1fr; gap: 1.25rem; align-items: center; border: 1px solid var(--line); border-radius: 4px; padding: 1rem 1.1rem; }
+.tools li.goto { border-color: var(--accent); border-width: 2px; }
+.tools img.logo { max-width: 100%; max-height: 3.2rem; width: auto; height: auto; justify-self: center; }
+.tools p { margin: 0; font-size: 0.95rem; line-height: 1.4; color: var(--ink-2); }
+.tools p b { color: var(--ink); }
+.tools .where { color: var(--ink-3); font-size: 0.85rem; }
+.tools .goto-tag { position: absolute; top: -0.8rem; right: 0.9rem; display: inline-flex; align-items: center; gap: 0.4rem; background: #e9ff6b; color: #111; border-radius: 999px; padding: 0.2rem 0.75rem 0.1rem 0.2rem; font-size: 0.8rem; font-weight: 700; }
+.tools .goto-tag img { width: 1.5rem; height: 1.5rem; border-radius: 50%; margin-bottom: 0.1rem; }
+/* NotebookLM-Logo: nur «Notebook» zeigen, wie auf der Folie */
+.tools img.logo.nb { width: 100%; max-height: none; aspect-ratio: 7.55; object-fit: cover; object-position: left center; }

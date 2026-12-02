@@ -12,7 +12,7 @@ Der rote Faden: verstehen, **warum ein Prompt wirkt**, dann mit weniger Runden z
   - **Warum Prompts wirken** – was das Modell liest, wie viel davon, und warum lange Gespräche kippen.
   - **Techniken** – Kontext statt Rolle, Beispiele, Rückfragen, Sprechen statt tippen.
   - **Qualität** – weniger Erfundenes, weniger KI-Ton: prüfbare Antworten aus dem eigenen Material.
-  - **Tool und Datenschutz** – welches Tool wofür, was das Modell von dir behält, die Ampel.
+  - **Tool und Datenschutz** – welches Tool wofür, acht Tools zum Ausprobieren, was das Modell von dir behält, die Ampel.
   - **Mehr als Frage und Antwort** – Tabellen, Protokolle, Bilder, und was ein Agent ist.
   - Dazwischen ein kurzer Halt für eure Fragen.
 2. **30’ Übung**
@@ -473,6 +473,23 @@ Mehr lesen
 
 Welche Tools für welche Daten freigegeben sind, ist in jeder der fünf Gemeinden anders geregelt. Frag deine IT oder deine Digitalisierungsverantwortlichen. Die Grundregeln stehen auf der Seite Die Ampel.
 
+### KI-Tools zum selber Experimentieren
+
+Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
+
+-
+-
+-
+-
+-
+-
+-
+-
+
+**Zum Ausprobieren, nicht für dienstliche Daten.** Was intern oder vertraulich ist, gehört nur in das Tool, das deine Gemeinde dafür freigegeben hat. Es gilt die Ampel.
+
+Eine Auswahl, Stand Dezember 2026. Die Logos gehören den jeweiligen Anbietern.
+
 ### 13 · Das Modell lernt nicht mit
 
 Ein Sprachmodell wird durch deine Fragen nicht klüger. Es ist nach dem Training **eingefroren** – was sich mit jedem Gespräch verändert, ist nicht das Modell, sondern das, was der Anbieter über dich speichert.
@@ -690,11 +707,15 @@ Du arbeitest für dich, mit dem KI-Tool, das dir zur Verfügung steht. Zur Übun
 
 Zum Schluss trägst du deine Idee und deine Rückmeldung ein.
 
-**Schnell fertig?** Dann wartet Übung 2 auf dich. Sie ist anspruchsvoller: Die KI muss jede Aussage belegen, und du prüfst nach. Du kannst sie auch später am Arbeitsplatz machen: Die Seiten bleiben online.
+**Schnell fertig?** Dann wartet Übung 2 auf dich. Sie ist anspruchsvoller: Die KI muss jede Aussage belegen, und du prüfst nach. Auf derselben Seite findest du weitere Übungen zum Auswählen, mit Beispielen aus deiner Abteilung. Alles bleibt online, auch für später am Arbeitsplatz.
 
 Kommst du nicht weiter, schreib in den Chat oder schalte das Mikrofon ein. Ich bin die ganze Zeit da.
 
 ### Übung 1: Die KI baut den Prompt
+
+Deine Abteilung
+
+Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
 
 15 Minutenalleinein KI-Tool mit Mikrofon
 
@@ -710,7 +731,23 @@ Du sprichst einen Auftrag ein, die KI stellt Rückfragen und **baut dir daraus d
 
 Beispielaufgabe
 
-Die Stadt Kriens lädt zur ersten Informationsveranstaltung zur Neugestaltung des Stadtkerns ein: 21. Januar 2027, 19 bis 20 Uhr, Pilatussaal im Stadthaus Kriens. (Quelle [1](https://www.stadt-kriens.ch/politik-und-verwaltung/aktuelle-nachrichten.page/1845/news/25685)) Du brauchst einen Text für die Website und einen kurzen Beitrag für die sozialen Medien.
+**Allgemein:** Die Stadt Kriens lädt zur ersten Informationsveranstaltung zur Neugestaltung des Stadtkerns ein: 21. Januar 2027, 19 bis 20 Uhr, Pilatussaal im Stadthaus Kriens. (Quelle [1](https://www.stadt-kriens.ch/politik-und-verwaltung/aktuelle-nachrichten.page/1845/news/25685)) Du brauchst einen Text für die Website und einen kurzen Beitrag für die sozialen Medien.
+
+**Einwohnerdienste:** Ab nächstem Monat gelten am Schalter neue Öffnungszeiten, und Termine lassen sich neu online buchen. Du brauchst einen Text für die Website und einen Aushang für die Tür.
+
+**Bau und Planung:** Eine Quartierstrasse wird drei Wochen lang saniert, die Zufahrt ist zeitweise gesperrt. Du brauchst eine Anwohnerorientierung und einen Text für die Website.
+
+**Finanzen und Steuern:** Das Budget für das nächste Jahr ist genehmigt. Du brauchst eine Zusammenfassung für die Mitarbeitenden und fünf Fragen mit Antworten für die Website.
+
+**Soziales und Beratung:** Ihr bietet neu eine offene Sprechstunde für Familien an. Du brauchst ein Merkblatt für Eltern und einen Text für die Website.
+
+**Bildung und Schule:** Die Schule lädt zum Elternabend über den Übertritt in die Oberstufe ein. Du brauchst die Einladung und eine Kurzinformation für die Website der Schule.
+
+**Personal:** Ihr schreibt eine Stelle in der Sachbearbeitung neu aus. Du brauchst das Inserat und einen Kurztext für LinkedIn.
+
+**Infrastruktur und IT:** Am Samstag wird die Informatik gewartet, mehrere Anwendungen sind einige Stunden nicht erreichbar. Du brauchst eine Information für die Mitarbeitenden und eine Kurzfassung für das Intranet.
+
+Wähle oben deine Abteilung, dann passt sich das Beispiel an. Nur das Beispiel «Allgemein» ist echt, die anderen sind erfunden.
 
 Auf Schweizerdeutsch einsprechen: AudioProto
 
@@ -755,6 +792,10 @@ Ergebnis einfügen
 
 ### Übung 2: Erst belegen, dann schreiben
 
+Deine Abteilung
+
+Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
+
 20 Minutenfür Schnelle oder für späteralleinein KI-Tool, besser zwei
 
 Eine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss **erst belegen, dann schreiben**, und du prüfst, wo sie etwas behauptet, das nirgends steht.
@@ -765,7 +806,7 @@ Eine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss **erst 
 4. **Schreiben lassen.** Prompt 3 im selben Gespräch: die Antwort im Ton des Musters, gestützt nur auf die geprüfte Tabelle.
 5. **Gegenprüfen.** Neues Gespräch, am besten in einem zweiten Tool: Prompt 4. Findet es im Entwurf noch etwas Unbelegtes?
 
-**Fertig?** Nimm ein eigenes, öffentliches Dokument, etwa ein Reglement oder ein Merkblatt, und eine echte Frage dazu. Prompt 2 und Prompt 4 funktionieren mit jedem Text.
+**Fertig?** Nimm ein eigenes, öffentliches Dokument, etwa ein Reglement oder ein Merkblatt, und eine echte Frage dazu. Prompt 2 und Prompt 4 funktionieren mit jedem Text. Weitere Übungen zum Auswählen stehen unten auf dieser Seite.
 
 Auflösung: die vier Fragen
 
@@ -841,6 +882,230 @@ Mitteilung aus Prompt 2 einfügen
 ```
 
 Auszüge aus der Mitteilung der Gemeinde Ebikon vom 4. November 2026. (Quelle [33](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert). Der Text ist öffentlich und darf in jedes Tool. Die Anfrage und das Muster in Prompt 3 sind erfunden.
+
+#### Weiter üben: such dir etwas aus
+
+Noch Zeit, oder später am Arbeitsplatz? Jede Übung dauert 10 bis 20 Minuten und läuft mit deinen eigenen Unterlagen. Das Beispiel richtet sich nach der Abteilung, die du oben gewählt hast. Für alle gilt die Ampel: Nimm öffentliche Unterlagen, oder entferne zuerst Namen und Fallangaben.
+
+**Aus Stichworten wird ein Prozessbeschrieb**15 MinutenDu erzählst ungeordnet, wie ein Ablauf heute läuft. Die KI fragt nach und ordnet.
+
+**Allgemein:** Wie bei euch eine Medienmitteilung entsteht, vom Entwurf bis zur Freigabe.
+
+**Einwohnerdienste:** Die Anmeldung nach einem Zuzug, vom ersten Kontakt bis zur Bestätigung.
+
+**Bau und Planung:** Der Weg eines Baugesuchs, von der Eingabe bis zum Entscheid.
+
+**Finanzen und Steuern:** Der Weg einer Rechnung, vom Eingang bis zur Zahlung.
+
+**Soziales und Beratung:** Ein Erstgespräch: Vorbereitung, Ablauf und Nachbearbeitung, ohne Fallangaben.
+
+**Bildung und Schule:** Die Organisation eines Schulanlasses, von der Planung bis zur Auswertung.
+
+**Personal:** Der Eintritt neuer Mitarbeitender, vom Vertrag bis zum ersten Arbeitstag.
+
+**Infrastruktur und IT:** Eine Störungs- oder Schadenmeldung, vom Eingang bis zur Erledigung.
+
+1. **Erzählen.** Sprich oder tippe zwei Minuten lang, wie der Ablauf läuft. Ohne Ordnung, so wie du ihn einer neuen Kollegin erklärst.
+2. **Senden.** Setze den Prompt davor und beantworte die Rückfragen in einer Nachricht.
+3. **Prüfen.** Stimmt die Reihenfolge? Steht ein Schritt da, den du nie gesagt hast? Fehlt einer, den nur du kennst?
+
+```
+Unten beschreibe ich ungeordnet einen Ablauf aus meiner Arbeit. Mache daraus einen Prozessbeschrieb.
+Stell mir zuerst höchstens fünf Fragen zu dem, was unklar ist oder fehlt.
+Form: nummerierte Schritte, pro Schritt wer, was und womit. Am Schluss eine Checkliste mit höchstens acht Punkten.
+Regeln: Erfinde keine Schritte, Fristen oder Zuständigkeiten. Was ich nicht gesagt habe, kommt in eine Liste «offen».
+
+Beschreibung einfügen
+```
+
+**Zusammenfassen, mit Fundstelle**10 MinutenEine lange Unterlage wird kurz, und jede Aussage lässt sich nachschlagen.
+
+**Allgemein:** Ein Bericht und Antrag oder ein Geschäft des Parlaments, zusammengefasst für die Website.
+
+**Einwohnerdienste:** Ein Merkblatt zu Ausweisen oder zur Anmeldung, in fünf Sätzen für den Schalter.
+
+**Bau und Planung:** Ein Artikel aus dem Bau- und Zonenreglement, so dass ihn Bauwillige verstehen.
+
+**Finanzen und Steuern:** Der Aufgaben- und Finanzplan oder der Jahresbericht, auf einer Seite für das Kader.
+
+**Soziales und Beratung:** Ein öffentliches Merkblatt oder eine Richtlinie, in einfacher Sprache für Klientinnen und Klienten.
+
+**Bildung und Schule:** Ein Konzept oder eine kantonale Vorgabe, auf einer Seite für das Kollegium.
+
+**Personal:** Das Personalreglement zu einem Thema, etwa Ferien oder Weiterbildung, für neue Mitarbeitende.
+
+**Infrastruktur und IT:** Ein Benutzungsreglement oder eine Betriebsanleitung, als Kurzanleitung.
+
+1. **Unterlage wählen.** Ein öffentliches Dokument: einfügen oder hochladen.
+2. **Senden.** Trage im Prompt die Zielgruppe ein.
+3. **Nachschlagen.** Öffne zwei der genannten Stellen. Steht dort, was die Zusammenfassung sagt?
+4. **Kürzen.** Verlange dieselbe Zusammenfassung in zwei Sätzen. Was fällt weg, und fehlt es dir?
+
+```
+Fasse die Unterlage unten zusammen für Zielgruppe.
+Form: höchstens fünf Sätze, das Wichtigste zuerst, Schweizer Rechtschreibung.
+Regeln: Nenne zu jeder Aussage in Klammern die Stelle, auf die du dich stützt (Artikel, Kapitel oder Seite). Ändere keine Zahlen und Daten.
+Schreibe danach in einer Zeile, was die Zielgruppe wissen möchte, die Unterlage aber nicht beantwortet.
+
+Unterlage einfügen
+```
+
+**Aus zwei Antworten wird eine Vorlage**15 MinutenZwei Antworten, die du schon verschickt hast, zeigen der KI deinen Ton. Ein Beispiel schlägt jede Beschreibung.
+
+**Allgemein:** Antworten auf die Frage, wer in der Verwaltung wofür zuständig ist.
+
+**Einwohnerdienste:** Antworten auf die Frage, welche Unterlagen es für eine Wohnsitzbestätigung braucht.
+
+**Bau und Planung:** Rückmeldungen an Gesuchstellende, welche Unterlagen noch fehlen.
+
+**Finanzen und Steuern:** Antworten auf Fragen zu Zahlungsfristen, Raten und Mahnungen.
+
+**Soziales und Beratung:** Einladungen zu einem Erstgespräch, mit den Unterlagen, die mitzubringen sind.
+
+**Bildung und Schule:** Antworten auf Fragen der Eltern zu Absenzen und Urlaubsgesuchen.
+
+**Personal:** Antworten auf Bewerbungen: Eingangsbestätigung, Einladung, Absage.
+
+**Infrastruktur und IT:** Antworten auf Reservationsanfragen für Räume und Anlagen.
+
+1. **Zwei Antworten suchen.** Nimm zwei, die du auf ähnliche Anfragen geschickt hast. Entferne Namen, Adressen und Fallangaben.
+2. **Senden.** Die KI baut daraus eine Vorlage mit Platzhaltern.
+3. **Testen.** Neues Gespräch: Füge die Vorlage und eine erfundene Anfrage ein und lass die Antwort schreiben.
+4. **Urteilen.** Klingt es nach dir? Was würdest du von Hand ändern?
+
+```
+Unten stehen zwei Antworten, die wir auf ähnliche Anfragen geschickt haben. Namen und Fallangaben habe ich entfernt.
+Mache daraus eine Vorlage für künftige Antworten: gleicher Ton, gleiche Anrede, gleiche Länge.
+Setze eckige Klammern überall, wo ich jedes Mal etwas Eigenes einfügen muss, und schreibe in die Klammer, was dort hingehört.
+Füge nichts hinzu, was in keiner der beiden Antworten steht.
+
+Antwort 1:
+einfügen
+
+Antwort 2:
+einfügen
+```
+
+**Zwei Listen abgleichen**15 MinutenDie KI findet Unterschiede schnell, zählt aber unzuverlässig. Du lernst, wo du nachprüfst und wann eine Formel besser ist.
+
+**Allgemein:** Die Traktandenliste und das Protokoll: Fehlt zu einem Traktandum der Beschluss?
+
+**Einwohnerdienste:** Zwei Fassungen eines Strassen- oder Formularverzeichnisses: Was fehlt in welcher?
+
+**Bau und Planung:** Die Liste der eingereichten Pläne und die Checkliste der verlangten Unterlagen.
+
+**Finanzen und Steuern:** Zwei Auswertungen desselben Monats: Welche Konten oder Kostenstellen weichen ab?
+
+**Soziales und Beratung:** Zwei Übersichten der Unterstützungsangebote: Was ist neu, was fehlt?
+
+**Bildung und Schule:** Der Jahresplan und der Raumplan: Wo überschneiden sich Anlässe?
+
+**Personal:** Die Stellenbeschreibung und das Inserat: Fehlt eine Anforderung?
+
+**Infrastruktur und IT:** Das Geräteverzeichnis und die Inventarliste.
+
+1. **Zwei Listen wählen.** Je 10 bis 30 Zeilen, ohne Personendaten.
+2. **Senden.** Die KI führt nur auf, was fehlt oder abweicht.
+3. **Nachzählen.** Stimmt die Anzahl Einträge pro Liste? Prüfe drei Zeilen der Tabelle von Hand.
+4. **Formel verlangen.** Schreib: «Gib mir eine Excel-Formel, die denselben Abgleich macht.» Bei langen Listen rechnet Excel, nicht das Sprachmodell.
+
+```
+Unten stehen zwei Listen. Vergleiche sie Zeile für Zeile.
+Ausgabe als Tabelle: Eintrag | in Liste A | in Liste B | Unterschied.
+Führe nur Einträge auf, die fehlen oder abweichen. Schreibe darunter, wie viele Einträge jede Liste hat.
+Sind zwei Einträge ähnlich, aber nicht gleich geschrieben, führst du sie als «unsicher» auf und entscheidest nicht selbst.
+
+Liste A:
+einfügen
+
+Liste B:
+einfügen
+```
+
+**Eine Unterlage gegen Vorgaben prüfen**15 MinutenVorgabe für Vorgabe, mit wörtlichem Zitat. Zwei Durchläufe zeigen dir, wo die KI unsicher ist.
+
+**Allgemein:** Ein Entwurf für die Website, geprüft gegen eure Schreibweisungen.
+
+**Einwohnerdienste:** Ein Formular, geprüft gegen das Merkblatt: Wird alles abgefragt, was verlangt ist?
+
+**Bau und Planung:** Ein Baubeschrieb oder ein Konzept, geprüft gegen einen Artikel des Reglements.
+
+**Finanzen und Steuern:** Ein Kreditantrag, geprüft gegen die Vorgaben eures Finanzreglements.
+
+**Soziales und Beratung:** Ein Merkblatt, geprüft gegen die Regeln für einfache Sprache.
+
+**Bildung und Schule:** Ein Konzept, geprüft gegen die Vorgaben, die dafür gelten.
+
+**Personal:** Ein Stelleninserat, geprüft gegen eure Vorgaben für Sprache und Aufbau.
+
+**Infrastruktur und IT:** Eine Offerte, geprüft gegen das Pflichtenheft: Was ist nicht abgedeckt?
+
+1. **Zwei Texte wählen.** Die Vorgaben (Checkliste, Artikel, Weisung) und die Unterlage, die sie erfüllen soll.
+2. **Senden.** Du erhältst eine Zeile pro Vorgabe.
+3. **Nachlesen.** Prüfe zwei Zeilen mit «erfüllt» und jede mit «nicht erkennbar».
+4. **Zweiter Durchlauf.** Neues Gespräch, derselbe Prompt. Wo die beiden Tabellen abweichen, schaust du selbst hin.
+
+```
+Prüfe die Unterlage unten gegen die Vorgaben.
+Ausgabe als Tabelle: Vorgabe | erfüllt, teilweise, nicht erfüllt oder nicht erkennbar | Stelle in der Unterlage (wörtlich) | Bemerkung.
+Regeln: Eine Zeile pro Vorgabe, in der Reihenfolge der Vorgaben. «Erfüllt» nur mit Zitat. Bewerte nichts, was in den Vorgaben nicht steht.
+
+Vorgaben:
+einfügen
+
+Unterlage:
+einfügen
+```
+
+**Recherchieren, mit Quellen zum Anklicken**15 MinutenEin Vergleich aus dem Web ist nur so gut wie seine Links. Du öffnest sie.
+
+**Allgemein:** Wie informieren drei andere Gemeinden über Baustellen und Anlässe?
+
+**Einwohnerdienste:** Welche Schalterdienste bieten vergleichbare Gemeinden online an?
+
+**Bau und Planung:** Wie regeln andere Gemeinden Solaranlagen oder die Kurzzeitvermietung?
+
+**Finanzen und Steuern:** Was verlangen vergleichbare Gemeinden für dieselbe Gebühr oder Leistung?
+
+**Soziales und Beratung:** Welche Unterstützungsangebote gibt es in der Region für Kinder, Jugendliche und Familien?
+
+**Bildung und Schule:** Wie organisieren andere Schulen die Tagesstrukturen oder die Elterninformation?
+
+**Personal:** Welche Angebote für betriebliches Gesundheitsmanagement gibt es, und was kosten sie?
+
+**Infrastruktur und IT:** Wie lösen andere Gemeinden die Raumreservation oder die Störungsmeldung?
+
+1. **Tool wählen.** Eines mit Websuche, zum Beispiel Perplexity, Copilot oder Gemini.
+2. **Senden.** Trage Frage und drei Kriterien ein.
+3. **Links öffnen.** Mindestens zwei. Steht die Angabe wirklich auf der Seite, und von wann ist sie?
+4. **Nachfragen.** «Welche Angabe in der Tabelle ist am unsichersten, und warum?»
+
+```
+Recherchiere im Web: Frage.
+Vergleiche drei Gemeinden oder Anbieter nach diesen Kriterien: Kriterium 1, Kriterium 2, Kriterium 3.
+Ausgabe als Tabelle, eine Zeile pro Gemeinde oder Anbieter. In jeder Zelle steht der Link zur Seite, auf der du die Angabe gefunden hast.
+Regeln: Nur Angaben, die auf einer Seite stehen. Was du nicht findest, schreibst du als «nicht gefunden». Nenne das Datum der Seite, wenn es dasteht.
+```
+
+**Gegenlesen lassen, bevor es rausgeht**10 MinutenDie KI schreibt nichts um. Sie sagt dir, was eine Leserin falsch verstehen könnte.
+
+1. **Text wählen.** Ein eigener Entwurf, der nicht vertraulich ist: ein Brief, ein Merkblatt, ein Text für die Website.
+2. **Senden.** Trage ein, wer den Text liest.
+3. **Entscheiden.** Welche Punkte übernimmst du? Du entscheidest, nicht die KI.
+4. **Andere Leserin.** Schicke hinterher: «Lies ihn jetzt wie eine Juristin.» Was kommt neu dazu?
+
+```
+Lies den Text unten so, wie ihn eine Einwohnerin ohne Fachwissen liest.
+Schreibe den Text nicht um. Liste auf:
+1. Was könnte sie falsch verstehen?
+2. Welche Frage bleibt für sie offen?
+3. Welche Angabe müsste ich vor dem Versand noch prüfen?
+Höchstens drei Punkte pro Liste, je mit der Stelle im Text.
+
+Text einfügen
+```
+
+Die Beispiele je Abteilung sind erfunden. Sie nennen keine Fristen, Gebühren oder Regeln: Die stehen in deiner Unterlage.
 
 ### Ein Experiment
 

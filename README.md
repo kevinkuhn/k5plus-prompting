@@ -21,6 +21,8 @@ Python 3.8 oder neuer, keine weiteren Abhängigkeiten. Die erzeugten Seiten lieg
 | `src/decks.py` | Die drei Decks: Teile, Reihenfolge, Titel der Kapitel |
 | `src/content/<slug>.html` | Ein Kapitel. Kann in mehreren Decks vorkommen |
 | `src/content/glossar.html` | Das Glossar für alle Stufen (wird zu `glossar.html` im Root). `data-decks` nennt die Stufen eines Begriffs |
+| `src/abteilungen.py` | Beispiele je Abteilung für die Übungen. Im Kapitel: `{{abt:picker}}` und `{{abt:<feld>}}` |
+| `src/content/_weiter-ueben.html` | Die geführten Zusatzübungen; eingebunden mit `<!-- include:weiter-ueben -->`, `data-decks` nennt die Stufen |
 | `src/widgets/` | Interaktive Figuren (`App.widget('name', fn)`) mit ihrem CSS |
 | `src/assets/skin.css` | Erscheinungsbild: League Spartan, Violett `#3000b1`, nur helles Design |
 | `src/sources.py` | Quellen. Eigene Einträge (Mitteilungen der K5-Gemeinden) stehen in `OWN` |
