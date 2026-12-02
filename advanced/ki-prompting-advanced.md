@@ -1167,9 +1167,9 @@ Was freigegeben ist, entscheidet deine Gemeinde. Frag früh deine IT.
 37. Verordnung (EU) 2024/1689 (KI-Verordnung, «AI Act»), Art. 4 KI-Kompetenz. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
 38. Microsoft Learn. Copilot Studio: Billing rates and management (15.10.2026); Copilot Studio licensing. https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management
 
-### Glossar
+## Glossar
 
-Die Fachbegriffe aus dieser Schulung, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu filtern.
+Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
 
 **Agent**
 
@@ -1178,6 +1178,10 @@ Ein Sprachmodell, das in einer Schleife arbeitet: Es wählt einen Schritt (suche
 **Agenten-Instruktion**
 
 Der hinterlegte Auftrag eines Agenten: Zweck, Regeln, Ablauf, Form der Ausgabe und eine Selbstprüfung. Sie steht vor jeder Anfrage und entscheidet, wie verlässlich der Agent arbeitet.
+
+**Ampel**
+
+Die Faustregel, welche Inhalte in welches Tool dürfen. Grün: öffentliche Inhalte, jedes Tool. Gelb: interne Inhalte ohne Personenbezug, nur freigegebene Tools. Rot: Personendaten und Amtsgeheimnis, nur in ausdrücklich dafür freigegebenen Tools.
 
 **Amtsgeheimnis**
 
@@ -1198,6 +1202,10 @@ Eine strukturierte Beschreibung dessen, was du willst: Ziel, Zielgruppe, Materia
 **Connector**
 
 Eine fertige Verbindung zwischen einem KI-Tool und einem anderen System, etwa SharePoint, Outlook oder einer Fachanwendung. Über den Connector kann das Tool dort lesen und je nach Freigabe auch schreiben.
+
+**Context Rot**
+
+Die Beobachtung, dass Modelle mit wachsender Gesprächslänge unzuverlässiger werden: Frühere Regeln gehen vergessen, Details werden verwechselt. Abhilfe: zusammenfassen lassen und ein neues Gespräch beginnen.
 
 **Datenstandort**
 

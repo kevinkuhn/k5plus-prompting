@@ -4,7 +4,8 @@
 Ausgaben (ins Repository-Root, bereit für GitHub Pages)
   index.html                       Startseite mit den drei Stufen
   <deck>/index.html, <slug>.html   Ein Deck pro Stufe; gemeinsame Dateien in assets/
-  <deck>/print.html                Alle Seiten untereinander (Vorlage für das PDF)
+  glossar.html                     Ein Glossar für alle drei Stufen, mit Suchfeld
+  <deck>/print.html                Alle Seiten untereinander, am Schluss das Glossar (Vorlage für das PDF)
   <deck>/ki-prompting-<deck>.md    Folieninhalt als Markdown (für das eigene KI-Tool)
   <deck>/<deck>.pdf                Handout (nur mit --pdf, braucht Chrome)
 
@@ -66,7 +67,7 @@ def normalize_de(fragment):
 # deck sequence
 # ---------------------------------------------------------------------------
 def sequence(deck):
-    """Alle Seiten eines Decks in Reihenfolge: Titel, je Teil eine Trennseite plus Kapitel, Quellen, Glossar, Dank."""
+    """Alle Seiten eines Decks in Reihenfolge: Titel, je Teil eine Trennseite plus Kapitel, Quellen, Dank."""
     seq = [{"slug": "index", "title": plain(deck["title"]), "short": "Start", "kind": "cover", "part": None}]
     num = 0
     for pi, part in enumerate(deck["parts"]):
@@ -84,13 +85,15 @@ def sequence(deck):
                 c["num"] = num
             seq.append(c)
     seq.append({"slug": "quellen", "title": "Quellen", "short": "Quellen", "kind": "sources", "part": None})
-    seq.append(dict(CHAPTERS["glossar"], slug="glossar", short="Glossar", part=None))
     seq.append({"slug": "danke", "title": "Vielen Dank", "short": "Danke", "kind": "closing", "part": None})
     return seq
 
 
+GLOSSARY = "glossar"  # eine Seite im Root, für alle Stufen
+
+
 def href_for(slug):
-    return f"{slug}.html"
+    return f"../{GLOSSARY}.html" if slug == GLOSSARY else f"{slug}.html"
 
 
 def resolve(fragment, deck_slugs, cited, where=""):
@@ -122,7 +125,7 @@ def resolve(fragment, deck_slugs, cited, where=""):
 
     def link_sub(m):
         slug, anchor, text = m.group(1), m.group(2), m.group(3)
-        if slug not in deck_slugs:
+        if slug not in deck_slugs and slug != GLOSSARY:
             return text
         return f'<a href="{href_for(slug)}{"#" + anchor if anchor else ""}">{text}</a>'
 
@@ -133,15 +136,24 @@ def resolve(fragment, deck_slugs, cited, where=""):
 def fragment_for(slug, deck_slugs, cited, deck_id):
     path = os.path.join(HERE, "content", CHAPTERS[slug].get("file", slug) + ".html")
     text = read(path).replace("{{deck}}", deck_id)
-    if slug == "glossar":  # ein Begriff pro Zeile; data-decks nennt die Stufen, in denen er vorkommt
-        keep = []
-        for line in text.split("\n"):
-            m = re.search(r' data-decks="([^"]*)"', line)
-            if m and deck_id not in m.group(1).split():
-                continue
-            keep.append(re.sub(r' data-decks="[^"]*"', "", line))
-        text = "\n".join(keep)
     return normalize_de(resolve(text, deck_slugs, cited, slug))
+
+
+def glossary_fragment(levels=False):
+    """Das Glossar: alle Begriffe aller Stufen aus content/glossar.html.
+
+    Ein Begriff pro Zeile; data-decks nennt die Stufen, in denen er vorkommt. Mit levels=True
+    steht das als kleine Marke neben dem Begriff (und ist über das Suchfeld auffindbar)."""
+    names = {d["id"]: d["level"] for d in DECKS}
+
+    def mark(m):
+        chips = "".join(f"<span>{names[x]}</span>" for x in m.group(1).split() if x in names)
+        return f'><dt>{m.group(2)} <span class="gl-lv">{chips}</span></dt>' if levels else f'><dt>{m.group(2)}</dt>'
+
+    text = re.sub(r' data-decks="([^"]*)"><dt>(.*?)</dt>', mark, read(os.path.join(HERE, "content", "glossar.html")))
+    if 'data-decks' in text:
+        raise SystemExit("glossar: jede Zeile braucht data-decks direkt vor <dt>")
+    return normalize_de(text)
 
 
 # ---------------------------------------------------------------------------
@@ -407,6 +419,8 @@ def build_markdown(deck, seq, cited, bodies):
             out.append("## Quellen")
             out.append("\n".join(f'{n}. {by_id[rid]["text"]} {by_id[rid].get("url", "")}'.rstrip()
                                  for n, rid in enumerate(cited, 1)))
+    out.append("## Glossar")
+    out.append(to_markdown(glossary_fragment()))
     name = f'ki-prompting-{deck["id"]}.md'
     write(os.path.join(ROOT, deck["id"], name), normalize_de("\n\n".join(out)) + "\n")
     return name
@@ -486,7 +500,14 @@ def build_deck(deck):
                 + '</div>' + toc_html(deck, seq, item["slug"])
                 + '<script src="../assets/app.js"></script><script src="../assets/widgets.js"></script></body></html>')
         write(os.path.join(out_dir, item["slug"] + ".html"), page)
-    # Druckversion: alle Seiten untereinander, «Mehr lesen» aufgeklappt
+    # alte Adresse <deck>/glossar.html: weiter zum gemeinsamen Glossar
+    write(os.path.join(out_dir, GLOSSARY + ".html"),
+          f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Glossar</title>'
+          f'<meta http-equiv="refresh" content="0; url=../{GLOSSARY}.html">'
+          f'<link rel="canonical" href="../{GLOSSARY}.html"></head>'
+          f'<body><p><a href="../{GLOSSARY}.html">Zum Glossar</a></p></body></html>')
+    # Druckversion: alle Seiten untereinander, «Mehr lesen» aufgeklappt, das Glossar vor dem Dank
+    arts.insert(-1, f'<article class="page" id="{GLOSSARY}" data-title="Glossar"><h1>Glossar</h1>{glossary_fragment()}</article>')
     printed = "".join(arts).replace('<details class="more">', '<details class="more" open>')
     write(os.path.join(out_dir, "print.html"),
           head_html(site) + f'<body data-mode="print" data-deck="{deck["id"]}" data-site="{html.escape(site)}"><div class="app-root">'
@@ -513,8 +534,25 @@ def build_home():
             f'<div class="eyebrow"><span>{SITE["kicker"]}</span></div>'
             f'<h1>{SITE["headline"]}</h1><p class="lead">{SITE["subtitle"]}</p>'
             f'<div class="levels">{"".join(cards)}</div>'
+            f'<p class="home-more"><a href="{GLOSSARY}.html">Glossar: alle Fachbegriffe der drei Stufen</a></p>'
             '</article></main></div></body></html>')
     write(os.path.join(ROOT, "index.html"), normalize_de(page))
+
+
+def build_glossary():
+    """glossar.html im Root: alle Begriffe, ein Suchfeld. Kommt jemand aus einem Deck, führt «Zurück» dorthin."""
+    decks = "".join(f'<a class="btn-ghost" href="{d["id"]}/index.html">{d["level"]}</a>' for d in DECKS if d["ready"])
+    page = (head_html(f'Glossar – {SITE["title"]}', prefix="")
+            + f'<body data-mode="multi" data-kind="page" data-site="{html.escape(SITE["title"])}"><div class="app-root">'
+            '<a class="skip" href="#main">Zum Inhalt springen</a>'
+            '<header class="top"><div class="top-row"><div class="top-left">'
+            f'<a class="home" href="index.html">{SITE["title"]}</a><span class="crumb">Glossar</span></div>'
+            f'<div class="top-right gl-decks">{decks}</div></div><div class="progress"></div></header>'
+            f'<main id="main"><article class="page" id="{GLOSSARY}" data-title="Glossar">'
+            '<p class="gl-back-row"><a class="gl-back" href="index.html">← Zurück</a></p>'
+            f'<h1>Glossar</h1>{glossary_fragment(levels=True)}</article></main></div>'
+            '<script src="assets/app.js"></script><script src="assets/widgets.js"></script></body></html>')
+    write(os.path.join(ROOT, GLOSSARY + ".html"), page)
 
 
 CHROME_CANDIDATES = [
@@ -544,6 +582,7 @@ def build_pdf(deck):
 if __name__ == "__main__":
     build_assets()
     build_home()
+    build_glossary()
     for deck in DECKS:
         if not deck["ready"]:
             continue

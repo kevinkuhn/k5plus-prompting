@@ -243,3 +243,10 @@ kbd { font-family: var(--mono); font-size: 0.85em; border: 1px solid var(--line)
 .cards.ex4 .code { margin: 0; font-size: 0.74rem; line-height: 1.45; }
 .ex-solution summary { cursor: pointer; font-weight: 700; color: var(--accent); padding: 0.4rem 0; }
 .ex-solution .ex-box { margin-top: 0.5rem; }
+/* Glossar: eine Seite für alle Stufen */
+.gl-back-row { margin: 0 0 1.25rem; font-weight: 600; }
+.gl-decks .btn-ghost { text-decoration: none; }
+.gl-lv { display: inline-flex; gap: 0.3rem; margin-left: 0.4rem; vertical-align: 0.12em; }
+.gl-lv span { font-family: var(--body); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.5rem 0.05rem; }
+.home-more { margin: 2rem 0 0; font-weight: 600; }
+@media (max-width: 640px) { .gl-decks { display: none; } }

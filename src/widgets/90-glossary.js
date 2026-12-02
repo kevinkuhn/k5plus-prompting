@@ -12,4 +12,11 @@ App.widget('glossary', function (root) {
   }
   input.addEventListener('input', filter);
   filter();
+  // «Zurück» führt auf die Folie, von der man gekommen ist (sonst zur Startseite)
+  var back = document.querySelector('.gl-back');
+  try {
+    if (back && document.referrer && new URL(document.referrer).origin === location.origin && document.referrer !== location.href) {
+      back.href = document.referrer; back.textContent = '← Zurück zur Folie';
+    }
+  } catch (e) {}
 });

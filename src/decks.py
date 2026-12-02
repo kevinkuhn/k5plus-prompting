@@ -29,11 +29,11 @@ CHAPTERS = {
     "i-uebung-start": {"title": "Jetzt bist <em>du</em> dran", "short": "Pause und Übung", "kind": "page"},
     "a-uebung-start": {"title": "Jetzt bist <em>du</em> dran", "short": "Pause und Übung", "kind": "page"},
     "zwischenfragen": {"title": "Fragen <em>bis hierhin</em>?", "short": "Fragen bis hierhin", "kind": "page"},
-    "glossar": {"title": "Glossar", "kind": "page"},  # hängt build.py nach den Quellen an jedes Deck
+    "glossar": {"title": "Glossar", "kind": "page"},  # eine Seite für alle Stufen (../glossar.html), dazu im PDF jeder Stufe
 
     "i-ablauf": {"title": "Ablauf", "kind": "page"},
     "i-uebung-1": {"title": "Übung 1: Die KI <em>baut den Prompt</em>", "short": "Übung 1: Sprach-Briefing", "kind": "page"},
-    "i-uebung-2": {"title": "Übung 2: Ein Prompt, <em>zwei Tools</em>", "short": "Übung 2: Zwei Tools", "kind": "page"},
+    "i-uebung-2": {"title": "Übung 2: Erst <em>belegen</em>, dann schreiben", "short": "Übung 2: Belegen, dann schreiben", "kind": "page"},
     "i-spickzettel": {"title": "Spickzettel", "kind": "page"},
 
     # --- Intermediate ---
@@ -140,11 +140,11 @@ DECKS = [
             {"title": "Warum Prompts wirken", "sub": "Was das Modell liest, und wie viel davon.",
              "chapters": ["schritte", "eingabe-ausgabe", "kontextfenster", "context-rot"]},
             {"title": "Techniken", "sub": "Weniger Runden bis zum brauchbaren Ergebnis.",
-             "chapters": ["kontext-statt-rolle", "techniken", "rueckfragen", "briefing", "prompt-hilfe", "system-prompt", "zwischenfragen"]},
+             "chapters": ["kontext-statt-rolle", "techniken", "rueckfragen", "briefing", "zwischenfragen"]},
             {"title": "Qualität", "sub": "Weniger Erfundenes, weniger KI-Ton.",
              "chapters": ["rag", "kontext-mitgeben", "ki-ton"]},
             {"title": "Tool und Datenschutz", "sub": "Welches Tool wann, und was ist heikel?",
-             "chapters": ["drei-kis", "tool-wahl", "lernt-nicht", "gratis", "organisation"]},
+             "chapters": ["tool-wahl", "lernt-nicht", "organisation"]},
             {"title": "Mehr als Frage und Antwort", "sub": "Tabellen, Protokolle, Bilder, und was ein Agent ist.",
              "chapters": ["formate", "agenten", "drei-regeln"]},
             {"title": "Übungen", "sub": "Kurze Pause, 15 Minuten üben, dann das Formular. Für Schnelle gibt es eine zweite Übung.",

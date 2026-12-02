@@ -6,24 +6,13 @@ App.widget('context-rot', function (root, ctx) {
     mid: ['Sehr geehrte Frau Meier\n\nDanke für die Nachricht. Kurz zusammengefasst:\n<mark>•</mark> Heimatausweis: CHF 20\n<mark>•</mark> Bezug am Schalter oder online\n<mark>•</mark> Zustellung in rund drei Arbeitstagen\n\nFreundliche Grüsse', 'Erste Verletzung', 'Die Aufzählung ist zurück – die Voreinstellung des Modells gewinnt gegen die verblasste Regel.'],
     bad: ['Hallo Frau Meier\n\nDanke für <mark>deine</mark> Nachricht! Hier die Infos:\n<mark>•</mark> Heimatausweis: CHF 20\n<mark>•</mark> Am Schalter oder online\n<mark>•</mark> Dauert ca. 3 Tage\n\nLiebe Gr<mark>ü</mark>sse – melde dich, wenn du noch Fragen hast!', 'Regel vergessen', 'Du-Form, Aufzählung, lockerer Ton. Das Modell liest die Regel noch, aber sie geht unter.']
   };
-  var state = { n: 0, repeated: false };
+  var state = { n: 60, repeated: false }; // fester Zustand: nach 60 Nachrichten
   root.classList.add('w');
-  var ctl = el('div', { class: 'ctl' }, root);
-  var STAGES = [['Am Anfang', 0, false], ['Nach 30 Nachrichten', 30, false], ['Nach 60 Nachrichten', 60, false], ['Regel wiederholt', 60, true]];
-  var seg = el('div', { class: 'seg', role: 'group', 'aria-label': 'Stand des Gesprächs' }, ctl);
-  var segBtns = STAGES.map(function (st, i) {
-    var bt = el('button', { type: 'button', text: st[0] }, seg);
-    bt.addEventListener('click', function () { go(i); });
-    return bt;
-  });
-  function go(i) { state.n = STAGES[i][1]; state.repeated = STAGES[i][2]; segBtns.forEach(function (x, k) { x.setAttribute('aria-pressed', String(k === i)); }); render(); }
-  el('p', { class: 'hint', text: 'Klick dich von links nach rechts durch: Was passiert mit der Regel aus der ersten Nachricht?' }, root);
   var wrap = el('div', { class: 'cr-wrap' }, root);
   var left = el('div', {}, wrap);
   var conv = el('div', { class: 'cr-conv', 'aria-label': 'Gesprächsverlauf' }, left);
   var rule = el('div', { class: 'cr-rule' }, conv); el('span', { class: 'who', text: 'Du · Nachricht 1' }, rule); rule.appendChild(document.createTextNode(RULE));
   var stack = el('div', { class: 'cr-stack' }, conv);
-  var rule2 = el('div', { class: 'cr-rule repeat', hidden: '' }, conv); el('span', { class: 'who', text: 'Du · zuletzt' }, rule2); rule2.appendChild(document.createTextNode(RULE));
   var count = el('div', { class: 'cr-count' }, left);
   var att = el('div', { class: 'cr-att' }, left);
   var attK = el('div', { class: 'k' }, att); attK.appendChild(document.createTextNode('Gewicht der Regel')); var attV = el('b', {}, attK);
@@ -34,7 +23,6 @@ App.widget('context-rot', function (root, ctx) {
     stack.innerHTML = '';
     var shown = Math.min(state.n, 40);
     for (var i = 0; i < shown; i++) el('i', {}, stack);
-    rule2.hidden = !state.repeated;
     var w = weight();
     rule.style.opacity = String(0.35 + 0.65 * w);
     barS.style.width = Math.round(w * 100) + '%'; barS.classList.toggle('low', w < 0.4);
@@ -48,5 +36,5 @@ App.widget('context-rot', function (root, ctx) {
     el('span', { html: a[0] }, ans);
     var v = el('div', { class: 'cr-verdict' }, ans); el('b', { class: a === ANS.good ? '' : 'bad', text: a[1] + '. ' }, v); v.appendChild(document.createTextNode(a[2]));
   }
-  go(App.mode === 'print' ? 2 : 0);
+  render();
 });

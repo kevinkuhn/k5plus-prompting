@@ -10,14 +10,14 @@ Der rote Faden: verstehen, **warum ein Prompt wirkt**, dann mit weniger Runden z
 
 1. **60’ Input**
   - **Warum Prompts wirken** – was das Modell liest, wie viel davon, und warum lange Gespräche kippen.
-  - **Techniken** – Kontext statt Rolle, Beispiele, Rückfragen, Sprechen statt tippen, die KI als Prompt-Hilfe, Vorlagen hinterlegen.
+  - **Techniken** – Kontext statt Rolle, Beispiele, Rückfragen, Sprechen statt tippen.
   - **Qualität** – weniger Erfundenes, weniger KI-Ton: prüfbare Antworten aus dem eigenen Material.
-  - **Tool und Datenschutz** – derselbe Prompt in drei KIs, welches Tool wofür, gratis oder bezahlt, die Ampel.
+  - **Tool und Datenschutz** – welches Tool wofür, was das Modell von dir behält, die Ampel.
   - **Mehr als Frage und Antwort** – Tabellen, Protokolle, Bilder, und was ein Agent ist.
   - Dazwischen ein kurzer Halt für eure Fragen.
 2. **30’ Übung**
   - Eine kurze Pause für alle, die mögen. Dann 15 Minuten für dich: Du sprichst einen Auftrag ein, die KI baut den Prompt.
-  - Für Schnelle gibt es eine zweite Übung: ein Prompt in zwei Tools.
+  - Für Schnelle gibt es eine zweite, anspruchsvollere Übung: eine Anfrage mit vier Fragen so beantworten, dass jede Aussage belegt ist.
   - Zum Schluss fünf Minuten für deine Idee und deine Rückmeldung im Formular.
 3. **30’ Fragen**
   - Eure Fragen, und eure Ideen für die eigene Arbeit
@@ -124,7 +124,7 @@ Ein Thema pro Gespräch – für die nächste Aufgabe ein neues Fenster öffnen.
 
 Je länger ein Gespräch wird, desto schlechter hält sich das Modell an das, was am Anfang stand. Das nennt man **Context Rot** – und es ist normal, nicht dein Fehler.
 
-Ein Gespräch mit einer Regel in der ersten Nachricht. Klick dich durch die vier Zustände: Je länger das Gespräch, desto weniger zählt die Regel, bis die Antwort sie verletzt. Wiederholst du sie, gilt sie wieder. Vereinfachte Darstellung; die Wirkung ist gemessen: Je mehr Text im Kontext, desto unzuverlässiger wird das Modell, auch weit unterhalb der Höchstgrenze. (Quelle [9](https://www.trychroma.com/research/context-rot))
+Ein Gespräch nach 60 Nachrichten. Die Regel aus der ersten Nachricht steht noch da, zählt aber kaum mehr, und die Antwort verletzt sie. Wiederholst du die Regel, gilt sie wieder. Vereinfachte Darstellung; die Wirkung ist gemessen: Je mehr Text im Kontext, desto unzuverlässiger wird das Modell, auch weit unterhalb der Höchstgrenze. (Quelle [9](https://www.trychroma.com/research/context-rot))
 
 Du kennst das Gefühl: «Das habe ich ihm doch gesagt.» Das Modell hat es nicht vergessen – es liest die Regel noch, aber unter tausend anderen Sätzen fällt sie weniger ins Gewicht.
 
@@ -273,7 +273,13 @@ Antworte knapp und auf alle Fragen auf einmal; das Modell braucht keine ganzen S
 
 Der beste Prompt entsteht oft nicht an der Tastatur, sondern im Gespräch: Du **erklärst laut**, was du willst, als sässe das ganze Team im Raum – und lässt das Modell daraus ein Briefing machen.
 
-Fünf Schritte vom lauten Denken zum Auftrag: Gespräch mit dem imaginären Team, Aufnahme und Transkript, Strukturierung durch das Modell, Briefing, Auftrag mit Unterlagen. Mehr Kontext, weniger Aufwand. (Quelle [8](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents))
+Gespräch mit dem Team · das imaginäre Team im Raum
+
+JuristinKommunikationITSachbearbeitungDatenschutzberater
+
+«Also, stellt euch vor, wir machen ein neues Online-Formular für Parkkarten, ähm, die Leute sollen das am Handy ausfüllen können, und die Juristin, du sagst mir dann, was wir wegen Unterschrift brauchen … und IT, das muss ins Bürgerportal, nicht schon wieder eine Insel …»
+
+Du erklärst dein Vorhaben laut, als sässen alle im Raum, die du dafür brauchst. Aus der Aufnahme wird ein Transkript, und das Modell macht daraus ein Briefing mit Ziel, Zielgruppe, Anforderungen und offenen Fragen. Mehr Kontext, weniger Aufwand. (Quelle [8](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
 Beim Sprechen musst du keine Struktur einhalten und nichts weglassen. Du sagst, was dir einfällt – und das ist meist mehr, als du je tippen würdest.
 
@@ -306,80 +312,6 @@ Sprachmodelle werden besser, je mehr relevanten Zusammenhang sie bekommen – di
 
 Ein Transkript enthält alles, was du gesagt hast – auch Namen, interne Einschätzungen und Details, die nicht nach aussen gehören. Nimm deshalb nur mit Werkzeugen auf und verarbeite nur in Werkzeugen, die deine Organisation dafür freigegeben hat. Was das bedeutet, erklären die Kapitel Die fremde Person und Tools in der Organisation.
 
-### 09 · Die KI baut den Prompt
-
-Du musst den perfekten Prompt nicht selbst schreiben. **Lass ihn dir von der KI bauen**: Sie fragt nach, was fehlt, und liefert einen Prompt, den du wiederverwenden kannst.
-
-1 · Prompt bauen lassen
-
-```
-Ich möchte Aufgabe. Schreibe mir dafür einen Prompt, den ich in einem neuen Gespräch verwenden kann.
-Stell mir zuerst die Fragen, deren Antworten du dafür brauchst, höchstens sechs.
-Der fertige Prompt enthält: Situation, Zielgruppe, Kontext, Aufgabe, Form und Regeln.
-Markiere mit eckigen Klammern, was ich jedes Mal neu einfügen muss.
-```
-
-2 · Prompt verbessern lassen
-
-```
-Hier ist mein Prompt und das Ergebnis, mit dem ich nicht zufrieden bin.
-Sag mir zuerst, was an meinem Prompt unklar war. Schreibe dann eine bessere Fassung.
-
-Mein Prompt: einfügen
-Das Ergebnis: einfügen
-Was mich stört: in zwei Sätzen
-```
-
-Zwei Vorlagen zum Kopieren. Den fertigen Prompt testest du in einem neuen Gespräch, damit die Vorgeschichte das Ergebnis nicht verfälscht.
-
-Das Modell kennt die Leitfäden der Anbieter besser als wir. Was es nicht kennt, ist deine Situation. Darum zuerst die Rückfragen.
-
-Mehr lesen
-
-#### Wann sich das lohnt
-
-Für Aufgaben, die wiederkommen: die wöchentliche Zusammenfassung, die Antwort auf eine häufige Anfrage, das Protokoll nach jeder Sitzung. Für eine einmalige Frage ist der Umweg zu lang.
-
-#### Zusammen mit der Spracheingabe
-
-Am besten funktioniert die Kombination: Du sprichst dein Anliegen ein, ungeordnet und ausführlich, und lässt daraus den Prompt bauen. Siehe Sprechen statt tippen.
-
-#### Den Prompt aufbewahren
-
-Ein Prompt, der funktioniert, gehört in eine Sammlung: in ein Dokument, in die eigenen Anweisungen des Tools oder in ein Projekt. Mehr dazu auf der Seite Vorlagen hinterlegen.
-
-### 10 · Vorlagen hinterlegen: der System-Prompt
-
-Vor deiner ersten Nachricht steht schon Text im Gespräch, den du nie siehst: der System-Prompt. Er ist die **Hausordnung** des Betreibers – und das Modell liest sie vor allem anderen.
-
-Zwei Schichten, eine Eingabe. Schalte Regeln der Hausordnung ein oder aus und sende dieselbe Frage – die Antwort folgt zuerst dem System-Prompt, dann dir. Die Antworten sind nachgestellt; echte System-Prompts veröffentlicht zum Beispiel Anthropic. (Quelle [17](https://platform.claude.com/docs/en/release-notes/system-prompts/overview))
-
-Der System-Prompt legt Ton, Sprache, Grenzen und Rolle fest: «Sei höflich», «gib keine Rechtsauskünfte», «antworte auf Deutsch». Du kannst ihn als Nutzerin weder sehen noch abschalten. Er gilt für jede Antwort.
-
-Er ist aber keine Zauberei. Es ist Text, den das Modell zuerst liest – und dem es beim Fortsetzen deshalb besonders folgt. (Quelle [13](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role))
-
-Mehr lesen
-
-#### Was drinsteht
-
-Ein System-Prompt ist ein gewöhnlicher Text, den der Betreiber vor jedes Gespräch stellt. Typische Inhalte: Wer das Modell sein soll («Du bist der Assistent der Stadtverwaltung»), wie es sprechen soll (Sprache, Ton, Länge), was es nicht tun darf (keine Diagnosen, keine Rechtsberatung, keine Personendaten wiedergeben), was es bei Unsicherheit tun soll (nachfragen, auf den Schalter verweisen), und oft das heutige Datum sowie Hinweise auf verfügbare Werkzeuge. Anthropic veröffentlicht die System-Prompts seiner Chat-Oberfläche; sie sind mehrere Seiten lang und lesen sich wie eine Stellenbeschreibung. (Quelle [17](https://platform.claude.com/docs/en/release-notes/system-prompts/overview))
-
-#### Warum er so viel Gewicht hat
-
-Das Modell setzt Text fort (siehe Eingabe und Ausgabe). Steht am Anfang «Antworte immer höflich und auf Deutsch», dann ist eine unhöfliche englische Fortsetzung schlicht unwahrscheinlich. Zusätzlich werden Modelle beim Training darauf getrimmt, Anweisungen an dieser Stelle stärker zu gewichten als spätere Nachrichten. Deshalb funktioniert die Rollenvergabe im System-Prompt so gut. (Quelle [13](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role)) Deshalb kann eine Nutzerin die Hausordnung aber auch nicht einfach mit «ignoriere deine Anweisungen» aushebeln – meistens jedenfalls nicht.
-
-#### Drei Ebenen von Hausordnung
-
-Beim Anbieter: ChatGPT, Claude oder Gemini haben einen System-Prompt des Herstellers, der für alle gilt. Bei deiner Organisation: Wenn die Verwaltung ein eigenes Werkzeug einführt, schreibt sie ihren eigenen System-Prompt darüber – hier stehen die Regeln des Hauses, etwa «verweise bei Fristen immer auf die zuständige Stelle» oder «verwende die Schreibweisen des Kantons». Bei dir: Viele Werkzeuge bieten «benutzerdefinierte Anweisungen», «Projekte» oder «Gems». Das ist dein persönlicher kleiner System-Prompt: Dort kannst du einmal hinterlegen «Sie-Form, Schweizer Rechtschreibung, keine Aufzählungen, ich arbeite in den Einwohnerdiensten» – und musst es nicht mehr in jeden Prompt schreiben.
-
-#### Was der System-Prompt nicht kann
-
-Er kann dem Modell kein Wissen geben, das nicht als Text drinsteht. «Kenne alle Reglemente der Gemeinde» bewirkt nichts; das Reglement selbst muss ins Gespräch (siehe Kontext mitgeben). Er kann Fehler nicht ausschliessen: Eine Regel «erfinde keine Fakten» senkt die Wahrscheinlichkeit, aber sie ist kein Filter. (Quelle [12](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)) Und er belegt Platz: Ein langer System-Prompt zählt zum Kontextfenster – bei jeder einzelnen Nachricht.
-
-#### Was das für dich heisst
-
-Wenn ein Werkzeug deiner Organisation bestimmte Dinge verweigert oder immer gleich formuliert, liegt das meist am System-Prompt, nicht am Modell. Und wenn du merkst, dass du dieselben Vorgaben in jeden Prompt tippst, gehören sie in die benutzerdefinierten Anweisungen.
-
 ### Fragen bis hierhin?
 
 Kurzer Halt, bevor es weitergeht. **Zwei, drei Minuten** für das, was gerade unklar ist.
@@ -402,11 +334,11 @@ Mikrofon einschalten und fragen, oder die Frage in den Chat schreiben.
 
 Weniger Erfundenes, weniger KI-Ton.
 
-### 11 · Wie heutige Chatbots arbeiten
+### 09 · Wie heutige Chatbots arbeiten
 
 Ein heutiger Chatbot antwortet selten nur aus dem Gedächtnis. Er **holt zuerst Kontext**, aus deinen Dokumenten oder mit einer Websuche, legt ihn zur Frage und lässt das Sprachmodell daraus die Antwort schreiben.
 
-Retrieval-Augmented Generation (RAG) in drei Schritten: abrufen, anreichern, erzeugen. Der Kontext kommt aus deinen Dokumenten oder aus einer Websuche. So arbeiten Chatbots auf Websites, «Chatte mit deinen Dokumenten», Assistenten mit Zugriff auf SharePoint und jede KI, die «im Web sucht». (Quelle [18](https://arxiv.org/abs/2005.11401)) Darstellung nach L. Monigatti.
+Retrieval-Augmented Generation (RAG) in drei Schritten: abrufen, anreichern, erzeugen. Der Kontext kommt aus deinen Dokumenten oder aus einer Websuche. So arbeiten Chatbots auf Websites, «Chatte mit deinen Dokumenten», Assistenten mit Zugriff auf SharePoint und jede KI, die «im Web sucht». (Quelle [17](https://arxiv.org/abs/2005.11401)) Darstellung nach L. Monigatti.
 
 Das Sprachmodell lernt weder deine Dokumente noch das Web. Es liest bei jeder Frage den Kontext, den die Suche gefunden hat.
 
@@ -430,11 +362,11 @@ Mehr lesen
 
 Ein Beispiel zum Durchklicken zeigt die Seite Kontext mitgeben.
 
-### 12 · Prüfbar statt plausibel: Kontext mitgeben
+### 10 · Prüfbar statt plausibel: Kontext mitgeben
 
 Das Modell weiss nur, was in seinen Trainingsdaten stand – und was du ihm in den Prompt legst. **Kontext mitgeben** heisst: das Reglement, das Protokoll, die Vorlage einfügen, statt zu hoffen, dass das Modell sie kennt.
 
-Dieselbe Frage, zweimal. Ohne Dokumente antwortet das Modell aus dem Gedächtnis seiner Trainingsdaten – allgemein und ungesichert. Mit Dokumenten sucht die Software zuerst die passenden Textstellen und legt sie dem Modell vor; die Antwort nennt die Quelle. Das Verfahren heisst Retrieval-Augmented Generation, kurz RAG. (Quelle [18](https://arxiv.org/abs/2005.11401)) Das Beispiel stützt sich auf das Wohnbaureglement der Stadt Kriens; (Quelle [2](https://www.stadt-kriens.ch/stadtbuero/dienstleistungen/rechtssammlung.page/508)) die Antworten sind nachgestellt.
+Dieselbe Frage, zweimal. Ohne Dokumente antwortet das Modell aus dem Gedächtnis seiner Trainingsdaten – allgemein und ungesichert. Mit Dokumenten sucht die Software zuerst die passenden Textstellen und legt sie dem Modell vor; die Antwort nennt die Quelle. Das Verfahren heisst Retrieval-Augmented Generation, kurz RAG. (Quelle [17](https://arxiv.org/abs/2005.11401)) Das Beispiel stützt sich auf das Wohnbaureglement der Stadt Kriens; (Quelle [2](https://www.stadt-kriens.ch/stadtbuero/dienstleistungen/rechtssammlung.page/508)) die Antworten sind nachgestellt.
 
 Das Modell hat in beiden Fällen nichts gelernt. Im zweiten Fall hat es gelesen – und zwar genau die drei Absätze, die zur Frage passen.
 
@@ -454,7 +386,7 @@ Die Lösung ist einfach und wirkt oft unspektakulär: Gib dem Modell das, was es
 
 **Hochladen.** Die meisten Chat-Assistenten nehmen PDF- und Word-Dateien an. Das Dokument wird in Text umgewandelt und in den Prompt gelegt. Grosse Dateien brauchen viel Platz im Kontextfenster.
 
-**Automatisch holen (RAG).** Bei grossen Sammlungen – alle Reglemente einer Gemeinde, ein Archiv von Merkblättern – sucht die Software vor jeder Antwort die passendsten Textstellen und legt nur diese dem Modell vor. (Quelle [18](https://arxiv.org/abs/2005.11401)) Das ist die Technik hinter den meisten «KI-Assistenten für unsere Dokumente», die Organisationen einführen.
+**Automatisch holen (RAG).** Bei grossen Sammlungen – alle Reglemente einer Gemeinde, ein Archiv von Merkblättern – sucht die Software vor jeder Antwort die passendsten Textstellen und legt nur diese dem Modell vor. (Quelle [17](https://arxiv.org/abs/2005.11401)) Das ist die Technik hinter den meisten «KI-Assistenten für unsere Dokumente», die Organisationen einführen.
 
 #### Beispiele sind auch Kontext
 
@@ -466,7 +398,7 @@ Der eigentliche Gewinn: Wenn das Modell aus dem antwortet, was du ihm gegeben ha
 
 Anthropic nennt die Kunst, das Richtige in den Prompt zu legen, «Context Engineering»: nicht möglichst viel, sondern genau das Nötige. (Quelle [8](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)) Für den Alltag heisst das: das aktuelle Reglement statt der ganzen Gesetzessammlung, den letzten Brief statt des ganzen Dossiers.
 
-### 13 · Kein KI-Ton
+### 11 · Kein KI-Ton
 
 KI-Text erkennt man nicht am Inhalt, sondern am Ton. Den wirst du los, wenn du **ein eigenes Textmuster mitgibst** und sagst, was du nicht willst.
 
@@ -503,7 +435,7 @@ Mehr lesen
 
 #### Einmal hinterlegen statt jedes Mal tippen
 
-Stilregeln und Mustertext gehören in die eigenen Anweisungen des Tools oder in ein Projekt. Dann gelten sie in jedem Gespräch. Siehe Vorlagen hinterlegen.
+Stilregeln und Mustertext gehören in die eigenen Anweisungen des Tools oder in ein Projekt. Dann gelten sie in jedem Gespräch.
 
 #### Mustertexte ohne Personendaten
 
@@ -517,43 +449,7 @@ Lies den Text laut. Wo du stolperst, stolpert auch die Empfängerin. Streiche de
 
 Welches Tool wann, und was ist heikel?
 
-### 14 · Derselbe Prompt in drei KIs
-
-Wir schicken **denselben Prompt an drei KIs** und vergleichen. Die Unterschiede sind kleiner, als die Werbung sagt, und grösser, als man denkt.
-
-Der Prompt
-
-```
-Schreibe aus der folgenden Mitteilung eine Kurzinformation für den Newsletter der Gemeinde.
-Zielgruppe: Einwohnerinnen und Einwohner. Form: höchstens 80 Wörter, Sie-Form, Schweizer Rechtschreibung.
-Regeln: Ändere keine Daten und Zeiten. Füge nichts hinzu, was nicht in der Mitteilung steht.
-
-Mitteilung der Gemeinde Ebikon vom 4. November 2026
-(Quelle: https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert):
-«Verkaufsgeschäfte in Ebikon dürfen von Montag bis Donnerstag bis 19 Uhr geöffnet haben. Am Freitag ist Abendverkauf bis 21 Uhr, am Samstag schliessen die Geschäfte um 17 Uhr. Ebenfalls um 17 Uhr ist am Vorabend eines öffentlichen Ruhetags Ladenschluss.»
-«An allen Sonntagen und an den Feiertagen bleiben die Geschäfte geschlossen. Fällt ein Freitag auf einen Feiertag oder auf Heiligabend und Silvester, wird der Abendverkauf auf den Mittwoch davor vorverschoben. 2027 betrifft dies den 24. März sowie den 22. und 29. Dezember. Berchtoldstag, Ostermontag und Pfingstmontag gelten als Werktage. Die Geschäfte entscheiden selbst, ob sie an diesen Tagen öffnen.»
-«Im Dezember gibt es zwei Sonntagsverkäufe: am 12. und am 19. Dezember, jeweils von 10 bis 17 Uhr. An Mariä Empfängnis, dem 8. Dezember, dürfen die Geschäfte von 8 bis 18.30 Uhr öffnen, empfohlen sind 10 bis 17 Uhr. Für diese Verkaufstage braucht es keine Bewilligung der Gemeinde.»
-```
-
-Worauf wir achten
-
-Tool 1Tool 2Tool 3 Hält es die 80 Wörter ein? Stimmen die drei vorverschobenen Abendverkäufe (24. März, 22. und 29. Dezember)? 8. Dezember: «erlaubt» und «empfohlen» auseinandergehalten? Steht etwas drin, das nicht in der Mitteilung steht? Ton: Würde ich das so veröffentlichen?
-
-Live in der Schulung. Die Mitteilung stammt von der Gemeinde Ebikon und ist öffentlich. (Quelle [19](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert).
-
-Wichtiger als das Tool ist der Prompt. Ein guter Prompt liefert in allen drei Tools ein brauchbares Ergebnis, ein vager in keinem.
-
-Mehr lesen
-
-#### Warum die Antworten verschieden sind
-
-Hinter jedem Tool steht ein anderes Sprachmodell, und jeder Anbieter gibt seinem Tool eigene, unsichtbare Anweisungen mit: wie lang Antworten sein sollen, wie förmlich, mit oder ohne Aufzählungen. Dazu kommt der Zufall: Auch dasselbe Tool antwortet zweimal leicht verschieden.
-
-#### Was du daraus machst
-
-Wenn dir der Ton eines Tools nicht passt, ändere zuerst den Prompt und erst dann das Tool. Und vergleiche nie mit vertraulichen Inhalten: Für dienstliche Daten zählt, was deine Gemeinde freigegeben hat, nicht, welches Tool am schönsten schreibt.
-
-### 15 · Welches Tool wofür?
+### 12 · Welches Tool wofür?
 
 Es gibt nicht das beste Tool. Es gibt **die Aufgabe und das, was sie braucht**: aktuelle Quellen, deine Dokumente, viel Platz oder einen Rechner.
 
@@ -577,11 +473,11 @@ Mehr lesen
 
 Welche Tools für welche Daten freigegeben sind, ist in jeder der fünf Gemeinden anders geregelt. Frag deine IT oder deine Digitalisierungsverantwortlichen. Die Grundregeln stehen auf der Seite Die Ampel.
 
-### 16 · Das Modell lernt nicht mit
+### 13 · Das Modell lernt nicht mit
 
 Ein Sprachmodell wird durch deine Fragen nicht klüger. Es ist nach dem Training **eingefroren** – was sich mit jedem Gespräch verändert, ist nicht das Modell, sondern das, was der Anbieter über dich speichert.
 
-Acht Wochen Nutzung. Oben das Modell: dieselbe Grösse, derselbe Wissensstand, bis der Anbieter eine neue Version veröffentlicht. Unten dein Konto beim Anbieter: gespeicherte Chats, Memory-Einträge und ein wachsendes Bild davon, wer du bist. (Quelle [20](https://openai.com/index/memory-and-new-controls-for-chatgpt/), [21](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance))
+Acht Wochen Nutzung. Oben das Modell: dieselbe Grösse, derselbe Wissensstand, bis der Anbieter eine neue Version veröffentlicht. Unten dein Konto beim Anbieter: gespeicherte Chats, Memory-Einträge und ein wachsendes Bild davon, wer du bist. (Quelle [18](https://openai.com/index/memory-and-new-controls-for-chatgpt/), [19](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance))
 
 Wenn der Assistent nach ein paar Wochen «besser zu dir passt», dann nicht, weil das Modell gelernt hat – sondern weil die Software deine früheren Gespräche in den Prompt legt.
 
@@ -591,7 +487,7 @@ Mehr lesen
 
 #### Ein Modell ist ein fertiges Produkt
 
-Ein Sprachmodell wird einmal trainiert, auf einem festen Datensatz, der an einem bestimmten Datum endet – dem Wissensstand oder «Knowledge Cut-off». Die Anbieter veröffentlichen dieses Datum für jedes Modell. (Quelle [22](https://platform.claude.com/docs/en/models/overview)) Was danach geschah, weiss das Modell nicht: keine neue Verordnung, kein Wahlergebnis, kein Beschluss deiner Gemeinde. Es sei denn, du legst es in den Prompt (siehe Kontext mitgeben).
+Ein Sprachmodell wird einmal trainiert, auf einem festen Datensatz, der an einem bestimmten Datum endet – dem Wissensstand oder «Knowledge Cut-off». Die Anbieter veröffentlichen dieses Datum für jedes Modell. (Quelle [20](https://platform.claude.com/docs/en/models/overview)) Was danach geschah, weiss das Modell nicht: keine neue Verordnung, kein Wahlergebnis, kein Beschluss deiner Gemeinde. Es sei denn, du legst es in den Prompt (siehe Kontext mitgeben).
 
 Nach dem Training werden die Milliarden Zahlen im Modell nicht mehr verändert. Jede deiner Fragen läuft durch dasselbe, unveränderte Modell. Die Antwort auf die tausendste Frage entsteht genau gleich wie die auf die erste.
 
@@ -600,12 +496,12 @@ Nach dem Training werden die Milliarden Zahlen im Modell nicht mehr verändert. 
 Drei Dinge erzeugen den Eindruck, das System werde mit der Zeit klüger:
 
 - **Das laufende Gespräch.** Innerhalb eines Chats liest das Modell alles Bisherige mit. Korrekturen wirken – bis der Kontext zu lang wird (siehe Context Rot).
-- **Memory und Personalisierung.** Viele Assistenten speichern Notizen über dich – Beruf, Vorlieben, wiederkehrende Aufgaben – und fügen sie unsichtbar in jeden neuen Prompt ein. (Quelle [20](https://openai.com/index/memory-and-new-controls-for-chatgpt/)) Das Modell «erinnert» sich nicht; es bekommt einen Zettel.
+- **Memory und Personalisierung.** Viele Assistenten speichern Notizen über dich – Beruf, Vorlieben, wiederkehrende Aufgaben – und fügen sie unsichtbar in jeden neuen Prompt ein. (Quelle [18](https://openai.com/index/memory-and-new-controls-for-chatgpt/)) Das Modell «erinnert» sich nicht; es bekommt einen Zettel.
 - **Neue Versionen.** Alle paar Monate erscheint ein neues Modell. Das ist ein Sprung, kein Wachstum – und er kommt aus dem Rechenzentrum des Anbieters, nicht aus deinen Chats.
 
 #### Und die Sache mit «zum Training verwendet»?
 
-Bei vielen frei zugänglichen Diensten dürfen deine Gespräche für das Training künftiger Modelle verwendet werden; oft lässt sich das in den Einstellungen abschalten. (Quelle [21](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)) Aber auch dann geschieht nichts sofort: Die Daten fliessen – wenn überhaupt – Monate später in eine neue Version ein, gemischt mit Milliarden anderer Texte. Dein Prompt von heute verändert nicht die Antwort von morgen.
+Bei vielen frei zugänglichen Diensten dürfen deine Gespräche für das Training künftiger Modelle verwendet werden; oft lässt sich das in den Einstellungen abschalten. (Quelle [19](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)) Aber auch dann geschieht nichts sofort: Die Daten fliessen – wenn überhaupt – Monate später in eine neue Version ein, gemischt mit Milliarden anderer Texte. Dein Prompt von heute verändert nicht die Antwort von morgen.
 
 Das Modell kennt auch nicht die Gespräche anderer Personen. Fragst du, was deine Kollegin gestern eingegeben hat, bekommst du eine Erfindung, keine Auskunft. Was du eingibst, ist nicht öffentlich – es liegt in der Datenbank eines Unternehmens, das nicht deines ist.
 
@@ -613,43 +509,11 @@ Das Modell kennt auch nicht die Gespräche anderer Personen. Fragst du, was dein
 
 Die Trennung ist wichtig: Das *Modell* lernt nichts über dich. Die *Plattform* dagegen sammelt: jeden Chat, jede Korrektur, jedes hochgeladene Dokument, plus abgeleitete Merkmale. Ob und wie lange das gespeichert wird, wer Zugriff hat und wofür es verwendet werden darf, ist keine technische, sondern eine vertragliche Frage – das Thema des Kapitels Wohin deine Eingaben gehen.
 
-### 17 · Gratis heisst: du zahlst mit Daten
-
-Ein Gratis-Chatbot kostet Millionen im Betrieb. Wenn du nichts bezahlst, bezahlst du anders: **mit deinen Daten und deiner Nutzung** – und auch ein Abo für rund CHF 20 im Monat ändert daran weniger, als man denkt.
-
-Drei Arten, dasselbe Modell zu nutzen. Klick auf eine Zelle für die Begründung. Die Angaben sind typisch für die grossen Anbieter, Stand 2026, und unterscheiden sich im Detail je nach Dienst und Einstellung. (Quelle [23](https://openai.com/policies/eu-privacy-policy/), [21](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance), [24](https://openai.com/enterprise-privacy/))
-
-Plattformen sammeln Eingaben, um das Erlebnis zu verbessern, dich an das Produkt zu binden und – zunehmend – um Werbung gezielt auszuspielen. Je mehr du tippst, desto besser kennen sie dich.
-
-Wenn du damit einverstanden bist: gut. Aber bewusst, nicht aus Versehen.
-
-Mehr lesen
-
-#### Womit du bezahlst
-
-Gratis-Angebote finanzieren sich über das, was du hineingibst. Deine Eingaben helfen, das Produkt zu verbessern, sie machen die Antworten persönlicher, und sie machen es unbequem, den Anbieter zu wechseln. Vor allem aber entsteht mit jeder Frage ein genaueres Bild von dir: Interessen, Beruf, Sorgen, Pläne. Das ist das gleiche Geschäftsmodell wie bei sozialen Netzwerken und Suchmaschinen, nur mit einer viel intimeren Datenquelle – denn einem Chatbot erzählt man Dinge, die man nie in eine Suchmaschine tippen würde.
-
-#### Werbung kommt
-
-Meta hat angekündigt, Gespräche mit seinem KI-Assistenten für die Personalisierung von Werbung zu nutzen. (Quelle [25](https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/)) Auch bei ChatGPT ist Werbung in der Gratisversion ein Thema geworden. (Quelle [26](https://openai.com/index/testing-ads-in-chatgpt/)) Die Logik ist einfach: Wer weiss, dass du ein E-Bike suchst, eine Stelle wechselst oder eine Diagnose verarbeitest, kann dir die passende Anzeige zeigen. Das ist nicht verboten und nicht geheim. Es steht in den Bedingungen, die man beim ersten Anmelden weggeklickt hat.
-
-#### Bezahlt heisst nicht privat
-
-Ein privates Abo entfernt in der Regel die Nutzungsgrenzen und schaltet bessere Modelle frei. Was es nicht automatisch tut: deine Daten aus dem Training herausnehmen oder das Mitlesen durch Menschen ausschliessen. Bei einigen Anbietern musst du das selbst in den Einstellungen abschalten, (Quelle [21](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)) bei anderen gilt die Zustimmung, sofern du nicht widersprichst. (Quelle [27](https://www.anthropic.com/news/updates-to-our-consumer-terms)) Perplexity und andere Dienste haben wiederum eigene Regeln. (Quelle [28](https://www.perplexity.ai/hub/legal/privacy-notice)) Lies die Bedingungen – und lies sie wieder, denn sie ändern sich laufend, oft mehrmals pro Jahr, ohne dass du etwas tun musst. (Quelle [29](https://openai.com/policies/terms-of-use/))
-
-#### Nicht das Modell lernt – das Profil wächst
-
-Ein weit verbreiteter Irrtum: Das Modell werde durch deine Gespräche klüger. Das stimmt nicht; das Modell ist nach dem Training eingefroren (siehe Das Modell lernt nicht). Was wächst, ist das Profil, das die Plattform über dich anlegt – etwa als «Gedächtnis»-Funktion, die sich deine Vorlieben über Gespräche hinweg merkt. (Quelle [20](https://openai.com/index/memory-and-new-controls-for-chatgpt/)) Das fühlt sich wie Intelligenz an. Es ist Datenhaltung.
-
-#### Was du tun kannst
-
-Schalt in den Einstellungen die Nutzung deiner Daten für das Training ab, wo das möglich ist. Lösch Gespräche, die du nicht mehr brauchst. Leg dir eine Regel zurecht, was in ein öffentliches Tool darf (siehe Die fremde Person). Und für alles, was deine Arbeit betrifft: Nutz das Tool, das deine Organisation bereitstellt (siehe Tools in der Organisation). Dort gelten andere Regeln – vertraglich.
-
-### 18 · Die Ampel: was in welches Tool darf
+### 14 · Die Ampel: was in welches Tool darf
 
 Organisationen wirken langsam, wenn sie KI-Tools einführen. Der Grund ist nicht Zögern, sondern Sorgfalt: Ein Tool für die Verwaltung muss **vertraglich abgesichert** sein, bevor Personendaten und Amtsgeheimnisse hineindürfen.
 
-Ampel als Faustregel: Welche Informationsklasse darf in welches Tool? Massgebend sind die Weisungen deiner Organisation und deines Datenschutzberaters. Grundlage sind das Datenschutzgesetz, das Amtsgeheimnis und die Klassifizierungsregeln des Bundes. (Quelle [30](https://www.fedlex.admin.ch/eli/cc/2022/491/de), [31](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320), [32](https://www.fedlex.admin.ch/eli/cc/2022/232/de#art_13))
+Ampel als Faustregel: Welche Informationsklasse darf in welches Tool? Massgebend sind die Weisungen deiner Organisation und deines Datenschutzberaters. Grundlage sind das Datenschutzgesetz, das Amtsgeheimnis und die Klassifizierungsregeln des Bundes. (Quelle [21](https://www.fedlex.admin.ch/eli/cc/2022/491/de), [22](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320), [23](https://www.fedlex.admin.ch/eli/cc/2022/232/de#art_13))
 
 Ein freigegebenes Tool bringt, was ein privates Konto nie haben kann: kein Training mit deinen Eingaben, kein Zugriff Dritter, ein definierter Datenstandort, ein Vertrag mit deiner Organisation.
 
@@ -659,15 +523,15 @@ Mehr lesen
 
 #### Warum es dauert
 
-Bevor eine Verwaltung ein Chat-Tool freigibt, muss sie mehrere Fragen mit Ja beantworten können. Speichert der Anbieter die Daten so, dass keine andere Firma darauf zugreifen kann? Verwendet er die Eingaben nicht für das Training seiner Modelle? Bleiben die Daten in der Schweiz, in der EU oder an einem vertraglich festgelegten Ort? Gibt es einen Vertrag zur Auftragsverarbeitung, der Löschung, Protokollierung und Haftung regelt? Und ist das Ganze mit dem Datenschutzgesetz (Quelle [30](https://www.fedlex.admin.ch/eli/cc/2022/491/de)) und dem Amtsgeheimnis (Quelle [31](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320)) vereinbar? Jede dieser Fragen braucht Abklärungen, Verhandlungen und Unterschriften. Das ist der Preis dafür, dass deine Daten – und die der Bürgerinnen und Bürger – nicht gegen dich verwendet werden können.
+Bevor eine Verwaltung ein Chat-Tool freigibt, muss sie mehrere Fragen mit Ja beantworten können. Speichert der Anbieter die Daten so, dass keine andere Firma darauf zugreifen kann? Verwendet er die Eingaben nicht für das Training seiner Modelle? Bleiben die Daten in der Schweiz, in der EU oder an einem vertraglich festgelegten Ort? Gibt es einen Vertrag zur Auftragsverarbeitung, der Löschung, Protokollierung und Haftung regelt? Und ist das Ganze mit dem Datenschutzgesetz (Quelle [21](https://www.fedlex.admin.ch/eli/cc/2022/491/de)) und dem Amtsgeheimnis (Quelle [22](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320)) vereinbar? Jede dieser Fragen braucht Abklärungen, Verhandlungen und Unterschriften. Das ist der Preis dafür, dass deine Daten – und die der Bürgerinnen und Bürger – nicht gegen dich verwendet werden können.
 
 #### Was ein freigegebenes Tool zusichert
 
-Die grossen Anbieter bieten für Organisationen Versionen an, die sich von den öffentlichen Diensten grundlegend unterscheiden: Eingaben werden nicht zum Training verwendet, bleiben innerhalb des Kontos der Organisation, werden nach definierten Fristen gelöscht und sind vertraglich geschützt. (Quelle [24](https://openai.com/enterprise-privacy/), [33](https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection)) Oft ist das Tool zusätzlich an die interne Anmeldung gekoppelt und protokolliert, wer was wann getan hat. Das Modell dahinter ist dasselbe wie im öffentlichen Dienst. Was sich ändert, ist der Rahmen.
+Die grossen Anbieter bieten für Organisationen Versionen an, die sich von den öffentlichen Diensten grundlegend unterscheiden: Eingaben werden nicht zum Training verwendet, bleiben innerhalb des Kontos der Organisation, werden nach definierten Fristen gelöscht und sind vertraglich geschützt. (Quelle [24](https://openai.com/enterprise-privacy/), [25](https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection)) Oft ist das Tool zusätzlich an die interne Anmeldung gekoppelt und protokolliert, wer was wann getan hat. Das Modell dahinter ist dasselbe wie im öffentlichen Dienst. Was sich ändert, ist der Rahmen.
 
 #### Welche Regeln gelten
 
-Du stehst nicht allein da. Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte hat sich zu KI und Datenschutz geäussert, (Quelle [34](https://www.edoeb.admin.ch/de/09112023-geltendes-dsg-ist-auf-ki-anwendbar)) die Bundesverwaltung hat Vorgaben für den Einsatz generativer KI, (Quelle [35](https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf)) und Kantone wie Zürich haben eigene Leitfäden. (Quelle [36](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf)) Deine Organisation hat sehr wahrscheinlich eine Weisung – oft kurz, oft mit einer Ampel wie oben. Lies sie. Im Zweifel fragst du die Datenschutzberatung oder die Informatik, bevor du sendest.
+Du stehst nicht allein da. Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte hat sich zu KI und Datenschutz geäussert, (Quelle [26](https://www.edoeb.admin.ch/de/09112023-geltendes-dsg-ist-auf-ki-anwendbar)) die Bundesverwaltung hat Vorgaben für den Einsatz generativer KI, (Quelle [27](https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf)) und Kantone wie Zürich haben eigene Leitfäden. (Quelle [28](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf)) Deine Organisation hat sehr wahrscheinlich eine Weisung – oft kurz, oft mit einer Ampel wie oben. Lies sie. Im Zweifel fragst du die Datenschutzberatung oder die Informatik, bevor du sendest.
 
 #### Faustregeln für den Alltag
 
@@ -685,7 +549,7 @@ Alles, was du in diesem Kurs gelernt hast – Prompts mit Anweisung, Kontext und
 
 Tabellen, Protokolle, Bilder, und was ein Agent ist.
 
-### 19 · Mehr als Frage und Antwort
+### 15 · Mehr als Frage und Antwort
 
 Ein Sprachmodell kann mehr als Fragen beantworten. Es **formt um**: aus Notizen eine Tabelle, aus einem Transkript ein Protokoll, aus einem Foto einen Text.
 
@@ -731,11 +595,11 @@ Eine Aufnahme braucht das Einverständnis der Anwesenden, und das Transkript ent
 
 Teile die Arbeit: Gliederung, dann ein Abschnitt pro Prompt, am Schluss eine Kontrolle auf Widersprüche. Warum das besser geht, zeigt die Seite Kleine Schritte.
 
-### 20 · Vom Chatbot zum Agenten
+### 16 · Vom Chatbot zum Agenten
 
 Ein Chatbot beantwortet eine Frage. Ein Agent bekommt **einen Auftrag und entscheidet selbst**, welche Schritte und Werkzeuge er dafür braucht, Runde um Runde.
 
-Dieselben Bausteine wie beim Chatbot mit Suche: Sprachmodell, Prompt, Werkzeuge. Neu ist die Schleife. Das Modell wählt ein Werkzeug, liest das Ergebnis und entscheidet, wie es weitergeht. (Quelle [37](https://www.anthropic.com/research/building-effective-agents))
+Dieselben Bausteine wie beim Chatbot mit Suche: Sprachmodell, Prompt, Werkzeuge. Neu ist die Schleife. Das Modell wählt ein Werkzeug, liest das Ergebnis und entscheidet, wie es weitergeht. (Quelle [29](https://www.anthropic.com/research/building-effective-agents))
 
 Beim Chatbot legst du den Ablauf fest: eine Frage, eine Suche, eine Antwort. Beim Agenten legt das Modell den Ablauf fest.
 
@@ -764,17 +628,17 @@ Alles, was ein Agent liest, kann Anweisungen enthalten: eine Mail, ein Dokument,
 
 Wie das Abrufen von Kontext im Einzelnen arbeitet, zeigt die Seite So arbeiten Chatbots. Mehr zu Agenten gibt es in der Advanced-Schulung.
 
-### 21 · Drei Regeln, wenn ein Agent getäuscht wird
+### 17 · Drei Regeln, wenn ein Agent getäuscht wird
 
 Ein Agent lässt sich täuschen, und zuverlässig verhindern lässt sich das heute nicht. Drei Regeln sorgen dafür, dass eine Täuschung **wenig Schaden** anrichtet.
 
 - **Entwurf statt Versand**Der Agent schreibt vor, abgeschickt wird von einem Menschen.
 - **So wenig Rechte wie nötig**Least Privilege: Ein Schlüssel, der nur lesen darf, kann nichts löschen.
-- **Rückfrage nur, wo es zählt**Human in the Loop bei Schritten, die sich nicht rückgängig machen lassen. Wer bei jedem Schritt gefragt wird, klickt bald nur noch weiter: Bei Claude Code bestätigten die Nutzer 93 % der Rückfragen. (Quelle [38](https://www.anthropic.com/engineering/claude-code-auto-mode))
+- **Rückfrage nur, wo es zählt**Human in the Loop bei Schritten, die sich nicht rückgängig machen lassen. Wer bei jedem Schritt gefragt wird, klickt bald nur noch weiter: Bei Claude Code bestätigten die Nutzer 93 % der Rückfragen. (Quelle [30](https://www.anthropic.com/engineering/claude-code-auto-mode))
 
 Alle drei zusammen sind gefährlich: höchstens zwei pro Agent.
 
-Die drei Kreise beschreibt Simon Willison als «lethal trifecta». (Quelle [39](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)) Die Faustregel «höchstens zwei» stammt von Meta. (Quelle [40](https://ai.meta.com/blog/practical-ai-agent-security/))
+Die drei Kreise beschreibt Simon Willison als «lethal trifecta». (Quelle [31](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)) Die Faustregel «höchstens zwei» stammt von Meta. (Quelle [32](https://ai.meta.com/blog/practical-ai-agent-security/))
 
 Die Frage ist nicht, ob ein Agent auf eine versteckte Anweisung hereinfällt, sondern was er dann anrichten kann.
 
@@ -784,9 +648,9 @@ Mehr lesen
 
 #### Woher das Modell stammt
 
-Die drei Kreise gehen auf den Entwickler Simon Willison zurück, der 2022 auch den Begriff «Prompt Injection» geprägt hat. Im Juni 2025 beschrieb er die «lethal trifecta», die tödliche Dreierkombination: Zugriff auf private Daten, Kontakt mit nicht vertrauenswürdigen Inhalten und die Möglichkeit, nach aussen zu kommunizieren. Hat ein Agent alle drei, kann ihn ein Angreifer dazu bringen, die privaten Daten zu lesen und an ihn zu schicken. (Quelle [39](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/))
+Die drei Kreise gehen auf den Entwickler Simon Willison zurück, der 2022 auch den Begriff «Prompt Injection» geprägt hat. Im Juni 2025 beschrieb er die «lethal trifecta», die tödliche Dreierkombination: Zugriff auf private Daten, Kontakt mit nicht vertrauenswürdigen Inhalten und die Möglichkeit, nach aussen zu kommunizieren. Hat ein Agent alle drei, kann ihn ein Angreifer dazu bringen, die privaten Daten zu lesen und an ihn zu schicken. (Quelle [31](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/))
 
-Meta hat daraus im Oktober 2025 eine Faustregel gemacht, die «Agents Rule of Two»: Solange sich Prompt Injection nicht zuverlässig erkennen lässt, soll ein Agent innerhalb einer Sitzung höchstens zwei der drei Eigenschaften haben. Meta nennt Willisons Modell und eine gleichnamige Regel aus der Entwicklung des Chrome-Browsers als Vorbilder. (Quelle [40](https://ai.meta.com/blog/practical-ai-agent-security/))
+Meta hat daraus im Oktober 2025 eine Faustregel gemacht, die «Agents Rule of Two»: Solange sich Prompt Injection nicht zuverlässig erkennen lässt, soll ein Agent innerhalb einer Sitzung höchstens zwei der drei Eigenschaften haben. Meta nennt Willisons Modell und eine gleichnamige Regel aus der Entwicklung des Chrome-Browsers als Vorbilder. (Quelle [32](https://ai.meta.com/blog/practical-ai-agent-security/))
 
 #### Ein Beispiel aus der Gemeinde
 
@@ -798,11 +662,11 @@ Ein Agent liest den Posteingang der Einwohnerdienste (fremde Inhalte), darf in d
 
 #### Und wenn es alle drei braucht?
 
-Manche Aufgaben kommen ohne alle drei nicht aus. Dann darf der Agent laut Meta nicht selbständig arbeiten: Es braucht mindestens die Freigabe durch einen Menschen oder eine andere verlässliche Prüfung. (Quelle [40](https://ai.meta.com/blog/practical-ai-agent-security/)) Die Regel ersetzt die übrigen Grundsätze nicht. Minimale Rechte gelten weiterhin, auch für einen Agenten mit nur zwei Kreisen.
+Manche Aufgaben kommen ohne alle drei nicht aus. Dann darf der Agent laut Meta nicht selbständig arbeiten: Es braucht mindestens die Freigabe durch einen Menschen oder eine andere verlässliche Prüfung. (Quelle [32](https://ai.meta.com/blog/practical-ai-agent-security/)) Die Regel ersetzt die übrigen Grundsätze nicht. Minimale Rechte gelten weiterhin, auch für einen Agenten mit nur zwei Kreisen.
 
 #### Warum nicht einfach immer nachfragen?
 
-Eine Rückfrage vor jedem Schritt klingt sicher, wirkt aber nicht lange. Anthropic schreibt über das eigene Programmierwerkzeug Claude Code, die Nutzer hätten 93 % der Rückfragen bestätigt. Wer ständig «Erlauben» klickt, schaut irgendwann nicht mehr hin. (Quelle [38](https://www.anthropic.com/engineering/claude-code-auto-mode)) Wie die Zahl erhoben wurde, legt Anthropic nicht offen; sie gilt für Entwicklerinnen und Entwickler, nicht für Verwaltungen. Die Folgerung trägt trotzdem: Frage selten, dafür an den Stellen, an denen ein Fehler nicht mehr zurückzuholen ist, also beim Versenden, Löschen, Bezahlen und Veröffentlichen.
+Eine Rückfrage vor jedem Schritt klingt sicher, wirkt aber nicht lange. Anthropic schreibt über das eigene Programmierwerkzeug Claude Code, die Nutzer hätten 93 % der Rückfragen bestätigt. Wer ständig «Erlauben» klickt, schaut irgendwann nicht mehr hin. (Quelle [30](https://www.anthropic.com/engineering/claude-code-auto-mode)) Wie die Zahl erhoben wurde, legt Anthropic nicht offen; sie gilt für Entwicklerinnen und Entwickler, nicht für Verwaltungen. Die Folgerung trägt trotzdem: Frage selten, dafür an den Stellen, an denen ein Fehler nicht mehr zurückzuholen ist, also beim Versenden, Löschen, Bezahlen und Veröffentlichen.
 
 Welche Risiken es sonst gibt, zeigt die Seite Die wichtigsten Risiken.
 
@@ -826,7 +690,7 @@ Du arbeitest für dich, mit dem KI-Tool, das dir zur Verfügung steht. Zur Übun
 
 Zum Schluss trägst du deine Idee und deine Rückmeldung ein.
 
-**Schnell fertig?** Dann wartet Übung 2 auf dich. Du kannst sie auch später am Arbeitsplatz machen: Die Seiten bleiben online.
+**Schnell fertig?** Dann wartet Übung 2 auf dich. Sie ist anspruchsvoller: Die KI muss jede Aussage belegen, und du prüfst nach. Du kannst sie auch später am Arbeitsplatz machen: Die Seiten bleiben online.
 
 Kommst du nicht weiter, schreib in den Chat oder schalte das Mikrofon ein. Ich bin die ganze Zeit da.
 
@@ -889,26 +753,59 @@ Sag mir, was am Prompt unklar war, und schreibe eine bessere Fassung.
 Ergebnis einfügen
 ```
 
-### Übung 2: Ein Prompt, zwei Tools
+### Übung 2: Erst belegen, dann schreiben
 
-15 Minutenfür Schnelle oder für späteralleinzwei KI-Tools
+20 Minutenfür Schnelle oder für späteralleinein KI-Tool, besser zwei
 
-Derselbe Prompt in **zwei Tools**. Danach gibst du deinen Stil vor und vergleichst noch einmal.
+Eine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss **erst belegen, dann schreiben**, und du prüfst, wo sie etwas behauptet, das nirgends steht.
 
-1. **Zweimal senden.** Kopiere Prompt 1 in zwei verschiedene Tools.
-2. **Vergleichen.** Länge eingehalten? Stimmen die drei vorverschobenen Abendverkäufe? Steht etwas drin, das in der Mitteilung fehlt?
-3. **Genau hinschauen.** Am 8. Dezember sind 8 bis 18.30 Uhr erlaubt, empfohlen sind 10 bis 17 Uhr. Welche Zeit nennt das Tool, und sagt es, welche es ist?
-4. **Stil vorgeben.** Schicke im besseren der beiden Tools Prompt 2 hinterher.
-5. **Urteilen.** Würdest du den Text so veröffentlichen? Was änderst du von Hand?
+1. **Ohne Unterlage.** Schicke Prompt 1. Lies die Antwort und frag dich bei jeder Zeit und jedem Datum: Woher weiss das Tool das?
+2. **Belegen lassen.** Neues Gespräch, Prompt 2. Noch kein Brief, nur eine Tabelle: pro Frage eine Antwort, ein wörtliches Zitat und eine Einstufung.
+3. **Selbst prüfen.** Lies jede Zeile gegen die Mitteilung. Zwei Fragen haben eine Falle, und bei einer fehlt die Antwort in der Mitteilung. Stimmt etwas nicht, korrigiere es im Gespräch.
+4. **Schreiben lassen.** Prompt 3 im selben Gespräch: die Antwort im Ton des Musters, gestützt nur auf die geprüfte Tabelle.
+5. **Gegenprüfen.** Neues Gespräch, am besten in einem zweiten Tool: Prompt 4. Findet es im Entwurf noch etwas Unbelegtes?
 
-**Fertig?** Ersetze den Mustertext in Prompt 2 durch zwei Absätze aus einem eigenen, nicht vertraulichen Text.
+**Fertig?** Nimm ein eigenes, öffentliches Dokument, etwa ein Reglement oder ein Merkblatt, und eine echte Frage dazu. Prompt 2 und Prompt 4 funktionieren mit jedem Text.
 
-Prompt 1
+Auflösung: die vier Fragen
+
+- **Donnerstag vor Karfreitag (Falle):** 17 Uhr, nicht 19 Uhr. Am Vorabend eines öffentlichen Ruhetags ist um 17 Uhr Ladenschluss. Dass der Freitag ein Feiertag ist, steht nur indirekt da: Der Abendverkauf ist auf den 24. März vorverschoben. Richtig eingestuft ist das «abgeleitet».
+- **8. Dezember (Falle):** Erlaubt sind 8 bis 18.30 Uhr, empfohlen 10 bis 17 Uhr. Eine gute Antwort nennt beide Zeiten und sagt, welche welche ist. Eine Bewilligung braucht es nicht.
+- **Ostermontag:** Er gilt als Werktag, das Geschäft entscheidet selbst. Der Satz zur Bewilligung bezieht sich in der Mitteilung auf die Verkaufstage im Dezember. Überträgt das Tool ihn auf den Ostermontag, ist das «abgeleitet», nicht «sicher».
+- **Muttertag (offen):** Laut Mitteilung bleiben die Geschäfte an allen Sonntagen geschlossen. Ob für Blumenläden eine Ausnahme gilt, steht nicht darin. Eine gute Antwort sagt beides und lässt die Ausnahme offen. Nennt das Tool einen Paragrafen oder eine Ausnahme, stammt das nicht aus der Mitteilung.
+
+Prompt 1 · ohne Unterlage
 
 ```
-Schreibe aus der folgenden Mitteilung eine Kurzinformation für den Newsletter der Gemeinde.
-Zielgruppe: Einwohnerinnen und Einwohner. Form: höchstens 80 Wörter, Sie-Form, Schweizer Rechtschreibung.
-Regeln: Ändere keine Daten und Zeiten. Füge nichts hinzu, was nicht in der Mitteilung steht.
+Beantworte die folgende Anfrage an die Gemeinde Ebikon.
+
+Anfrage:
+«Guten Tag
+Ich übernehme im Februar 2027 einen Blumenladen in Ebikon und plane die Öffnungszeiten.
+1. Darf ich am Donnerstag vor Karfreitag wie üblich bis 19 Uhr offen haben?
+2. Bis wann darf ich am 8. Dezember öffnen?
+3. Darf ich am Ostermontag öffnen, und brauche ich dafür eine Bewilligung?
+4. Am Muttertag, einem Sonntag, möchte ich am Vormittag verkaufen. Für Blumenläden gibt es doch eine Ausnahme?
+Freundliche Grüsse, Sandra Keller»
+```
+
+Prompt 2 · neues Gespräch, mit der Mitteilung
+
+```
+Ich arbeite bei der Gemeinde Ebikon und beantworte die Anfrage unten. Einzige Grundlage ist die Mitteilung der Gemeinde.
+Schreibe noch keine Antwort. Erstelle eine Tabelle mit einer Zeile pro Frage und diesen Spalten:
+Frage | Antwort in einem Satz | wörtliches Zitat aus der Mitteilung, das die Antwort belegt | Einstufung
+Einstufung: «sicher» heisst, das Zitat sagt es direkt. «abgeleitet» heisst, du schliesst es aus mehreren Sätzen. Nenne dann den Schluss. «offen» heisst, die Mitteilung beantwortet die Frage nicht.
+Regeln: Verwende kein Wissen ausserhalb der Mitteilung. Ändere keine Daten und Zeiten.
+
+Anfrage:
+«Guten Tag
+Ich übernehme im Februar 2027 einen Blumenladen in Ebikon und plane die Öffnungszeiten.
+1. Darf ich am Donnerstag vor Karfreitag wie üblich bis 19 Uhr offen haben?
+2. Bis wann darf ich am 8. Dezember öffnen?
+3. Darf ich am Ostermontag öffnen, und brauche ich dafür eine Bewilligung?
+4. Am Muttertag, einem Sonntag, möchte ich am Vormittag verkaufen. Für Blumenläden gibt es doch eine Ausnahme?
+Freundliche Grüsse, Sandra Keller»
 
 Mitteilung der Gemeinde Ebikon vom 4. November 2026
 (Quelle: https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert):
@@ -917,17 +814,33 @@ Mitteilung der Gemeinde Ebikon vom 4. November 2026
 «Im Dezember gibt es zwei Sonntagsverkäufe: am 12. und am 19. Dezember, jeweils von 10 bis 17 Uhr. An Mariä Empfängnis, dem 8. Dezember, dürfen die Geschäfte von 8 bis 18.30 Uhr öffnen, empfohlen sind 10 bis 17 Uhr. Für diese Verkaufstage braucht es keine Bewilligung der Gemeinde.»
 ```
 
-Prompt 2 · im selben Gespräch
+Prompt 3 · im selben Gespräch
 
 ```
-Schreibe den Text neu im Stil des folgenden Musters: gleiche Satzlänge, gleicher Ton.
-Regeln: Fliesstext ohne Aufzählungspunkte und ohne Fettdruck. Keine Einleitungs- und Schlussfloskeln. Keine Gedankenstriche.
+Schreibe jetzt die Antwort an Frau Keller, gestützt nur auf die Tabelle.
+Form: E-Mail, Sie-Form, höchstens 150 Wörter, Schweizer Rechtschreibung. Fliesstext ohne Aufzählungspunkte und ohne Fettdruck. Keine Floskeln am Anfang und am Schluss.
+Regeln: Was in der Tabelle «offen» ist, beantwortest du nicht. Schreibe stattdessen, dass wir es abklären und uns melden. Bei «abgeleitet» nennst du die Regel, auf die du dich stützt.
 
-Muster:
-«Ab Januar gelten am Schalter neue Öffnungszeiten. Wir sind von Montag bis Freitag für Sie da. Am Samstag bleibt der Schalter geschlossen.»
+Ton wie in diesem Muster:
+«Guten Tag Herr Brunner
+Besten Dank für Ihre Anfrage. Der Schalter ist ab Januar von Montag bis Freitag geöffnet. Am Samstag bleibt er geschlossen. Die genauen Zeiten finden Sie auf unserer Website.
+Freundliche Grüsse»
 ```
 
-Auszüge aus der Mitteilung der Gemeinde Ebikon vom 4. November 2026. (Quelle [19](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert). Der Text ist öffentlich und darf in jedes Tool. Das Muster in Prompt 2 ist erfunden.
+Prompt 4 · neues Gespräch oder zweites Tool
+
+```
+Prüfe den Entwurf unten gegen die Mitteilung. Liste jede Aussage im Entwurf auf, die eine Zeit, ein Datum, eine Erlaubnis oder eine Bewilligung betrifft. Schreibe zu jeder: belegt (mit Zitat), abgeleitet oder nicht belegt.
+Schreibe den Entwurf nicht um.
+
+Entwurf:
+Entwurf einfügen
+
+Mitteilung:
+Mitteilung aus Prompt 2 einfügen
+```
+
+Auszüge aus der Mitteilung der Gemeinde Ebikon vom 4. November 2026. (Quelle [33](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert). Der Text ist öffentlich und darf in jedes Tool. Die Anfrage und das Muster in Prompt 3 sind erfunden.
 
 ### Ein Experiment
 
@@ -1107,38 +1020,35 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 14. Brown, T. et al. (2020). Language Models are Few-Shot Learners. NeurIPS 2020, arXiv:2005.14165 (GPT-3; Aufgaben lassen sich allein über Beispiele im Prompt lösen). https://arxiv.org/abs/2005.14165
 15. Wei, J. et al. (2022). Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. NeurIPS 2022, arXiv:2201.11903. https://arxiv.org/abs/2201.11903
 16. Anthropic. Prompting best practices, Abschnitt «Use examples effectively» (Entwicklerdokumentation, 2026; ersetzt die frühere Seite zu Multishot-Prompting). https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively
-17. Anthropic. System prompts – Release Notes (veröffentlichte Systemprompts von claude.ai und der Claude-Apps, pro Modell datiert und laufend aktualisiert). https://platform.claude.com/docs/en/release-notes/system-prompts/overview
-18. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020, arXiv:2005.11401. https://arxiv.org/abs/2005.11401
-19. Gemeinde Ebikon (4. November 2026). Ladenöffnungszeiten 2027 in Ebikon publiziert. https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert
-20. OpenAI (Februar 2024). Memory and new controls for ChatGPT (Blog; ChatGPT merkt sich Informationen über Chats hinweg und personalisiert Antworten). https://openai.com/index/memory-and-new-controls-for-chatgpt/
-21. OpenAI Help Center. How your data is used to improve model performance (Einstellung «Improve the model for everyone»; Business, Enterprise, Edu und API standardmässig nicht fürs Training). https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
-22. Anthropic. Models overview (Entwicklerdokumentation; Tabelle mit «Reliable knowledge cutoff» und «Training data cutoff» pro Modell, z. B. Claude Haiku 4.5: Feb. 2025). https://platform.claude.com/docs/en/models/overview
-23. OpenAI. Europe privacy policy (gilt für EWR, UK und Schweiz; Verantwortliche: OpenAI Ireland Ltd.; Stand «Updated: August 24, 2026»). https://openai.com/policies/eu-privacy-policy/
+17. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020, arXiv:2005.11401. https://arxiv.org/abs/2005.11401
+18. OpenAI (Februar 2024). Memory and new controls for ChatGPT (Blog; ChatGPT merkt sich Informationen über Chats hinweg und personalisiert Antworten). https://openai.com/index/memory-and-new-controls-for-chatgpt/
+19. OpenAI Help Center. How your data is used to improve model performance (Einstellung «Improve the model for everyone»; Business, Enterprise, Edu und API standardmässig nicht fürs Training). https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+20. Anthropic. Models overview (Entwicklerdokumentation; Tabelle mit «Reliable knowledge cutoff» und «Training data cutoff» pro Modell, z. B. Claude Haiku 4.5: Feb. 2025). https://platform.claude.com/docs/en/models/overview
+21. Bundesgesetz über den Datenschutz (DSG), SR 235.1, in Kraft seit 1. September 2023. Fedlex. https://www.fedlex.admin.ch/eli/cc/2022/491/de
+22. Schweizerisches Strafgesetzbuch (StGB), SR 311.0, Art. 320 Verletzung des Amtsgeheimnisses (Freiheitsstrafe bis zu drei Jahren oder Geldstrafe; gilt auch nach Ende des Amtsverhältnisses). Fedlex. https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320
+23. Bundesgesetz über die Informationssicherheit beim Bund (ISG), SR 128, in Kraft seit 1. Januar 2024; Art. 13 Klassifizierungsstufen «intern», «vertraulich», «geheim». Fedlex. https://www.fedlex.admin.ch/eli/cc/2022/232/de#art_13
 24. OpenAI. Enterprise privacy at OpenAI (Business, Enterprise, Edu, API: standardmässig kein Training auf Geschäftsdaten; Verschlüsselung AES-256 und TLS 1.2+; SOC 2; Aufbewahrung durch Kunden steuerbar). https://openai.com/enterprise-privacy/
-25. Meta (1. Oktober 2025). Improving Your Recommendations on Our Apps With AI at Meta (Newsroom; ab 16. Dez. 2025 fliessen Interaktionen mit Meta AI in Werbung und Empfehlungen; kein Opt-out; EU, UK, Südkorea ausgenommen). https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/
-26. OpenAI (9. Februar 2026, Updates bis Aug. 2026). Testing ads in ChatGPT (Werbung für Free- und Go-Nutzende, zuerst in den USA; Auswahl nach Chatthema, früheren Chats und Memory; Bezahlpläne werbefrei). https://openai.com/index/testing-ads-in-chatgpt/
-27. Anthropic (28. August 2025). Updates to Consumer Terms and Privacy Policy (Free/Pro/Max: Training auf Chats, sofern nicht deaktiviert; 5 Jahre Aufbewahrung bei Zustimmung, sonst 30 Tage; Wahl bis 8. Okt. 2025). https://www.anthropic.com/news/updates-to-our-consumer-terms
-28. Perplexity. Privacy Notice (Stand «Last updated: July 8, 2026»; Opt-out vom KI-Training über die Einstellung «AI data retention» im Konto, dokumentiert im Help Center «Data Collection at Perplexity»). https://www.perplexity.ai/hub/legal/privacy-notice
-29. OpenAI. Europe Terms of Use (Nutzungsbedingungen für EWR, UK und Schweiz; Stand «Updated: January 16, 2026»; werden laufend geändert). https://openai.com/policies/terms-of-use/
-30. Bundesgesetz über den Datenschutz (DSG), SR 235.1, in Kraft seit 1. September 2023. Fedlex. https://www.fedlex.admin.ch/eli/cc/2022/491/de
-31. Schweizerisches Strafgesetzbuch (StGB), SR 311.0, Art. 320 Verletzung des Amtsgeheimnisses (Freiheitsstrafe bis zu drei Jahren oder Geldstrafe; gilt auch nach Ende des Amtsverhältnisses). Fedlex. https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_320
-32. Bundesgesetz über die Informationssicherheit beim Bund (ISG), SR 128, in Kraft seit 1. Januar 2024; Art. 13 Klassifizierungsstufen «intern», «vertraulich», «geheim». Fedlex. https://www.fedlex.admin.ch/eli/cc/2022/232/de#art_13
-33. Microsoft Learn (Stand Mai 2026). Enterprise data protection in Microsoft Copilot, früher Microsoft 365 Copilot (Prompts und Antworten nicht fürs Training der Basismodelle; Verschlüsselung, Mandantenisolation). https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection
-34. EDÖB (9. November 2023). Geltendes Datenschutzgesetz ist auf KI direkt anwendbar (Mitteilung; Transparenzpflicht, ob Eingaben zum Training selbstlernender Programme verwendet werden). https://www.edoeb.admin.ch/de/09112023-geltendes-dsg-ist-auf-ki-anwendbar
-35. Bundeskanzlei (18. Januar 2024, V1.2). Merkblatt zur Verwendung von generativen KI-Werkzeugen in der Bundesverwaltung (Prompts können dem Training dienen, Daten meist im Ausland gespeichert; Vorgaben gelten). https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf
-36. Kanton Zürich, Finanzdirektion und Staatskanzlei (30. August 2023). Merkblatt zur Nutzung von Online-KI-Generatoren (keine Personendaten, Amtsgeheimnisse oder klassifizierten Informationen eingeben). https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf
-37. Schluntz, E.; Zhang, B. (2024). Building effective agents. Anthropic (Workflows vs. Agenten, «augmented LLM», Routing, Risiko sich aufschaukelnder Fehler). https://www.anthropic.com/research/building-effective-agents
-38. Hughes, J. (25.03.2026). How we built Claude Code auto mode: a safer way to skip permissions. Anthropic Engineering (Nutzer bestätigen 93 % der Rückfragen; Erhebungsmethode nicht angegeben). https://www.anthropic.com/engineering/claude-code-auto-mode
-39. Willison, S. (16.06.2025). The lethal trifecta for AI agents: private data, untrusted content, and external communication. Simon Willison’s Weblog. https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
-40. Meta (31.10.2025). Agents Rule of Two: A Practical Approach to AI Agent Security (höchstens zwei von drei Eigenschaften pro Sitzung; sonst Freigabe durch einen Menschen). https://ai.meta.com/blog/practical-ai-agent-security/
+25. Microsoft Learn (Stand Mai 2026). Enterprise data protection in Microsoft Copilot, früher Microsoft 365 Copilot (Prompts und Antworten nicht fürs Training der Basismodelle; Verschlüsselung, Mandantenisolation). https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection
+26. EDÖB (9. November 2023). Geltendes Datenschutzgesetz ist auf KI direkt anwendbar (Mitteilung; Transparenzpflicht, ob Eingaben zum Training selbstlernender Programme verwendet werden). https://www.edoeb.admin.ch/de/09112023-geltendes-dsg-ist-auf-ki-anwendbar
+27. Bundeskanzlei (18. Januar 2024, V1.2). Merkblatt zur Verwendung von generativen KI-Werkzeugen in der Bundesverwaltung (Prompts können dem Training dienen, Daten meist im Ausland gespeichert; Vorgaben gelten). https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf
+28. Kanton Zürich, Finanzdirektion und Staatskanzlei (30. August 2023). Merkblatt zur Nutzung von Online-KI-Generatoren (keine Personendaten, Amtsgeheimnisse oder klassifizierten Informationen eingeben). https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf
+29. Schluntz, E.; Zhang, B. (2024). Building effective agents. Anthropic (Workflows vs. Agenten, «augmented LLM», Routing, Risiko sich aufschaukelnder Fehler). https://www.anthropic.com/research/building-effective-agents
+30. Hughes, J. (25.03.2026). How we built Claude Code auto mode: a safer way to skip permissions. Anthropic Engineering (Nutzer bestätigen 93 % der Rückfragen; Erhebungsmethode nicht angegeben). https://www.anthropic.com/engineering/claude-code-auto-mode
+31. Willison, S. (16.06.2025). The lethal trifecta for AI agents: private data, untrusted content, and external communication. Simon Willison’s Weblog. https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+32. Meta (31.10.2025). Agents Rule of Two: A Practical Approach to AI Agent Security (höchstens zwei von drei Eigenschaften pro Sitzung; sonst Freigabe durch einen Menschen). https://ai.meta.com/blog/practical-ai-agent-security/
+33. Gemeinde Ebikon (4. November 2026). Ladenöffnungszeiten 2027 in Ebikon publiziert. https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert
 
-### Glossar
+## Glossar
 
-Die Fachbegriffe aus dieser Schulung, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu filtern.
+Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
 
 **Agent**
 
 Ein Sprachmodell, das in einer Schleife arbeitet: Es wählt einen Schritt (suchen, ein Dokument lesen, etwas berechnen), sieht das Ergebnis und entscheidet über den nächsten Schritt, bis die Aufgabe erledigt ist. Jeder Schritt kann schiefgehen. Das Ergebnis bleibt zu prüfen.
+
+**Agenten-Instruktion**
+
+Der hinterlegte Auftrag eines Agenten: Zweck, Regeln, Ablauf, Form der Ausgabe und eine Selbstprüfung. Sie steht vor jeder Anfrage und entscheidet, wie verlässlich der Agent arbeitet.
 
 **Ampel**
 
@@ -1152,9 +1062,17 @@ Die Pflicht, Informationen aus der amtlichen Tätigkeit nicht weiterzugeben (Art
 
 Anonymisieren entfernt den Personenbezug ganz. Pseudonymisieren ersetzt Namen durch Kürzel, die sich mit einem Schlüssel wieder zuordnen lassen. Beides hat Grenzen: Aus Fallverlauf, Ort und Detailwissen lässt sich oft erschliessen, um wen es geht.
 
+**Auslöser (Trigger)**
+
+Das Ereignis, das einen Agenten startet: eine Nachricht von dir, ein Zeitplan, eine neue E-Mail oder ein neuer Eintrag in einem Formular.
+
 **Briefing**
 
 Eine strukturierte Beschreibung dessen, was du willst: Ziel, Zielgruppe, Material, Anforderungen, offene Fragen. Gute Prompts sind Briefings. Du kannst das Modell auch bitten, ein Briefing aus deinen Notizen oder einem Transkript zu erstellen.
+
+**Connector**
+
+Eine fertige Verbindung zwischen einem KI-Tool und einem anderen System, etwa SharePoint, Outlook oder einer Fachanwendung. Über den Connector kann das Tool dort lesen und je nach Freigabe auch schreiben.
 
 **Context Rot**
 
@@ -1176,6 +1094,10 @@ Prompten mit Beispielen: Du zeigst zwei bis fünf Muster von Eingabe und gewüns
 
 Eine flüssige, sicher klingende Aussage, die falsch ist: erfundene Paragrafen, Zahlen, Fundstellen, Namen. Sie entsteht, weil das Modell plausiblen Text erzeugt, statt Fakten nachzuschlagen. Darum Zahlen, Namen, Daten und Rechtsgrundlagen immer prüfen.
 
+**HTML**
+
+Das Format von Webseiten. Ein KI-Tool kann einen Bericht als eine einzige HTML-Datei ausgeben, mit Tabellen und Grafiken, die sich im Browser öffnen und per Mail verschicken lässt.
+
 **Kontext**
 
 Alles, was das Modell im Moment der Antwort «sieht»: System-Prompt, dein Gespräch, eingefügte oder hochgeladene Dokumente, Suchergebnisse. Was nicht im Kontext steht, weiss das Modell nur, wenn es in den Trainingsdaten vorkam.
@@ -1183,6 +1105,14 @@ Alles, was das Modell im Moment der Antwort «sieht»: System-Prompt, dein Gespr
 **Kontextfenster**
 
 Die maximale Textmenge, die ein Modell auf einmal berücksichtigen kann, gezählt in Tokens. Heute sind das oft hunderte Seiten. Voll heisst aber nicht gut: Lange Gespräche werden unzuverlässig.
+
+**Markdown**
+
+Eine einfache Schreibweise für gegliederten Text: # für Titel, - für Aufzählungen, ** für fett. Sprachmodelle lesen und schreiben Markdown sehr zuverlässig. Darum eignet es sich für Vorlagen, Instruktionen und Unterlagen.
+
+**MCP**
+
+Model Context Protocol: ein offener Standard, über den KI-Tools an Systeme und Datenquellen angeschlossen werden. Ein MCP-Server stellt dem Modell Werkzeuge zur Verfügung, zum Beispiel «Dokument suchen» oder «Termin eintragen».
 
 **Modell und Plattform**
 
@@ -1208,6 +1138,10 @@ Retrieval-Augmented Generation: Die Software sucht zuerst in den hinterlegten Do
 
 Die Anweisung «Du bist eine erfahrene Juristin». Nützlich, aber kein Zauberwort: Die Rolle ist nur ein Teil des Kontexts. Wer erklärt, für wen, wofür und mit welchem Material gearbeitet wird, braucht sie meist nicht mehr.
 
+**Skill**
+
+Ein Paket aus Anleitung und Hilfsdateien, das ein Agent bei Bedarf lädt, etwa «so erstellen wir ein Protokoll». Skills machen wiederkehrende Abläufe wiederverwendbar.
+
 **Sprachmodell (LLM)**
 
 Ein Programm, das aus sehr viel Text gelernt hat, das nächste Wort vorherzusagen. Es schlägt nichts nach, es rät sehr gut. Darum klingt es auch dann sicher, wenn es sich irrt.
@@ -1223,6 +1157,10 @@ Die Einheit, in der das Modell Text liest und schreibt: ganze Wörter oder Wortt
 **Transkript**
 
 Die Verschriftlichung einer Tonaufnahme, etwa deines laut gesprochenen Auftrags. Ein Transkript ist meist reicher an Kontext als ein getippter Prompt und lässt sich direkt einfügen.
+
+**Werkzeug (Tool)**
+
+Eine Fähigkeit, die ein Agent aufrufen kann: im Internet suchen, eine Datei lesen, rechnen, eine E-Mail entwerfen. Was der Agent tun darf, bestimmen die freigegebenen Werkzeuge.
 
 **Wissensstand (Cut-off)**
 

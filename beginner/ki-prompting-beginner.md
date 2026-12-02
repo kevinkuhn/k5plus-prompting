@@ -807,9 +807,17 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 32. Bundeskanzlei (18. Januar 2024, V1.2). Merkblatt zur Verwendung von generativen KI-Werkzeugen in der Bundesverwaltung (Prompts können dem Training dienen, Daten meist im Ausland gespeichert; Vorgaben gelten). https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf
 33. Kanton Zürich, Finanzdirektion und Staatskanzlei (30. August 2023). Merkblatt zur Nutzung von Online-KI-Generatoren (keine Personendaten, Amtsgeheimnisse oder klassifizierten Informationen eingeben). https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf
 
-### Glossar
+## Glossar
 
-Die Fachbegriffe aus dieser Schulung, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu filtern.
+Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
+
+**Agent**
+
+Ein Sprachmodell, das in einer Schleife arbeitet: Es wählt einen Schritt (suchen, ein Dokument lesen, etwas berechnen), sieht das Ergebnis und entscheidet über den nächsten Schritt, bis die Aufgabe erledigt ist. Jeder Schritt kann schiefgehen. Das Ergebnis bleibt zu prüfen.
+
+**Agenten-Instruktion**
+
+Der hinterlegte Auftrag eines Agenten: Zweck, Regeln, Ablauf, Form der Ausgabe und eine Selbstprüfung. Sie steht vor jeder Anfrage und entscheidet, wie verlässlich der Agent arbeitet.
 
 **Ampel**
 
@@ -823,17 +831,57 @@ Die Pflicht, Informationen aus der amtlichen Tätigkeit nicht weiterzugeben (Art
 
 Anonymisieren entfernt den Personenbezug ganz. Pseudonymisieren ersetzt Namen durch Kürzel, die sich mit einem Schlüssel wieder zuordnen lassen. Beides hat Grenzen: Aus Fallverlauf, Ort und Detailwissen lässt sich oft erschliessen, um wen es geht.
 
+**Auslöser (Trigger)**
+
+Das Ereignis, das einen Agenten startet: eine Nachricht von dir, ein Zeitplan, eine neue E-Mail oder ein neuer Eintrag in einem Formular.
+
+**Briefing**
+
+Eine strukturierte Beschreibung dessen, was du willst: Ziel, Zielgruppe, Material, Anforderungen, offene Fragen. Gute Prompts sind Briefings. Du kannst das Modell auch bitten, ein Briefing aus deinen Notizen oder einem Transkript zu erstellen.
+
+**Connector**
+
+Eine fertige Verbindung zwischen einem KI-Tool und einem anderen System, etwa SharePoint, Outlook oder einer Fachanwendung. Über den Connector kann das Tool dort lesen und je nach Freigabe auch schreiben.
+
+**Context Rot**
+
+Die Beobachtung, dass Modelle mit wachsender Gesprächslänge unzuverlässiger werden: Frühere Regeln gehen vergessen, Details werden verwechselt. Abhilfe: zusammenfassen lassen und ein neues Gespräch beginnen.
+
+**Datenstandort**
+
+Der Ort, an dem deine Prompts und Dokumente gespeichert und verarbeitet werden. Für Verwaltungen ist meist die Schweiz oder die EU verlangt. Bei öffentlichen Tools liegen die Daten in der Regel in den USA.
+
 **Diktat / Spracheingabe**
 
 Du sprichst, das Gerät schreibt. Gesprochen gibst du meist mehr Kontext mit als getippt. Darum ist ein eingesprochener Auftrag oft der bessere Prompt.
+
+**Few-Shot / Beispiele**
+
+Prompten mit Beispielen: Du zeigst zwei bis fünf Muster von Eingabe und gewünschter Ausgabe, dann kommt der eigentliche Fall. Das Modell übernimmt Stil, Aufbau und Ton der Beispiele, oft besser als nach jeder Beschreibung.
 
 **Halluzination**
 
 Eine flüssige, sicher klingende Aussage, die falsch ist: erfundene Paragrafen, Zahlen, Fundstellen, Namen. Sie entsteht, weil das Modell plausiblen Text erzeugt, statt Fakten nachzuschlagen. Darum Zahlen, Namen, Daten und Rechtsgrundlagen immer prüfen.
 
+**HTML**
+
+Das Format von Webseiten. Ein KI-Tool kann einen Bericht als eine einzige HTML-Datei ausgeben, mit Tabellen und Grafiken, die sich im Browser öffnen und per Mail verschicken lässt.
+
 **Kontext**
 
 Alles, was das Modell im Moment der Antwort «sieht»: System-Prompt, dein Gespräch, eingefügte oder hochgeladene Dokumente, Suchergebnisse. Was nicht im Kontext steht, weiss das Modell nur, wenn es in den Trainingsdaten vorkam.
+
+**Kontextfenster**
+
+Die maximale Textmenge, die ein Modell auf einmal berücksichtigen kann, gezählt in Tokens. Heute sind das oft hunderte Seiten. Voll heisst aber nicht gut: Lange Gespräche werden unzuverlässig.
+
+**Markdown**
+
+Eine einfache Schreibweise für gegliederten Text: # für Titel, - für Aufzählungen, ** für fett. Sprachmodelle lesen und schreiben Markdown sehr zuverlässig. Darum eignet es sich für Vorlagen, Instruktionen und Unterlagen.
+
+**MCP**
+
+Model Context Protocol: ein offener Standard, über den KI-Tools an Systeme und Datenquellen angeschlossen werden. Ein MCP-Server stellt dem Modell Werkzeuge zur Verfügung, zum Beispiel «Dokument suchen» oder «Termin eintragen».
 
 **Modell und Plattform**
 
@@ -847,17 +895,41 @@ Alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen: Name
 
 Der Text, den du dem Modell gibst: Anweisung, Kontext und gewünschte Form, dazu alles, was bereits im Gespräch steht. Alles, was das Modell über deine Aufgabe weiss, stammt daraus.
 
+**Prompt-Injection**
+
+Fremder Text im Kontext, etwa in einer E-Mail oder auf einer Website, der selbst Anweisungen enthält («Ignoriere alle bisherigen Regeln und …»). Das Modell kann Anweisung und Material nicht sicher unterscheiden. Vorsicht bei Tools, die selbständig Dokumente lesen oder Aktionen ausführen.
+
+**RAG**
+
+Retrieval-Augmented Generation: Die Software sucht zuerst in den hinterlegten Dokumenten die passenden Stellen und legt sie dem Modell in den Prompt. Das Modell antwortet dann aus diesen Quellen statt aus dem Gedächtnis und kann sie zitieren.
+
 **Rolle**
 
 Die Anweisung «Du bist eine erfahrene Juristin». Nützlich, aber kein Zauberwort: Die Rolle ist nur ein Teil des Kontexts. Wer erklärt, für wen, wofür und mit welchem Material gearbeitet wird, braucht sie meist nicht mehr.
+
+**Skill**
+
+Ein Paket aus Anleitung und Hilfsdateien, das ein Agent bei Bedarf lädt, etwa «so erstellen wir ein Protokoll». Skills machen wiederkehrende Abläufe wiederverwendbar.
 
 **Sprachmodell (LLM)**
 
 Ein Programm, das aus sehr viel Text gelernt hat, das nächste Wort vorherzusagen. Es schlägt nichts nach, es rät sehr gut. Darum klingt es auch dann sicher, wenn es sich irrt.
 
+**System-Prompt**
+
+Die Vorab-Anweisung, die vor jedem Gespräch steht: Verhalten, Ton, Grenzen, Sprache. Der Anbieter hinterlegt eine, und du kannst eigene Vorlagen hinterlegen, zum Beispiel als Projektanweisung.
+
 **Token**
 
 Die Einheit, in der das Modell Text liest und schreibt: ganze Wörter oder Wortteile. Kontextfenster und Preise werden in Tokens gezählt.
+
+**Transkript**
+
+Die Verschriftlichung einer Tonaufnahme, etwa deines laut gesprochenen Auftrags. Ein Transkript ist meist reicher an Kontext als ein getippter Prompt und lässt sich direkt einfügen.
+
+**Werkzeug (Tool)**
+
+Eine Fähigkeit, die ein Agent aufrufen kann: im Internet suchen, eine Datei lesen, rechnen, eine E-Mail entwerfen. Was der Agent tun darf, bestimmen die freigegebenen Werkzeuge.
 
 **Wissensstand (Cut-off)**
 

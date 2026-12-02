@@ -351,11 +351,7 @@ App.widget('rag', function (root, ctx) {
         { id: 'a', t: 'Antwort', sub: 'aus dem Gedächtnis' }
       ],
       edges: [['q', 'm'], ['m', 'a']],
-      steps: [
-        { at: 'q', txt: 'Die Frage geht direkt ans Modell. Das Wohnbaureglement ist nirgends im Prompt.' },
-        { at: 'm', edge: 0, txt: 'Das Modell greift auf das zurück, was in seinen Trainingsdaten über Kurzzeitvermietung stand – irgendwo, irgendwann.' },
-        { at: 'a', edge: 1, txt: 'Die Antwort klingt sicher, ist aber ungesichert. Was in Kriens gilt, weiss das Modell nicht.' }
-      ],
+      note: 'Die Frage geht direkt ans Modell. Das Wohnbaureglement ist nirgends im Prompt, die Antwort klingt sicher und ist ungesichert.',
       answer: { weak: true, tag: 'unsicher', txt: 'Das ist je nach Gemeinde unterschiedlich geregelt. Viele Gemeinden kennen keine besondere Bewilligung, andere setzen eine Obergrenze. Bitte prüfen Sie das Reglement Ihrer Gemeinde.' }
     },
     rag: {
@@ -367,13 +363,7 @@ App.widget('rag', function (root, ctx) {
         { id: 'a', t: 'Antwort', sub: 'mit Quelle' }
       ],
       edges: [['q', 's'], ['s', 'p'], ['p', 'm'], ['m', 'a']],
-      steps: [
-        { at: 'q', txt: 'Die Frage kommt an. Deine Dokumente liegen in einer Sammlung, darunter das Wohnbaureglement der Stadt Kriens.' },
-        { at: 's', edge: 0, txt: 'Die Software vergleicht die Frage mit jedem Absatz der Sammlung und sucht die inhaltlich nächsten.' },
-        { at: 'p', edge: 1, txt: 'Die drei passendsten Textstellen werden geholt – unter anderem Art. 10 des Wohnbaureglements.' },
-        { at: 'm', edge: 2, txt: 'Das Modell liest Frage und Textstellen zusammen und schreibt daraus die Antwort.' },
-        { at: 'a', edge: 3, txt: 'Die Antwort nennt die Quelle, damit du sie prüfen kannst. Das Modell hat nichts gelernt; es hat gelesen.' }
-      ],
+      note: 'Die Software sucht zuerst die passenden Textstellen und legt sie dem Modell zur Frage. Das Modell hat nichts gelernt; es hat gelesen.',
       answer: { weak: false, tag: 'mit Quelle', txt: 'Wer Räumlichkeiten für mehr als 90 Nächte pro Kalenderjahr kurzzeitig vermietet oder dafür anbietet, braucht eine Bewilligung (Art. 10 Abs. 1 Wohnbaureglement der Stadt Kriens).' }
     }
   };
@@ -387,63 +377,44 @@ App.widget('rag', function (root, ctx) {
       v: { W: 520, H: 430, boxes: { q: [130, 10, 260, 60], s: [130, 100, 260, 60], p: [130, 190, 260, 60], m: [130, 280, 260, 60], a: [130, 370, 260, 60] } }
     }
   };
-  var state = { mode: 'plain', step: 0, playing: !ctx.reduced, timer: null };
+  var state = { mode: 'plain' };
   root.classList.add('w');
   var ctl = el('div', { class: 'ctl' }, root);
   var seg = el('div', { class: 'seg', role: 'group', 'aria-label': 'Modus' }, ctl);
   var bP = el('button', { type: 'button', 'aria-pressed': 'true', text: 'Ohne Dokumente' }, seg);
   var bR = el('button', { type: 'button', 'aria-pressed': 'false', text: 'Mit Dokumenten (RAG)' }, seg);
-  var play = el('button', { class: 'btn', type: 'button' }, ctl), next = el('button', { class: 'btn secondary', type: 'button', text: 'Nächster Schritt' }, ctl);
   var s = svg('svg', { class: 'rg-svg', viewBox: '0 0 900 250', role: 'img', 'aria-label': 'Ablauf' }, root);
   var defs = svg('defs', {}, s); var mk = svg('marker', { id: 'rg-head', markerWidth: 8, markerHeight: 8, refX: 7, refY: 4, orient: 'auto' }, defs); svg('path', { d: 'M0 0 L8 4 L0 8 Z', fill: 'var(--ink-3)' }, mk);
-  var gE = svg('g', {}, s), gB = svg('g', {}, s), ball = svg('circle', { class: 'rg-ball', r: 6 }, s);
+  var gE = svg('g', {}, s), gB = svg('g', {}, s);
   var cap = el('div', { class: 'rg-cap', 'aria-live': 'polite' }, root);
   var ans = el('div', { class: 'rg-ans', 'aria-live': 'polite' }, root);
-  var boxes = {}, edges = [], anim = null;
-  function center(b) { return { x: b.x + b.w / 2, y: b.y + b.h / 2 }; }
   function build() {
-    var f = FLOWS[state.mode], narrow = root.clientWidth < 700, L = LAYOUT[state.mode][narrow ? 'v' : 'h'];
+    var f = FLOWS[state.mode], narrow = root.clientWidth < 700, L = LAYOUT[state.mode][narrow ? 'v' : 'h'], boxes = {};
     s.setAttribute('viewBox', '0 0 ' + L.W + ' ' + L.H);
-    gE.innerHTML = ''; gB.innerHTML = ''; boxes = {}; edges = [];
+    gE.innerHTML = ''; gB.innerHTML = '';
     f.boxes.forEach(function (bd) {
       var g0 = L.boxes[bd.id], b = { x: g0[0], y: g0[1], w: g0[2], h: g0[3] };
       var g = svg('g', {}, gB);
-      var r = svg('rect', { class: 'rg-box' + (bd.cls ? ' ' + bd.cls : ''), x: b.x, y: b.y, width: b.w, height: b.h }, g);
+      svg('rect', { class: 'rg-box' + (bd.cls ? ' ' + bd.cls : ''), x: b.x, y: b.y, width: b.w, height: b.h }, g);
       svg('text', { class: 'rg-t', x: b.x + b.w / 2, y: b.y + 26 }, g).textContent = bd.t;
       svg('text', { class: 'rg-t sub', x: b.x + b.w / 2, y: b.y + 44 }, g).textContent = bd.sub;
-      boxes[bd.id] = { b: b, r: r };
+      boxes[bd.id] = b;
     });
     f.edges.forEach(function (e) {
-      var a = boxes[e[0]].b, b = boxes[e[1]].b, d;
+      var a = boxes[e[0]], b = boxes[e[1]], d;
       if (b.y >= a.y + a.h) d = 'M' + (a.x + a.w / 2) + ' ' + (a.y + a.h) + ' L' + (b.x + b.w / 2) + ' ' + b.y;
       else d = 'M' + (a.x + a.w) + ' ' + (a.y + a.h / 2) + ' L' + b.x + ' ' + (b.y + b.h / 2);
-      edges.push(svg('path', { class: 'rg-edge', d: d, 'marker-end': 'url(#rg-head)' }, gE));
+      svg('path', { class: 'rg-edge', d: d, 'marker-end': 'url(#rg-head)' }, gE);
     });
-    show();
-  }
-  function show() {
-    var f = FLOWS[state.mode], st = f.steps[state.step];
-    for (var k in boxes) boxes[k].r.classList.toggle('on', k === st.at);
-    edges.forEach(function (p, i) { p.classList.toggle('on', st.edge === i); });
-    cap.innerHTML = ''; el('b', { text: (state.step + 1) + '/' + f.steps.length }, cap); cap.appendChild(document.createTextNode(st.txt));
-    var last = state.step === f.steps.length - 1;
+    cap.textContent = f.note;
     ans.innerHTML = ''; ans.classList.toggle('weak', f.answer.weak);
-    var k2 = el('span', { class: 'k', text: 'Antwort' }, ans);
-    if (last) { el('span', { class: 'tag' + (f.answer.weak ? '' : ' ok'), text: f.answer.tag }, k2); ans.appendChild(document.createTextNode(f.answer.txt)); }
-    else el('span', { class: 'muted', text: '…' }, ans);
-    if (anim) anim.stop();
-    if (st.edge == null) { var c = center(boxes[st.at].b); ball.setAttribute('cx', c.x); ball.setAttribute('cy', c.y); return; }
-    var path = edges[st.edge], len = path.getTotalLength(), t0 = null;
-    anim = ctx.raf(function (dt, t) { if (t0 === null) t0 = t; var p = ctx.reduced ? 1 : Math.min(1, (t - t0) / 800); var pt = path.getPointAtLength(App.ease(p) * len); ball.setAttribute('cx', pt.x); ball.setAttribute('cy', pt.y); if (p >= 1) anim.stop(); });
+    var k = el('span', { class: 'k', text: 'Antwort' }, ans);
+    el('span', { class: 'tag' + (f.answer.weak ? '' : ' ok'), text: f.answer.tag }, k);
+    ans.appendChild(document.createTextNode(f.answer.txt));
   }
-  function advance() { state.step = (state.step + 1) % FLOWS[state.mode].steps.length; show(); }
-  function schedule() { clearTimeout(state.timer); if (!state.playing) return; state.timer = setTimeout(function () { if (ctx.active()) advance(); schedule(); }, 2800); }
-  function labels() { play.textContent = state.playing ? 'Pause' : 'Abspielen'; }
-  function setMode(m) { state.mode = m; state.step = 0; bP.setAttribute('aria-pressed', String(m === 'plain')); bR.setAttribute('aria-pressed', String(m === 'rag')); build(); }
+  function setMode(m) { state.mode = m; bP.setAttribute('aria-pressed', String(m === 'plain')); bR.setAttribute('aria-pressed', String(m === 'rag')); build(); }
   bP.addEventListener('click', function () { setMode('plain'); }); bR.addEventListener('click', function () { setMode('rag'); });
-  play.addEventListener('click', function () { state.playing = !state.playing; labels(); schedule(); });
-  next.addEventListener('click', function () { state.playing = false; labels(); clearTimeout(state.timer); advance(); });
-  labels(); build(); schedule();
+  build();
   var rt = null; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (ctx.active()) build(); }, 150); });
 });
 
@@ -456,24 +427,13 @@ App.widget('context-rot', function (root, ctx) {
     mid: ['Sehr geehrte Frau Meier\n\nDanke für die Nachricht. Kurz zusammengefasst:\n<mark>•</mark> Heimatausweis: CHF 20\n<mark>•</mark> Bezug am Schalter oder online\n<mark>•</mark> Zustellung in rund drei Arbeitstagen\n\nFreundliche Grüsse', 'Erste Verletzung', 'Die Aufzählung ist zurück – die Voreinstellung des Modells gewinnt gegen die verblasste Regel.'],
     bad: ['Hallo Frau Meier\n\nDanke für <mark>deine</mark> Nachricht! Hier die Infos:\n<mark>•</mark> Heimatausweis: CHF 20\n<mark>•</mark> Am Schalter oder online\n<mark>•</mark> Dauert ca. 3 Tage\n\nLiebe Gr<mark>ü</mark>sse – melde dich, wenn du noch Fragen hast!', 'Regel vergessen', 'Du-Form, Aufzählung, lockerer Ton. Das Modell liest die Regel noch, aber sie geht unter.']
   };
-  var state = { n: 0, repeated: false };
+  var state = { n: 60, repeated: false }; // fester Zustand: nach 60 Nachrichten
   root.classList.add('w');
-  var ctl = el('div', { class: 'ctl' }, root);
-  var STAGES = [['Am Anfang', 0, false], ['Nach 30 Nachrichten', 30, false], ['Nach 60 Nachrichten', 60, false], ['Regel wiederholt', 60, true]];
-  var seg = el('div', { class: 'seg', role: 'group', 'aria-label': 'Stand des Gesprächs' }, ctl);
-  var segBtns = STAGES.map(function (st, i) {
-    var bt = el('button', { type: 'button', text: st[0] }, seg);
-    bt.addEventListener('click', function () { go(i); });
-    return bt;
-  });
-  function go(i) { state.n = STAGES[i][1]; state.repeated = STAGES[i][2]; segBtns.forEach(function (x, k) { x.setAttribute('aria-pressed', String(k === i)); }); render(); }
-  el('p', { class: 'hint', text: 'Klick dich von links nach rechts durch: Was passiert mit der Regel aus der ersten Nachricht?' }, root);
   var wrap = el('div', { class: 'cr-wrap' }, root);
   var left = el('div', {}, wrap);
   var conv = el('div', { class: 'cr-conv', 'aria-label': 'Gesprächsverlauf' }, left);
   var rule = el('div', { class: 'cr-rule' }, conv); el('span', { class: 'who', text: 'Du · Nachricht 1' }, rule); rule.appendChild(document.createTextNode(RULE));
   var stack = el('div', { class: 'cr-stack' }, conv);
-  var rule2 = el('div', { class: 'cr-rule repeat', hidden: '' }, conv); el('span', { class: 'who', text: 'Du · zuletzt' }, rule2); rule2.appendChild(document.createTextNode(RULE));
   var count = el('div', { class: 'cr-count' }, left);
   var att = el('div', { class: 'cr-att' }, left);
   var attK = el('div', { class: 'k' }, att); attK.appendChild(document.createTextNode('Gewicht der Regel')); var attV = el('b', {}, attK);
@@ -484,7 +444,6 @@ App.widget('context-rot', function (root, ctx) {
     stack.innerHTML = '';
     var shown = Math.min(state.n, 40);
     for (var i = 0; i < shown; i++) el('i', {}, stack);
-    rule2.hidden = !state.repeated;
     var w = weight();
     rule.style.opacity = String(0.35 + 0.65 * w);
     barS.style.width = Math.round(w * 100) + '%'; barS.classList.toggle('low', w < 0.4);
@@ -498,7 +457,7 @@ App.widget('context-rot', function (root, ctx) {
     el('span', { html: a[0] }, ans);
     var v = el('div', { class: 'cr-verdict' }, ans); el('b', { class: a === ANS.good ? '' : 'bad', text: a[1] + '. ' }, v); v.appendChild(document.createTextNode(a[2]));
   }
-  go(App.mode === 'print' ? 2 : 0);
+  render();
 });
 
 /* ---- 08-static-model.js ---- */
@@ -725,91 +684,6 @@ App.widget('ask-back', function (root, ctx) {
   }
   restart();
   if (!ctx.reduced) { play(); root.addEventListener('mouseenter', function () { clearTimeout(timer); }, { once: true }); }
-});
-
-/* ---- 12-briefing.js ---- */
-App.widget('briefing', function (root, ctx) {
-  var el = App.el;
-  var STEPS = [
-    { t: 'Gespräch mit dem Team', build: function (p) {
-      el('span', { class: 'k', text: '1 · Das imaginäre Team im Raum' }, p);
-      var pp = el('div', { class: 'people' }, p);
-      ['Juristin', 'Kommunikation', 'IT', 'Sachbearbeitung', 'Datenschutzberater'].forEach(function (n) { el('span', { text: n }, pp); });
-      el('p', { class: 'spoken', text: '«Also, stellt euch vor, wir machen ein neues Online-Formular für Parkkarten, ähm, die Leute sollen das am Handy ausfüllen können, und die Juristin, du sagst mir dann, was wir wegen Unterschrift brauchen … und IT, das muss ins Bürgerportal, nicht schon wieder eine Insel …»' }, p);
-    } },
-    { t: 'Aufnahme & Transkript', build: function (p) {
-      el('span', { class: 'k', text: '2 · Diktierfunktion oder Transkriptionstool' }, p);
-      el('div', { class: 'raw', html: 'also <span class="um">ähm</span> stellt euch vor wir machen ein neues online formular für parkkarten <span class="um">ähm</span> die leute sollen das am handy ausfüllen können am handy und die juristin du sagst mir dann was wir wegen unterschrift brauchen ob das <span class="um">äh</span> ohne geht und IT das muss ins bürgerportal nicht schon wieder eine insel und kommunikation <span class="um">ähm</span> wir brauchen einen text für die website und die frau meier hat letztes jahr das gleiche probiert und das ist am reglement gescheitert artikel 7 glaub ich' }, p);
-      el('p', { class: 'hint', text: 'Unordentlich, aber vollständig. Genau so soll es sein.' }, p);
-    } },
-    { t: 'Modell strukturiert', build: function (p) {
-      el('span', { class: 'k', text: '3 · Ein Prompt über dem Transkript' }, p);
-      el('div', { class: 'prompt', text: '«Hier ist das Transkript eines Gesprächs. Erstelle daraus ein Briefing mit Ziel, Zielgruppe, Anforderungen je Fachbereich und offenen Fragen.» + Transkript' }, p);
-      el('p', { class: 'hint', text: 'Ordnen, gliedern, Lücken benennen – das können Sprachmodelle gut.' }, p);
-    } },
-    { t: 'Briefing', build: function (p) {
-      el('span', { class: 'k', text: '4 · Das Briefing' }, p);
-      var d = el('div', { class: 'doc' }, p);
-      el('h4', { text: 'Ziel' }, d); el('p', { text: 'Online-Formular für Anwohnerparkkarten, am Smartphone ausfüllbar, integriert ins Bürgerportal.' }, d);
-      el('h4', { text: 'Zielgruppe' }, d); el('p', { text: 'Einwohnerinnen und Einwohner mit Anspruch auf Parkkarte.' }, d);
-      el('h4', { text: 'Anforderungen je Fachbereich' }, d);
-      var ul = el('ul', {}, d);
-      ['Recht: Klären, ob eine Unterschrift nötig ist (Reglement Art. 7).', 'IT: Anbindung ans Bürgerportal, keine Insellösung.', 'Kommunikation: Text für die Website.', 'Datenschutz: noch nicht besprochen.'].forEach(function (x) { el('li', { text: x }, ul); });
-      el('h4', { text: 'Offene Fragen' }, d);
-      el('p', { class: 'open', text: 'Was genau scheiterte letztes Jahr? Frist? Budget? Wer entscheidet?' }, d);
-    } },
-    { t: 'Auftrag', build: function (p) {
-      el('span', { class: 'k', text: '5 · Briefing + Unterlagen = der Prompt' }, p);
-      var o = el('div', { class: 'out' }, p);
-      el('span', { class: 'chip', text: 'Briefing' }, o); el('span', { text: '+' }, o);
-      el('span', { class: 'chip', text: 'Altes Formular' }, o); el('span', { text: '+' }, o);
-      el('span', { class: 'chip', text: 'Reglement' }, o); el('span', { class: 'arrow', text: '→' }, o);
-      el('span', { class: 'chip', text: 'Chat-Assistent · Projekttool · Agentur' }, o);
-      el('p', { text: 'Dasselbe Briefing funktioniert in jedem Werkzeug – und für Menschen.' }, p);
-      el('p', { class: 'warn', text: 'Nur mit einem Werkzeug, das deine Organisation freigegeben hat.' }, p);
-    } }
-  ];
-  var i = 0, timer = null;
-  root.classList.add('w');
-  var steps = el('div', { class: 'br-steps', role: 'group', 'aria-label': 'Schritte' }, root);
-  var btns = STEPS.map(function (s, k) {
-    var b = el('button', { type: 'button', 'aria-pressed': 'false' }, steps);
-    el('b', { text: String(k + 1) }, b); b.appendChild(document.createTextNode(s.t));
-    b.addEventListener('click', function () { stop(); show(k); });
-    return b;
-  });
-  var track = el('div', { class: 'br-track', 'aria-hidden': 'true' }, root);
-  var bars = STEPS.slice(1).map(function () { return el('i', {}, track); });
-  var panel = el('div', { class: 'br-panel', 'aria-live': 'polite' }, root);
-  var ctl = el('div', { class: 'br-ctl' }, root);
-  var play = el('button', { class: 'btn', type: 'button', text: 'Abspielen' }, ctl);
-  var next = el('button', { class: 'btn secondary', type: 'button', text: 'Nächster Schritt' }, ctl);
-  function show(k) {
-    i = k;
-    btns.forEach(function (b, j) { b.setAttribute('aria-pressed', String(j === k)); });
-    bars.forEach(function (b, j) { b.classList.toggle('done', j < k); });
-    panel.innerHTML = ''; STEPS[k].build(panel);
-  }
-  var playing = false;
-  function stop() { playing = false; clearTimeout(timer); play.textContent = 'Abspielen'; }
-  function schedule() {
-    clearTimeout(timer);
-    timer = setTimeout(function () {
-      if (!playing) return;
-      if (!ctx.active()) { schedule(); return; }
-      if (i + 1 >= STEPS.length) { stop(); return; }
-      show(i + 1); schedule();
-    }, 3200);
-  }
-  play.addEventListener('click', function () {
-    if (playing) { stop(); return; }
-    playing = true; play.textContent = 'Pause';
-    if (i + 1 >= STEPS.length) show(0);
-    schedule();
-  });
-  next.addEventListener('click', function () { stop(); show((i + 1) % STEPS.length); });
-  show(0);
-  if (!ctx.reduced) { playing = true; play.textContent = 'Pause'; schedule(); }
 });
 
 /* ---- 13-dos-donts.js ---- */
@@ -1124,6 +998,13 @@ App.widget('glossary', function (root) {
   }
   input.addEventListener('input', filter);
   filter();
+  // «Zurück» führt auf die Folie, von der man gekommen ist (sonst zur Startseite)
+  var back = document.querySelector('.gl-back');
+  try {
+    if (back && document.referrer && new URL(document.referrer).origin === location.origin && document.referrer !== location.href) {
+      back.href = document.referrer; back.textContent = '← Zurück zur Folie';
+    }
+  } catch (e) {}
 });
 
 /* ---- 91-copy.js ---- */

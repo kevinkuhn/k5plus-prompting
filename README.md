@@ -5,7 +5,7 @@ Unterlagen zu den Prompt-Schulungen für LuzernPlus / K5Plus (November und Dezem
 ## Bauen
 
 ```bash
-python3 src/build.py          # schreibt index.html, assets/ und pro Stufe einen Ordner (inkl. Folieninhalt als Markdown)
+python3 src/build.py          # schreibt index.html, glossar.html, assets/ und pro Stufe einen Ordner (inkl. Folieninhalt als Markdown)
 python3 src/build.py --pdf    # zusätzlich ein Handout-PDF pro Stufe (braucht Google Chrome)
 python3 -m http.server 8765   # Vorschau: http://localhost:8765/
 ```
@@ -20,6 +20,7 @@ Python 3.8 oder neuer, keine weiteren Abhängigkeiten. Die erzeugten Seiten lieg
 |---|---|
 | `src/decks.py` | Die drei Decks: Teile, Reihenfolge, Titel der Kapitel |
 | `src/content/<slug>.html` | Ein Kapitel. Kann in mehreren Decks vorkommen |
+| `src/content/glossar.html` | Das Glossar für alle Stufen (wird zu `glossar.html` im Root). `data-decks` nennt die Stufen eines Begriffs |
 | `src/widgets/` | Interaktive Figuren (`App.widget('name', fn)`) mit ihrem CSS |
 | `src/assets/skin.css` | Erscheinungsbild: League Spartan, Violett `#3000b1`, nur helles Design |
 | `src/sources.py` | Quellen. Eigene Einträge (Mitteilungen der K5-Gemeinden) stehen in `OWN` |

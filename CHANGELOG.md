@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.10.0] - 2026-12-02
+Umsetzung der Rückmeldungen aus den Durchführungen bis 2.12. (175 Feedbacks): weniger Stoff und weniger Bewegung im Intermediate.
+### Changed
+- Ein Glossar für alle drei Stufen unter `glossar.html`, mit Suchfeld und einer Marke pro Begriff, in welcher Stufe er vorkommt. Die Decks verlinken dorthin; die alten Adressen leiten weiter. Im PDF und im Markdown jeder Stufe steht das ganze Glossar
+- Intermediate, Übung 2: «Erst belegen, dann schreiben» statt «Ein Prompt, zwei Tools». Eine Anfrage mit vier Fragen zu den Ladenöffnungszeiten von Ebikon, mit zwei Fallen und einer Frage, die die Mitteilung nicht beantwortet; dazu eine Auflösung
+- «Sprechen statt tippen», «Lange Gespräche» und «Kontext mitgeben» ohne Animation: nur das Gespräch mit dem Team, nur der Zustand nach 60 Nachrichten, nur der Umschalter ohne und mit Dokumenten
+### Removed
+- Intermediate-Deck: Kapitel «Die KI baut den Prompt», «Vorlagen hinterlegen: der System-Prompt», «Derselbe Prompt in drei KIs» und «Gratis heisst: du zahlst mit Daten»
+
 ## [0.9.0] - 2026-12-01
 ### Removed
 - Beginner-Deck: Kapitel «In Runden arbeiten» und «Ein Prompt, der fast immer passt». Der Teil «Was tippe ich ein?» geht von «Kleine Schritte» direkt zu «Rückfragen»; die Ablauf-Seite nennt die beiden Kapitel nicht mehr. Die Vorlage «Standard-Prompt» bleibt auf dem Spickzettel
