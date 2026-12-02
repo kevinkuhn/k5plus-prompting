@@ -975,7 +975,7 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 32. Bundeskanzlei (18. Januar 2024, V1.2). Merkblatt zur Verwendung von generativen KI-Werkzeugen in der Bundesverwaltung (Prompts können dem Training dienen, Daten meist im Ausland gespeichert; Vorgaben gelten). https://www.bk.admin.ch/dam/de/sd-web/8Qmy4Jdh7Z6H/Merkblatt-zur-Verwendung-von-generativen-KI-Werkzeugen-in-der-Bundesverwaltung.pdf
 33. Kanton Zürich, Finanzdirektion und Staatskanzlei (30. August 2023). Merkblatt zur Nutzung von Online-KI-Generatoren (keine Personendaten, Amtsgeheimnisse oder klassifizierten Informationen eingeben). https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/kanton/kantonale-verwaltung/compliance/20230830_Merkblatt_zur_Nutzung_von_Online_KI-Generatoren%20(barrierefrei).pdf
 
-## Glossar
+### Glossar
 
 Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
 

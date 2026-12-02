@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.11.1] - 2026-12-02
+### Changed
+- Intermediate, Übung 2: «Erst belegen, dann schreiben» ist die erste von acht aufklappbaren Übungen statt der aufgeklappte Hauptteil. So ist die ganze Auswahl sofort sichtbar; die Seite heisst neu «Übung 2: Such dir eine aus»
+### Fixed
+- Das Glossar steht wieder als Seite in jedem Deck, nach den Quellen. Inhalt in allen Stufen gleich (alle Begriffe, aus `src/content/glossar.html`); `glossar.html` im Root bleibt
+
 ## [0.11.0] - 2026-12-02
 Rückmeldung «mehr konkrete Beispiele, am liebsten je Abteilung» (acht Nennungen in 175 Feedbacks).
 ### Added

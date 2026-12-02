@@ -29,12 +29,12 @@ CHAPTERS = {
     "i-uebung-start": {"title": "Jetzt bist <em>du</em> dran", "short": "Pause und Übung", "kind": "page"},
     "a-uebung-start": {"title": "Jetzt bist <em>du</em> dran", "short": "Pause und Übung", "kind": "page"},
     "zwischenfragen": {"title": "Fragen <em>bis hierhin</em>?", "short": "Fragen bis hierhin", "kind": "page"},
-    "glossar": {"title": "Glossar", "kind": "page"},  # eine Seite für alle Stufen (../glossar.html), dazu im PDF jeder Stufe
+    "glossar": {"title": "Glossar", "kind": "page"},  # hängt build.py nach den Quellen an jedes Deck: in allen Stufen dieselben Begriffe
 
     "tools": {"title": "<em>KI-Tools</em> zum selber Experimentieren", "short": "KI-Tools im Überblick", "kind": "page"},
     "i-ablauf": {"title": "Ablauf", "kind": "page"},
     "i-uebung-1": {"title": "Übung 1: Die KI <em>baut den Prompt</em>", "short": "Übung 1: Sprach-Briefing", "kind": "page"},
-    "i-uebung-2": {"title": "Übung 2: Erst <em>belegen</em>, dann schreiben", "short": "Übung 2: Belegen, dann schreiben", "kind": "page"},
+    "i-uebung-2": {"title": "Übung 2: Such dir <em>eine aus</em>", "short": "Übung 2: Acht zur Auswahl", "kind": "page"},
     "i-spickzettel": {"title": "Spickzettel", "kind": "page"},
 
     # --- Intermediate ---

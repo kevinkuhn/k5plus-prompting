@@ -17,7 +17,7 @@ Der rote Faden: verstehen, **warum ein Prompt wirkt**, dann mit weniger Runden z
   - Dazwischen ein kurzer Halt für eure Fragen.
 2. **30’ Übung**
   - Eine kurze Pause für alle, die mögen. Dann 15 Minuten für dich: Du sprichst einen Auftrag ein, die KI baut den Prompt.
-  - Für Schnelle gibt es eine zweite, anspruchsvollere Übung: eine Anfrage mit vier Fragen so beantworten, dass jede Aussage belegt ist.
+  - Für Schnelle und für später gibt es acht weitere Übungen zum Auswählen, mit Beispielen aus deiner Abteilung.
   - Zum Schluss fünf Minuten für deine Idee und deine Rückmeldung im Formular.
 3. **30’ Fragen**
   - Eure Fragen, und eure Ideen für die eigene Arbeit
@@ -707,7 +707,7 @@ Du arbeitest für dich, mit dem KI-Tool, das dir zur Verfügung steht. Zur Übun
 
 Zum Schluss trägst du deine Idee und deine Rückmeldung ein.
 
-**Schnell fertig?** Dann wartet Übung 2 auf dich. Sie ist anspruchsvoller: Die KI muss jede Aussage belegen, und du prüfst nach. Auf derselben Seite findest du weitere Übungen zum Auswählen, mit Beispielen aus deiner Abteilung. Alles bleibt online, auch für später am Arbeitsplatz.
+**Schnell fertig?** Dann such dir unter Übung 2 eine von acht weiteren Übungen aus, mit Beispielen aus deiner Abteilung. Alles bleibt online, auch für später am Arbeitsplatz.
 
 Kommst du nicht weiter, schreib in den Chat oder schalte das Mikrofon ein. Ich bin die ganze Zeit da.
 
@@ -790,15 +790,17 @@ Sag mir, was am Prompt unklar war, und schreibe eine bessere Fassung.
 Ergebnis einfügen
 ```
 
-### Übung 2: Erst belegen, dann schreiben
+### Übung 2: Such dir eine aus
 
 Deine Abteilung
 
 Die Beispiele auf den Übungsseiten passen sich an. Die Wahl bleibt auf diesem Gerät gespeichert.
 
-20 Minutenfür Schnelle oder für späteralleinein KI-Tool, besser zwei
+Acht geführte Übungen, je 10 bis 20 Minuten. **Klapp eine auf** und leg los. Wenn du nicht weisst, welche: Nimm die erste.
 
-Eine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss **erst belegen, dann schreiben**, und du prüfst, wo sie etwas behauptet, das nirgends steht.
+Die erste Übung bringt ihr Material mit. Alle anderen laufen mit deinen eigenen Unterlagen, und ihr Beispiel richtet sich nach der Abteilung, die du oben wählst. Für alle gilt die Ampel: Nimm öffentliche Unterlagen, oder entferne zuerst Namen und Fallangaben.
+
+**Erst belegen, dann schreiben**20 MinutenEmpfohlen zum StartEine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss jede Aussage belegen, und du findest, wo sie etwas behauptet, das nirgends steht.
 
 1. **Ohne Unterlage.** Schicke Prompt 1. Lies die Antwort und frag dich bei jeder Zeit und jedem Datum: Woher weiss das Tool das?
 2. **Belegen lassen.** Neues Gespräch, Prompt 2. Noch kein Brief, nur eine Tabelle: pro Frage eine Antwort, ein wörtliches Zitat und eine Einstufung.
@@ -806,7 +808,7 @@ Eine Anfrage mit vier Fragen, eine Mitteilung als Grundlage. Die KI muss **erst 
 4. **Schreiben lassen.** Prompt 3 im selben Gespräch: die Antwort im Ton des Musters, gestützt nur auf die geprüfte Tabelle.
 5. **Gegenprüfen.** Neues Gespräch, am besten in einem zweiten Tool: Prompt 4. Findet es im Entwurf noch etwas Unbelegtes?
 
-**Fertig?** Nimm ein eigenes, öffentliches Dokument, etwa ein Reglement oder ein Merkblatt, und eine echte Frage dazu. Prompt 2 und Prompt 4 funktionieren mit jedem Text. Weitere Übungen zum Auswählen stehen unten auf dieser Seite.
+**Fertig?** Nimm ein eigenes, öffentliches Dokument, etwa ein Reglement oder ein Merkblatt, und eine echte Frage dazu. Prompt 2 und Prompt 4 funktionieren mit jedem Text. Oder nimm die nächste Übung aus der Liste.
 
 Auflösung: die vier Fragen
 
@@ -882,10 +884,6 @@ Mitteilung aus Prompt 2 einfügen
 ```
 
 Auszüge aus der Mitteilung der Gemeinde Ebikon vom 4. November 2026. (Quelle [33](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert)) [Zur Mitteilung](https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert). Der Text ist öffentlich und darf in jedes Tool. Die Anfrage und das Muster in Prompt 3 sind erfunden.
-
-#### Weiter üben: such dir etwas aus
-
-Noch Zeit, oder später am Arbeitsplatz? Jede Übung dauert 10 bis 20 Minuten und läuft mit deinen eigenen Unterlagen. Das Beispiel richtet sich nach der Abteilung, die du oben gewählt hast. Für alle gilt die Ampel: Nimm öffentliche Unterlagen, oder entferne zuerst Namen und Fallangaben.
 
 **Aus Stichworten wird ein Prozessbeschrieb**15 MinutenDu erzählst ungeordnet, wie ein Ablauf heute läuft. Die KI fragt nach und ordnet.
 
@@ -1303,7 +1301,7 @@ Massgebend sind die Weisungen deiner Gemeinde. Frag im Zweifel deine IT.
 32. Meta (31.10.2025). Agents Rule of Two: A Practical Approach to AI Agent Security (höchstens zwei von drei Eigenschaften pro Sitzung; sonst Freigabe durch einen Menschen). https://ai.meta.com/blog/practical-ai-agent-security/
 33. Gemeinde Ebikon (4. November 2026). Ladenöffnungszeiten 2027 in Ebikon publiziert. https://www.ebikon.ch/news/ladenoeffnungszeiten-2027-in-ebikon-publiziert
 
-## Glossar
+### Glossar
 
 Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
 

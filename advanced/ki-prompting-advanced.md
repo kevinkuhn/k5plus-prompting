@@ -1345,7 +1345,7 @@ Was freigegeben ist, entscheidet deine Gemeinde. Frag früh deine IT.
 37. Verordnung (EU) 2024/1689 (KI-Verordnung, «AI Act»), Art. 4 KI-Kompetenz. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
 38. Microsoft Learn. Copilot Studio: Billing rates and management (15.10.2026); Copilot Studio licensing. https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management
 
-## Glossar
+### Glossar
 
 Die Fachbegriffe aus allen drei Schulungen, je in zwei, drei Sätzen. Tippe ein Wort ins Feld, um zu suchen.
 

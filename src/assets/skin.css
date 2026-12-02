@@ -271,12 +271,15 @@ kbd { font-family: var(--mono); font-size: 0.85em; border: 1px solid var(--line)
 .wx > summary::-webkit-details-marker { display: none; }
 .wx > summary b { font-size: 1.1rem; }
 .wx > summary .t { font-size: 0.85rem; color: var(--ink-3); white-space: nowrap; }
+.wx > summary .rec { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; background: var(--accent); border-radius: 999px; padding: 0.2rem 0.6rem 0.05rem; }
+.wx-list.first { margin-top: 1.5rem; border-top: 0; padding-top: 0; }
 .wx > summary .d { flex-basis: 100%; color: var(--ink-2); font-size: 0.95rem; }
 .wx > summary::after { content: "+"; margin-left: auto; order: 2; font-weight: 700; color: var(--accent); }
 .wx > summary .d { order: 3; }
 .wx[open] > summary::after { content: "–"; }
 .wx-body { display: grid; grid-template-columns: 1fr; gap: 1rem 2.5rem; padding: 0.25rem 1.1rem 1.1rem; }
-.wx-body .ex-box { margin: 0; }
+.wx-body .ex-box { margin: 0 0 1rem; }
+.wx-body .ex-box:last-child { margin-bottom: 0; }
 .wx-body .abt-var { margin: 0 0 1rem; border-left: 3px solid var(--accent); padding-left: 0.85rem; color: var(--ink-2); }
 @media (min-width: 900px) { .wx-body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
 [data-mode="print"] .wx > summary::after { content: none; }
