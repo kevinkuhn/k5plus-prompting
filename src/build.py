@@ -81,7 +81,7 @@ def sequence(deck):
             c = dict(CHAPTERS[slug], slug=slug, part=pi)
             c.setdefault("kind", "chapter")
             c.setdefault("short", plain(c["title"]))
-            if c["kind"] == "chapter":
+            if c["kind"] == "chapter" or c.get("numbered"):  # "numbered": freie Seite, die wie eine Folie mitzählt
                 num += 1
                 c["num"] = num
             seq.append(c)

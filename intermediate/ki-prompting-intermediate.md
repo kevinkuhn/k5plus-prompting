@@ -473,7 +473,7 @@ Mehr lesen
 
 Welche Tools für welche Daten freigegeben sind, ist in jeder der fünf Gemeinden anders geregelt. Frag deine IT oder deine Digitalisierungsverantwortlichen. Die Grundregeln stehen auf der Seite Die Ampel.
 
-### KI-Tools zum selber Experimentieren
+### 13 · KI-Tools zum selber Experimentieren
 
 Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
 
@@ -490,7 +490,7 @@ Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klamme
 
 Eine Auswahl, Stand Dezember 2026. Die Logos gehören den jeweiligen Anbietern.
 
-### 13 · Das Modell lernt nicht mit
+### 14 · Das Modell lernt nicht mit
 
 Ein Sprachmodell wird durch deine Fragen nicht klüger. Es ist nach dem Training **eingefroren** – was sich mit jedem Gespräch verändert, ist nicht das Modell, sondern das, was der Anbieter über dich speichert.
 
@@ -526,7 +526,7 @@ Das Modell kennt auch nicht die Gespräche anderer Personen. Fragst du, was dein
 
 Die Trennung ist wichtig: Das *Modell* lernt nichts über dich. Die *Plattform* dagegen sammelt: jeden Chat, jede Korrektur, jedes hochgeladene Dokument, plus abgeleitete Merkmale. Ob und wie lange das gespeichert wird, wer Zugriff hat und wofür es verwendet werden darf, ist keine technische, sondern eine vertragliche Frage – das Thema des Kapitels Wohin deine Eingaben gehen.
 
-### 14 · Die Ampel: was in welches Tool darf
+### 15 · Die Ampel: was in welches Tool darf
 
 Organisationen wirken langsam, wenn sie KI-Tools einführen. Der Grund ist nicht Zögern, sondern Sorgfalt: Ein Tool für die Verwaltung muss **vertraglich abgesichert** sein, bevor Personendaten und Amtsgeheimnisse hineindürfen.
 
@@ -566,7 +566,7 @@ Alles, was du in diesem Kurs gelernt hast – Prompts mit Anweisung, Kontext und
 
 Tabellen, Protokolle, Bilder, und was ein Agent ist.
 
-### 15 · Mehr als Frage und Antwort
+### 16 · Mehr als Frage und Antwort
 
 Ein Sprachmodell kann mehr als Fragen beantworten. Es **formt um**: aus Notizen eine Tabelle, aus einem Transkript ein Protokoll, aus einem Foto einen Text.
 
@@ -612,7 +612,7 @@ Eine Aufnahme braucht das Einverständnis der Anwesenden, und das Transkript ent
 
 Teile die Arbeit: Gliederung, dann ein Abschnitt pro Prompt, am Schluss eine Kontrolle auf Widersprüche. Warum das besser geht, zeigt die Seite Kleine Schritte.
 
-### 16 · Vom Chatbot zum Agenten
+### 17 · Vom Chatbot zum Agenten
 
 Ein Chatbot beantwortet eine Frage. Ein Agent bekommt **einen Auftrag und entscheidet selbst**, welche Schritte und Werkzeuge er dafür braucht, Runde um Runde.
 
@@ -645,7 +645,7 @@ Alles, was ein Agent liest, kann Anweisungen enthalten: eine Mail, ein Dokument,
 
 Wie das Abrufen von Kontext im Einzelnen arbeitet, zeigt die Seite So arbeiten Chatbots. Mehr zu Agenten gibt es in der Advanced-Schulung.
 
-### 17 · Drei Regeln, wenn ein Agent getäuscht wird
+### 18 · Drei Regeln, wenn ein Agent getäuscht wird
 
 Ein Agent lässt sich täuschen, und zuverlässig verhindern lässt sich das heute nicht. Drei Regeln sorgen dafür, dass eine Täuschung **wenig Schaden** anrichtet.
 

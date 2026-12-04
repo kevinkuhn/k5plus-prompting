@@ -31,7 +31,7 @@ CHAPTERS = {
     "zwischenfragen": {"title": "Fragen <em>bis hierhin</em>?", "short": "Fragen bis hierhin", "kind": "page"},
     "glossar": {"title": "Glossar", "kind": "page"},  # hängt build.py nach den Quellen an jedes Deck: in allen Stufen dieselben Begriffe
 
-    "tools": {"title": "<em>KI-Tools</em> zum selber Experimentieren", "short": "KI-Tools im Überblick", "kind": "page"},
+    "tools": {"title": "<em>KI-Tools</em> zum selber Experimentieren", "short": "KI-Tools im Überblick", "kind": "page", "numbered": True},
     "i-ablauf": {"title": "Ablauf", "kind": "page"},
     "i-uebung-1": {"title": "Übung 1: Die KI <em>baut den Prompt</em>", "short": "Übung 1: Sprach-Briefing", "kind": "page"},
     "i-uebung-2": {"title": "Übung 2: Such dir <em>eine aus</em>", "short": "Übung 2: Acht zur Auswahl", "kind": "page"},

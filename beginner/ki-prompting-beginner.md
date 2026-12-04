@@ -533,7 +533,7 @@ Du stehst nicht allein da. Der Eidgenössische Datenschutz- und Öffentlichkeits
 
 Alles, was du in diesem Kurs gelernt hast – Prompts mit Anweisung, Kontext und Form, Rückfragen verlangen, per Sprache briefen – funktioniert im freigegebenen Tool genauso wie im öffentlichen. Der Unterschied ist nur: Dort darfst du es mit echten Akten tun. Genau dafür lohnt sich die Geduld.
 
-### KI-Tools zum selber Experimentieren
+### 14 · KI-Tools zum selber Experimentieren
 
 Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
 

@@ -797,7 +797,7 @@ Mit der Karte ist der Produktivstart halb vorbereitet: Zweck, Verantwortung, Dat
 
 Fünf Gemeinden haben viele gleiche Aufgaben. Ein Verzeichnis, das über die Gemeindegrenze geteilt wird, zeigt, was es schon gibt, und erspart fünfmal dieselbe Arbeit.
 
-### KI-Tools zum selber Experimentieren
+### 21 · KI-Tools zum selber Experimentieren
 
 Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
 

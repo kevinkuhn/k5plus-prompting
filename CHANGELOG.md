@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.12.1] - 2026-12-04
+### Fixed
+- «KI-Tools im Überblick» trägt in der Übersicht und im Menü eine Foliennummer wie die Kapitel (Advanced: 21). In Beginner und Intermediate zählt die Seite ebenfalls mit; die Kapitel danach rücken um eins
+
 ## [0.12.0] - 2026-12-04
 ### Added
 - Advanced: Seite «KI-Tools zum selber Experimentieren» (acht Tools mit Logo und Sitz des Anbieters, Kevins Go-to markiert) im Teil Governance, nach der Prompt-Bibliothek
