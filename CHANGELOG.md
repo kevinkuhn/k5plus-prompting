@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.11.2] - 2026-12-04
+### Removed
+- Advanced: Kapitel «Gleiche Bausteine, andere Namen» (Vergleichstabelle der vier Plattformen). Die Verweise darauf in «Bausteine» und «Anbindung» sind angepasst
+
 ## [0.11.1] - 2026-12-02
 ### Changed
 - Intermediate, Übung 2: «Erst belegen, dann schreiben» ist die erste von acht aufklappbaren Übungen statt der aufgeklappte Hauptteil. So ist die ganze Auswahl sofort sichtbar; die Seite heisst neu «Übung 2: Such dir eine aus»
