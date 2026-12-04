@@ -75,7 +75,6 @@ CHAPTERS = {
     "agent-pruefen": {"title": "<em>Sechs Wege</em>, einen Agenten zu prüfen", "short": "Sechs Prüfwege"},
     "risiken": {"title": "Die wichtigsten <em>Risiken</em> – und was dagegen hilft", "short": "Risiken"},
     "prompt-bibliothek": {"title": "Ein <em>Verzeichnis</em> der KI-Abläufe", "short": "Verzeichnis der KI-Abläufe"},
-    "checkliste": {"title": "<em>Checkliste</em> vor dem Produktivstart", "short": "Checkliste"},
 
     # --- Was KI kann und was nicht ---
     "raten": {"title": "Ein Sprachmodell kann vor allem eines: <em>sehr gut raten</em>", "short": "Sehr gut raten"},
@@ -172,7 +171,7 @@ DECKS = [
             {"title": "Prüfen", "sub": "Überwachen und die Resultate überprüfen.",
              "chapters": ["rechnet-nicht", "fehlerkette", "agent-pruefen", "risiken", "drei-regeln"]},
             {"title": "Governance", "sub": "Was bleibt, wenn die Schulung vorbei ist.",
-             "chapters": ["prompt-bibliothek", "checkliste"]},
+             "chapters": ["prompt-bibliothek", "tools"]},
             {"title": "Übung", "sub": "Kurze Pause, 15 Minuten üben, dann das Formular.",
              "chapters": ["a-uebung-start", "a-uebung-1", "experiment", "ideen"]},
             {"title": "Fragen", "chapters": ["a-spickzettel"]},

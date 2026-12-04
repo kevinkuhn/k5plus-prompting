@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.0] - 2026-12-04
+### Added
+- Advanced: Seite «KI-Tools zum selber Experimentieren» (acht Tools mit Logo und Sitz des Anbieters, Kevins Go-to markiert) im Teil Governance, nach der Prompt-Bibliothek
+### Removed
+- Advanced: Kapitel «Checkliste vor dem Produktivstart». Die Verweise darauf in «Risiken», «Prompt-Bibliothek» und im Ablauf sind angepasst
+
 ## [0.11.2] - 2026-12-04
 ### Removed
 - Advanced: Kapitel «Gleiche Bausteine, andere Namen» (Vergleichstabelle der vier Plattformen). Die Verweise darauf in «Bausteine» und «Anbindung» sind angepasst

@@ -13,7 +13,7 @@ Der rote Faden: **vom guten Prompt zum Agenten**, vom Agenten zur Anbindung an e
   - **Agenten** – aus dem Prompt wird eine Instruktion: sechs Bausteine, die Schleife, Auslöser. Ein einfacher Agent im Agent Builder.
   - **Anbindung** – Werkzeuge, Connectors, MCP und Skills: wie ein Agent an Dokumente und Systeme kommt, und was die IT vorab freigeben muss.
   - **Prüfen** – wo Agenten Fehler machen, sechs Wege, sie zu prüfen, und drei Regeln, die Schaden begrenzen.
-  - **Governance** – ein Verzeichnis der KI-Abläufe und die Checkliste vor dem Produktivstart.
+  - **Governance** – ein Verzeichnis der KI-Abläufe und KI-Tools zum selber Experimentieren.
   - Dazwischen ein kurzer Halt für eure Fragen.
 2. **30’ Übung**
   - Eine kurze Pause für alle, die mögen. Dann 15 Minuten für dich: per Sprache zur Agenten-Instruktion, getestet mit drei Anfragen.
@@ -694,7 +694,7 @@ Ein Sprachmodell kann Anweisungen und Daten nicht sicher unterscheiden. Steht im
 
 #### Zu viel Handlungsspielraum
 
-OWASP nennt es «Excessive Agency»: Ein Agent hat mehr Rechte, Werkzeuge oder Autonomie, als die Aufgabe verlangt. (Quelle [32](https://genai.owasp.org/llm-top-10/)) Der Agent für das Kontaktformular braucht Lesezugriff auf die eingegangenen Anfragen und die Liste der Zuständigkeiten – nicht Schreibzugriff auf die Fachanwendungen der Ämter. Trigger laufen mit dem Konto der Person, die sie einrichtet; dafür gehört ein technisches Konto mit minimalen Rechten (siehe Checkliste vor dem Produktivstart).
+OWASP nennt es «Excessive Agency»: Ein Agent hat mehr Rechte, Werkzeuge oder Autonomie, als die Aufgabe verlangt. (Quelle [32](https://genai.owasp.org/llm-top-10/)) Der Agent für das Kontaktformular braucht Lesezugriff auf die eingegangenen Anfragen und die Liste der Zuständigkeiten – nicht Schreibzugriff auf die Fachanwendungen der Ämter. Trigger laufen mit dem Konto der Person, die sie einrichtet; dafür gehört ein technisches Konto mit minimalen Rechten.
 
 #### Warum Projekte scheitern
 
@@ -791,40 +791,28 @@ Die Anbieter wechseln die Modelle hinter ihren Tools laufend. Ein Ablauf, der im
 
 #### Vor dem Start
 
-Die Karte ist die halbe Checkliste vor dem Produktivstart: Zweck, Verantwortung, Daten, Freigabe und Testfall stehen schon drin.
+Mit der Karte ist der Produktivstart halb vorbereitet: Zweck, Verantwortung, Daten, Freigabe und Testfall stehen schon drin.
 
 #### K5Plus
 
 Fünf Gemeinden haben viele gleiche Aufgaben. Ein Verzeichnis, das über die Gemeindegrenze geteilt wird, zeigt, was es schon gibt, und erspart fünfmal dieselbe Arbeit.
 
-### 21 · Checkliste vor dem Produktivstart
+### KI-Tools zum selber Experimentieren
 
-Zehn Punkte, bevor ein Agent produktiv geht. Wer alle abhaken kann, hat die **wichtigsten Risiken** dieses Workshops im Griff.
+Acht Tools, die du mit **öffentlichen Inhalten** ausprobieren kannst. In Klammern steht, wo der Anbieter sitzt.
 
-- Ziel, Nutzen und Verantwortliche festgelegt
-- Instruktion versioniert und dokumentiert
-- Alle Zahlen kommen aus einem Werkzeug
-- Goldener Testsatz bestanden, mehrfach
-- Freigabe durch Mensch vor jeder Weitergabe
-- Minimale Rechte, technisches Konto für Trigger
-- Keine sensiblen Uploads ins Agenten-Wissen
-- Kosten pro Lauf gemessen, Budget-Alarm gesetzt
-- Protokollierung aktiv, Review-Rhythmus definiert
-- Nutzende geschult (KI-Kompetenz) (Quelle [36](https://eur-lex.europa.eu/eli/reg/2024/1689/oj))
+-
+-
+-
+-
+-
+-
+-
+-
 
-Eigene Zusammenstellung auf Basis von Anthropic, OWASP, NIST, Microsoft und der EU-KI-Verordnung. (Quelle [14](https://www.anthropic.com/research/building-effective-agents), [32](https://genai.owasp.org/llm-top-10/), [30](https://doi.org/10.6028/NIST.AI.100-1), [23](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings), [37](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), [36](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)) Klicke auf einen Punkt, um ihn abzuhaken.
+**Zum Ausprobieren, nicht für dienstliche Daten.** Was intern oder vertraulich ist, gehört nur in das Tool, das deine Gemeinde dafür freigegeben hat. Es gilt die Ampel.
 
-Die Liste ist eine Faustregel, kein Standard. Massgebend sind die Vorgaben deiner Organisation.
-
-Mehr lesen
-
-#### Woher die Punkte stammen
-
-- **Zahlen aus einem Werkzeug, Testsatz, Freigabe:** siehe Ein Sprachmodell rechnet nicht und Sechs Wege, einen Agenten zu prüfen; Mensch in der Schleife nach Schluntz & Zhang. (Quelle [14](https://www.anthropic.com/research/building-effective-agents))
-- **Minimale Rechte, keine sensiblen Uploads:** OWASP LLM06 und LLM02 (siehe die wichtigsten Risiken). (Quelle [32](https://genai.owasp.org/llm-top-10/))
-- **Kosten und Budget-Alarm:** Budgets bei Microsoft warnen nur (siehe Freigaben der IT). (Quelle [23](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings), [37](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management))
-- **Protokoll und Review:** NIST AI RMF, Funktion «Measure». (Quelle [30](https://doi.org/10.6028/NIST.AI.100-1))
-- **Schulung:** Die EU-KI-Verordnung verlangt in Artikel 4, dass Anbieter und Betreiber von KI-Systemen für ausreichende KI-Kompetenz ihres Personals sorgen. (Quelle [36](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)) Für Schweizer Firmen kann das gelten, etwa wenn sie KI-Systeme in der EU anbieten oder deren Resultate dort verwendet werden.
+Eine Auswahl, Stand Dezember 2026. Die Logos gehören den jeweiligen Anbietern.
 
 ## Übung
 
@@ -1321,8 +1309,6 @@ Was freigegeben ist, entscheidet deine Gemeinde. Frag früh deine IT.
 33. Hughes, J. (25.03.2026). How we built Claude Code auto mode: a safer way to skip permissions. Anthropic Engineering (Nutzer bestätigen 93 % der Rückfragen; Erhebungsmethode nicht angegeben). https://www.anthropic.com/engineering/claude-code-auto-mode
 34. Willison, S. (16.06.2025). The lethal trifecta for AI agents: private data, untrusted content, and external communication. Simon Willison’s Weblog. https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
 35. Meta (31.10.2025). Agents Rule of Two: A Practical Approach to AI Agent Security (höchstens zwei von drei Eigenschaften pro Sitzung; sonst Freigabe durch einen Menschen). https://ai.meta.com/blog/practical-ai-agent-security/
-36. Verordnung (EU) 2024/1689 (KI-Verordnung, «AI Act»), Art. 4 KI-Kompetenz. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
-37. Microsoft Learn. Copilot Studio: Billing rates and management (15.10.2026); Copilot Studio licensing. https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management
 
 ### Glossar
 
